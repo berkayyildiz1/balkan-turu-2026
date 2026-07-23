@@ -1,0 +1,953 @@
+<!DOCTYPE html>
+<html lang="tr">
+<meta charset="utf-8">
+<!-- viewport OLMADAN iOS Safari sayfayi 980px varsayip kucultur; telefonda
+     yazilar minicik cikar. Yol rehberi telefonda kullanilacagi icin sart. -->
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<!-- Arama motorlarina kapali: bu sayfa gezi tarihlerini icerdigi icin
+     aranabilir olmasini istemiyoruz. NOT: proje sayfalarinda robots.txt
+     ise yaramaz (alan adi kokunden okunur), etkili olan bu etikettir. -->
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#F4F2EC" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0F1518" media="(prefers-color-scheme: dark)">
+<!-- Ana Ekrana Ekle: tam ekran acilsin, ikon adi kisa olsun -->
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="Balkan Turu">
+<title>Balkanlar Turu — Yol Rehberi</title>
+<style>
+  :root, :root[data-theme="light"] {
+    --bg: #F4F2EC;
+    --surface: #FBFAF7;
+    --surface-2: #ECE8DE;
+    --border: #DED8CB;
+    --text: #23302E;
+    --muted: #626C68;
+    --accent: #0B6E7A;
+    --accent-ink: #075662;
+    --accent-soft: rgba(11,110,122,0.09);
+    --crit: #B23A2E;  --crit-bg: rgba(178,58,46,0.10);
+    --warn: #B26A16;  --warn-bg: rgba(178,106,22,0.10);
+    --cau:  #93760A;  --cau-bg:  rgba(147,118,10,0.12);
+    --good: #2E7D52;  --good-bg: rgba(46,125,82,0.10);
+    --shadow: 0 1px 2px rgba(30,40,38,0.05), 0 6px 18px rgba(30,40,38,0.05);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #0F1518;
+      --surface: #182226;
+      --surface-2: #0B1013;
+      --border: #2A363B;
+      --text: #E7ECEA;
+      --muted: #93A19C;
+      --accent: #45B8C6;
+      --accent-ink: #8FD8E1;
+      --accent-soft: rgba(69,184,198,0.12);
+      --crit: #F0776A;  --crit-bg: rgba(240,119,106,0.13);
+      --warn: #E39A4E;  --warn-bg: rgba(227,154,78,0.13);
+      --cau:  #E0C24E;  --cau-bg:  rgba(224,194,78,0.13);
+      --good: #66C08C;  --good-bg: rgba(102,192,140,0.13);
+      --shadow: 0 1px 2px rgba(0,0,0,0.3), 0 8px 22px rgba(0,0,0,0.35);
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #0F1518;
+    --surface: #182226;
+    --surface-2: #0B1013;
+    --border: #2A363B;
+    --text: #E7ECEA;
+    --muted: #93A19C;
+    --accent: #45B8C6;
+    --accent-ink: #8FD8E1;
+    --accent-soft: rgba(69,184,198,0.12);
+    --crit: #F0776A;  --crit-bg: rgba(240,119,106,0.13);
+    --warn: #E39A4E;  --warn-bg: rgba(227,154,78,0.13);
+    --cau:  #E0C24E;  --cau-bg:  rgba(224,194,78,0.13);
+    --good: #66C08C;  --good-bg: rgba(102,192,140,0.13);
+    --shadow: 0 1px 2px rgba(0,0,0,0.3), 0 8px 22px rgba(0,0,0,0.35);
+  }
+
+  :root {
+    --font-display: ui-serif, "New York", "Iowan Old Style", Georgia, "Times New Roman", serif;
+    --font-body: -apple-system, BlinkMacSystemFont, ui-sans-serif, "SF Pro Text", system-ui, "Segoe UI", Roboto, sans-serif;
+    --font-mono: ui-monospace, "SF Mono", "SFMono-Regular", Menlo, Consolas, monospace;
+    --wrap: 46rem;
+  }
+
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: var(--font-body);
+    font-size: 16px;
+    line-height: 1.62;
+    -webkit-text-size-adjust: 100%;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .wrap { max-width: var(--wrap); margin: 0 auto; padding: 0 1.05rem; }
+
+  /* ---- Masthead ---- */
+  .masthead { padding: 2.6rem 0 1.4rem; }
+  .eyebrow {
+    font-family: var(--font-mono);
+    font-size: .72rem; letter-spacing: .16em; text-transform: uppercase;
+    color: var(--accent-ink); margin: 0 0 .7rem;
+    display: flex; align-items: center; gap: .6rem;
+  }
+  .eyebrow::before { content:""; width: 1.6rem; height: 2px; background: var(--accent); display:inline-block; }
+  h1.title {
+    font-family: var(--font-display);
+    font-weight: 600; font-size: clamp(2.2rem, 8vw, 3.1rem);
+    line-height: 1.02; letter-spacing: -0.01em; margin: 0;
+    text-wrap: balance;
+  }
+  .subtitle { color: var(--muted); font-size: 1.02rem; margin: .55rem 0 0; }
+
+  .metrics {
+    display: grid; grid-template-columns: repeat(2, 1fr);
+    gap: 1px; background: var(--border);
+    border: 1px solid var(--border); border-radius: 14px; overflow: hidden;
+    margin-top: 1.5rem;
+  }
+  @media (min-width: 30rem) { .metrics { grid-template-columns: repeat(4, 1fr); } }
+  .metric { background: var(--surface); padding: .9rem 1rem; }
+  .metric .n {
+    font-family: var(--font-mono); font-weight: 600; font-size: 1.32rem;
+    letter-spacing: -0.02em; font-variant-numeric: tabular-nums; color: var(--text);
+  }
+  .metric .l { font-size: .74rem; color: var(--muted); text-transform: uppercase; letter-spacing: .06em; margin-top: .12rem; }
+
+  /* ---- Sticky nav ---- */
+  nav.bar {
+    position: sticky; top: 0; z-index: 20;
+    background: color-mix(in srgb, var(--bg) 88%, transparent);
+    -webkit-backdrop-filter: saturate(1.4) blur(10px);
+    backdrop-filter: saturate(1.4) blur(10px);
+    border-bottom: 1px solid var(--border);
+    margin-top: 1.6rem;
+  }
+  .bar-inner { max-width: var(--wrap); margin: 0 auto; display: flex; gap: .4rem; overflow-x: auto; padding: .55rem 1.05rem; scrollbar-width: none; }
+  .bar-inner::-webkit-scrollbar { display: none; }
+  nav.bar a {
+    flex: 0 0 auto; text-decoration: none; color: var(--muted);
+    font-size: .82rem; font-weight: 600; padding: .34rem .7rem; border-radius: 999px;
+    white-space: nowrap; border: 1px solid transparent;
+  }
+  nav.bar a:hover { color: var(--text); background: var(--accent-soft); }
+  nav.bar a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+  /* ---- Sections ---- */
+  section { padding: 2.2rem 0 .4rem; scroll-margin-top: 3.6rem; }
+  .sec-head { display: flex; align-items: baseline; gap: .7rem; margin: 0 0 1.1rem; }
+  .sec-num { font-family: var(--font-mono); font-size: .8rem; color: var(--accent); font-weight: 600; }
+  h2 { font-family: var(--font-display); font-weight: 600; font-size: 1.62rem; letter-spacing: -0.01em; margin: 0; text-wrap: balance; }
+  .sec-sub { color: var(--muted); font-size: .95rem; margin: -0.5rem 0 1.2rem; }
+
+  /* ---- Alert cards ---- */
+  .alerts { display: grid; gap: .8rem; }
+  .alert {
+    background: var(--surface); border: 1px solid var(--border);
+    border-left: 4px solid var(--stripe, var(--accent));
+    border-radius: 12px; padding: 1rem 1.1rem; box-shadow: var(--shadow);
+  }
+  .alert.crit { --stripe: var(--crit); }
+  .alert.warn { --stripe: var(--warn); }
+  .alert h3 { margin: 0 0 .3rem; font-size: 1.02rem; font-family: var(--font-body); font-weight: 700; display:flex; align-items:center; gap:.5rem; }
+  .alert .tag {
+    font-family: var(--font-mono); font-size: .64rem; text-transform: uppercase; letter-spacing: .08em;
+    padding: .12rem .45rem; border-radius: 5px; font-weight: 700;
+    background: var(--tagbg, var(--crit-bg)); color: var(--stripe);
+  }
+  .alert p { margin: .45rem 0 0; font-size: .93rem; color: var(--text); }
+  .alert p.q { color: var(--muted); }
+  .alert.crit .tag { --tagbg: var(--crit-bg); }
+  .alert.warn .tag { --tagbg: var(--warn-bg); }
+
+  /* ---- Tables ---- */
+  .tscroll { overflow-x: auto; border: 1px solid var(--border); border-radius: 12px; box-shadow: var(--shadow); -webkit-overflow-scrolling: touch; }
+  table { border-collapse: collapse; width: 100%; font-size: .88rem; background: var(--surface); }
+  th, td { text-align: left; padding: .6rem .7rem; border-bottom: 1px solid var(--border); white-space: nowrap; vertical-align: top; }
+  thead th { font-size: .7rem; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); font-weight: 700; background: var(--surface-2); position: sticky; top: 0; }
+  tbody tr:last-child td { border-bottom: none; }
+  td.num, td .mono, .mono { font-family: var(--font-mono); font-variant-numeric: tabular-nums; }
+  .cc { font-family: var(--font-mono); font-size: .72rem; font-weight: 600; color: var(--muted); background: var(--surface-2); border: 1px solid var(--border); border-radius: 5px; padding: .06rem .34rem; }
+
+  /* ---- Load dot + chips ---- */
+  .load { display: inline-flex; align-items: center; gap: .4em; font-size: .78rem; font-weight: 600; white-space: nowrap; }
+  .load::before { content:""; width: .58em; height: .58em; border-radius: 50%; background: var(--dot, var(--muted)); flex: 0 0 auto; }
+  .load.crit { --dot: var(--crit); } .load.warn { --dot: var(--warn); } .load.cau { --dot: var(--cau); } .load.good { --dot: var(--good); }
+  .chip { display: inline-block; font-family: var(--font-mono); font-size: .72rem; padding: .1rem .42rem; border-radius: 6px; border: 1px solid var(--border); background: var(--surface-2); color: var(--muted); }
+  .chip.warn { color: var(--warn); border-color: color-mix(in srgb, var(--warn) 40%, var(--border)); background: var(--warn-bg); }
+  .chip.crit { color: var(--crit); border-color: color-mix(in srgb, var(--crit) 40%, var(--border)); background: var(--crit-bg); }
+
+  /* ---- Day accordion ---- */
+  .toolbar { display: flex; justify-content: flex-end; margin-bottom: .7rem; }
+  .btn { font-family: var(--font-body); font-size: .8rem; font-weight: 600; color: var(--accent-ink); background: var(--accent-soft); border: 1px solid color-mix(in srgb, var(--accent) 30%, var(--border)); border-radius: 999px; padding: .35rem .8rem; cursor: pointer; }
+  .btn:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+  .days { display: grid; gap: .7rem; }
+  details.day { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; box-shadow: var(--shadow); overflow: hidden; }
+  details.day > summary { list-style: none; cursor: pointer; padding: .85rem 1rem; display: grid; grid-template-columns: auto 1fr auto; gap: .6rem 0.9rem; align-items: center; }
+  details.day > summary::-webkit-details-marker { display: none; }
+  .day-no { font-family: var(--font-mono); font-size: .78rem; font-weight: 700; color: var(--accent); border: 1px solid color-mix(in srgb, var(--accent) 35%, var(--border)); border-radius: 8px; width: 2.5rem; text-align: center; padding: .2rem 0; }
+  .day-main { min-width: 0; display: flex; flex-direction: column; gap: .22rem; }
+  .day-route { font-weight: 700; font-size: .98rem; line-height: 1.25; }
+  .day-date { font-family: var(--font-mono); font-size: .74rem; color: var(--muted); }
+  .day-meta { text-align: right; display: flex; flex-direction: column; align-items: flex-end; gap: .2rem; }
+  .day-km { font-family: var(--font-mono); font-size: .74rem; color: var(--muted); font-variant-numeric: tabular-nums; }
+  .day-body { padding: 0 1rem 1.1rem; border-top: 1px solid var(--border); }
+  .day-body > *:first-child { margin-top: .9rem; }
+
+  .sched { display: grid; gap: 0; margin: 0 0 .3rem; }
+  .sched .row { display: grid; grid-template-columns: 4.2rem 1fr; gap: .7rem; padding: .32rem 0; border-bottom: 1px dashed var(--border); }
+  .sched .row:last-child { border-bottom: none; }
+  .sched .t { font-family: var(--font-mono); font-size: .8rem; color: var(--accent-ink); font-variant-numeric: tabular-nums; font-weight: 600; }
+  .sched .a { font-size: .9rem; }
+  .sched .a strong { font-weight: 700; }
+
+  .note { font-size: .9rem; background: var(--surface-2); border-radius: 9px; padding: .6rem .75rem; margin: .7rem 0 0; }
+  .note.crit { background: var(--crit-bg); }
+  .note.good { background: var(--good-bg); }
+  .note .lbl { font-family: var(--font-mono); font-size: .66rem; text-transform: uppercase; letter-spacing: .07em; font-weight: 700; display: block; margin-bottom: .2rem; }
+  .note.crit .lbl { color: var(--crit); }
+  .note.good .lbl { color: var(--good); }
+  .see { font-size: .9rem; margin: .7rem 0 0; }
+  .see .lbl { font-family: var(--font-mono); font-size: .66rem; text-transform: uppercase; letter-spacing: .07em; font-weight: 700; color: var(--muted); }
+
+  /* ---- Practical / generic details ---- */
+  .stack { display: grid; gap: .7rem; }
+  details.panel { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; box-shadow: var(--shadow); overflow: hidden; }
+  details.panel > summary { list-style: none; cursor: pointer; padding: .85rem 1rem; font-weight: 700; font-size: 1rem; display: flex; align-items: center; justify-content: space-between; gap: .6rem; }
+  details.panel > summary::-webkit-details-marker { display: none; }
+  details.panel > summary::after { content: "+"; font-family: var(--font-mono); color: var(--accent); font-size: 1.2rem; line-height: 1; }
+  details.panel[open] > summary::after { content: "\2212"; }
+  .panel-body { padding: 0 1rem 1.1rem; border-top: 1px solid var(--border); }
+  .panel-body > *:first-child { margin-top: .9rem; }
+  .panel-body ul { margin: .4rem 0; padding-left: 1.1rem; }
+  .panel-body li { margin: .3rem 0; font-size: .93rem; }
+  .panel-body p { font-size: .93rem; }
+  .kv { font-size: .9rem; }
+  .kv b { font-weight: 700; }
+
+  .checklist { list-style: none; padding: 0; margin: .4rem 0; }
+  .checklist li { position: relative; padding-left: 1.7rem; margin: .4rem 0; font-size: .93rem; }
+  .checklist li::before { content: ""; position: absolute; left: 0; top: .12em; width: 1.05rem; height: 1.05rem; border: 1.5px solid var(--accent); border-radius: 4px; }
+
+  /* ---- Accommodation priority ---- */
+  .prio { display: grid; gap: .55rem; }
+  .prio-item { display: grid; grid-template-columns: auto 1fr; gap: .8rem; align-items: start; background: var(--surface); border: 1px solid var(--border); border-radius: 11px; padding: .75rem .9rem; box-shadow: var(--shadow); }
+  .prio-rank { font-family: var(--font-mono); font-weight: 700; font-size: .95rem; width: 2rem; height: 2rem; display: grid; place-items: center; border-radius: 8px; color: #fff; }
+  .prio-rank.r-crit { background: var(--crit); } .prio-rank.r-warn { background: var(--warn); } .prio-rank.r-good { background: var(--good); }
+  .prio-city { font-weight: 700; font-size: .98rem; }
+  .prio-when { font-family: var(--font-mono); font-size: .74rem; color: var(--muted); }
+  .prio-why { font-size: .88rem; color: var(--muted); margin-top: .15rem; }
+
+  a.inline { color: var(--accent-ink); text-decoration: underline; text-underline-offset: 2px; }
+  strong.hl { background: var(--accent-soft); padding: 0 .2rem; border-radius: 3px; }
+
+  .foot { margin: 2.6rem 0 3rem; padding-top: 1.4rem; border-top: 1px solid var(--border); color: var(--muted); font-size: .82rem; }
+  .foot .mono { font-size: .78rem; }
+
+  /* ---- Map ---- */
+  .map-wrap { overflow-x: auto; border: 1px solid var(--border); border-radius: 14px; background: var(--surface); box-shadow: var(--shadow); -webkit-overflow-scrolling: touch; break-inside: avoid; }
+  .map-svg { display: block; width: 100%; min-width: 32rem; height: auto; }
+  .map-hint { font-size: .82rem; color: var(--muted); margin: .6rem 0 0; }
+  .map-legend { display: flex; flex-wrap: wrap; gap: .45rem 1.1rem; margin-top: .7rem; font-size: .8rem; color: var(--muted); }
+  .map-legend > span { display: inline-flex; align-items: center; gap: .4rem; }
+  .lg-dot { width: .7rem; height: .7rem; border-radius: 50%; background: var(--accent); }
+  .lg-ring { width: .7rem; height: .7rem; border-radius: 50%; border: 2px solid var(--accent); box-sizing: border-box; }
+  .lg-dia { width: .62rem; height: .62rem; border: 2px solid var(--crit); transform: rotate(45deg); box-sizing: border-box; }
+  .lg-line { width: 1.4rem; border-top: 3px solid var(--accent); }
+  .lg-line.dash { border-top-style: dashed; }
+  .m-grat line { stroke: var(--border); stroke-width: 1; opacity: .55; }
+  .m-route { fill: none; stroke: var(--accent); stroke-width: 3.4; stroke-linejoin: round; stroke-linecap: round; }
+  .m-route.ret { stroke-dasharray: 7 6; opacity: .85; }
+  .m-arrow { fill: var(--accent); opacity: .9; }
+  .m-night { fill: var(--accent); }
+  .m-night-num { fill: #fff; }
+  .m-home { fill: var(--accent-ink); stroke: var(--surface); stroke-width: 2.5; }
+  .m-sight { fill: var(--surface); stroke: var(--accent); stroke-width: 2.2; }
+  .m-border { fill: var(--surface); stroke: var(--crit); stroke-width: 2.2; }
+  .m-label { fill: var(--text); font-family: var(--font-body); font-weight: 600; font-size: 15px; }
+  .m-label.sight { fill: var(--muted); font-weight: 500; font-size: 13px; }
+  .m-country { fill: var(--muted); font-family: var(--font-body); font-weight: 700; font-size: 14px; letter-spacing: .14em; opacity: .5; }
+  .m-sea-label { fill: var(--accent); opacity: .42; font-style: italic; font-size: 13px; letter-spacing: .12em; }
+  .m-scale { stroke: var(--muted); stroke-width: 2; }
+  .m-scale-t { fill: var(--muted); font-family: var(--font-mono); font-size: 12px; }
+  .node { cursor: pointer; }
+  .m-hit { fill: transparent; pointer-events: all; }
+  .node:hover .m-night, .node:focus-visible .m-night { stroke: var(--accent-ink); stroke-width: 3; }
+  .node:hover .m-home, .node:focus-visible .m-home { stroke: var(--accent); }
+  .node:focus-visible .m-hit { stroke: var(--accent-ink); stroke-width: 2; }
+  details.day { scroll-margin-top: 4rem; }
+  @keyframes flashcard { 0% { background: var(--accent-soft); } 100% { background: var(--surface); } }
+  details.day.flash { animation: flashcard 1.5s ease-out; }
+  @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .m-night-num { fill: #0F1518; } }
+  :root[data-theme="dark"] .m-night-num { fill: #0F1518; }
+  @media (prefers-reduced-motion: reduce) { details.day.flash { animation: none; } }
+
+  /* ---- Print / PDF ---- */
+  @media print {
+    nav.bar, .toolbar { display: none !important; }
+    body { background: #fff; color: #000; }
+    details.day > .day-body, details.panel > .panel-body { display: block !important; }
+    details.day:not([open]) > summary ~ *, details.panel:not([open]) > summary ~ * { display: block !important; }
+    .alert, .prio-item, .tscroll, details.day, details.panel { break-inside: avoid; box-shadow: none; }
+  }
+</style>
+
+<div class="wrap">
+  <header class="masthead">
+    <p class="eyebrow">Yol Rehberi &middot; İstanbul çıkışlı</p>
+    <h1 class="title">Balkanlar Turu</h1>
+    <p class="subtitle">2&ndash;12 Ağustos 2026 &middot; 2 aile / 7 kişi &middot; 2 araç &middot; 10 gece</p>
+    <div class="metrics" aria-label="Tur özeti">
+      <div class="metric"><div class="n">~3.000</div><div class="l">km</div></div>
+      <div class="metric"><div class="n">~44 s</div><div class="l">sürüş</div></div>
+      <div class="metric"><div class="n">8</div><div class="l">ülke</div></div>
+      <div class="metric"><div class="n">10</div><div class="l">sınır</div></div>
+    </div>
+  </header>
+</div>
+
+<nav class="bar" aria-label="Bölümler">
+  <div class="bar-inner">
+    <a href="#uyari">Uyarılar</a>
+    <a href="#harita">Harita</a>
+    <a href="#guzergah">Güzergah</a>
+    <a href="#gunler">Gün gün</a>
+    <a href="#sinir">Sınırlar</a>
+    <a href="#pratik">Pratik</a>
+    <a href="#konaklama">Konaklama</a>
+  </div>
+</nav>
+
+<div class="wrap">
+
+  <!-- ============ UYARILAR ============ -->
+  <section id="uyari">
+    <div class="sec-head"><span class="sec-num">01</span><h2>Önce bunları çözün</h2></div>
+    <div class="alerts">
+      <div class="alert crit">
+        <h3><span class="tag">Bloke edici</span> Çok girişli Schengen vizesi</h3>
+        <p>Rota Schengen'e <strong>üç ayrı kez</strong> giriyor: Yunanistan (3 Ağu), Hırvatistan/Dubrovnik (7 Ağu), Bulgaristan (11 Ağu). Bulgaristan 1 Ocak 2025'te kara sınırları dahil Schengen'e girdi.</p>
+        <p>Tek girişli vizeyle bu tur <strong>yapılamaz</strong>. 7 kişinin de <strong>en az 3 girişli, tercihen çok girişli</strong> vizesi olmalı. Türkiye'den Balkanlar'a vizesiz kara rotası yoktur.</p>
+        <p class="q">Vizesiz (pasaportla): K. Makedonya, Arnavutluk, Karadağ, Bosna Hersek, Sırbistan.</p>
+      </div>
+      <div class="alert warn">
+        <h3><span class="tag">Süre etkisi</span> EES — biyometrik sınır</h3>
+        <p>AB Giriş/Çıkış Sistemi 10 Nisan 2026'da tam yürürlükte. İlk kayıtta parmak izi + yüz taraması, kişi başı ~3&ndash;7 dk. <strong>7 kişi için ilk kayıt 3 Ağustos İpsala'da</strong> — sınıra en az 1,5&ndash;2 saat ayırın.</p>
+      </div>
+      <div class="alert crit">
+        <h3><span class="tag">7 Ağu Cuma</span> Debeli Brijeg sınırı</h3>
+        <p>Kotor&rarr;Dubrovnik sınırında kuyruklar <strong>Cuma ve Pazar</strong> zirve yapar (Ağustos'ta 1&ndash;3 s, zirvede 4&ndash;5 s). Sizin geçişiniz tam Cuma. Ayrıca sonraki <strong>Brgat&ndash;Ivanica kapısı 19:00'da kapanır</strong> ve sadece binek araç alır. Sabah kuyruk kontrolüne bağlı A/B planı <a href="#g7" class="inline">7. günde</a>.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ HARİTA ============ -->
+  <section id="harita">
+    <div class="sec-head"><span class="sec-num">02</span><h2>Rota haritası</h2></div>
+    <p class="sec-sub">Kuşbakışı güzergah — İstanbul çıkışlı halka. Numaralı duraklar geceleme; üzerine dokununca o günün programına gider.</p>
+    <div class="note">
+      <span class="lbl mono" style="color:var(--accent-ink)">Gerçek harita</span>
+      Kaydırılabilir, yakınlaştırılabilir <b>etkileşimli harita</b> ayrı dosyada:
+      <a class="btn" href="balkan-turu-harita.html" style="display:inline-block;text-decoration:none;margin:.25rem 0 .1rem">🗺️ Etkileşimli haritayı aç &rarr;</a><br>
+      <span style="color:var(--muted)">İnternet ister. Aşağıdaki kuşbakışı harita tamamen çevrimdışı çalışır — yol üstü için o yeterli.</span>
+    </div>
+    <div class="map-wrap">
+      <svg id="routeMap" class="map-svg" viewBox="0 0 980 604" role="img" aria-label="İstanbul çıkışlı Balkanlar turu rotası: 10 gecelik halka güzergah haritası, sahil hattından gidip iç hattan dönüş"></svg>
+    </div>
+    <p class="map-hint">&larr; Dar ekranda yatay kaydırarak tüm rotayı görebilirsiniz.</p>
+    <div class="map-legend" aria-hidden="true">
+      <span><span class="lg-dot"></span> Geceleme</span>
+      <span><span class="lg-ring"></span> Ara durak / görülecek</span>
+      <span><span class="lg-dia"></span> Sınır kapısı</span>
+      <span><span class="lg-line"></span> Gidiş &middot; sahil</span>
+      <span><span class="lg-line dash"></span> Dönüş &middot; iç hat</span>
+    </div>
+  </section>
+
+  <!-- ============ GÜZERGAH ============ -->
+  <section id="guzergah">
+    <div class="sec-head"><span class="sec-num">03</span><h2>Güzergah</h2></div>
+    <p class="sec-sub">Yolda 9 konaklama (2 Ağustos İstanbul gecesi hariç). Sürüş süreleri sınır beklemesi hariçtir.</p>
+    <div class="tscroll">
+      <table>
+        <thead>
+          <tr><th>Gece</th><th>Tarih</th><th>Konaklama</th><th>Ülke</th><th>Sürüş</th><th>Sınır</th></tr>
+        </thead>
+        <tbody>
+          <tr><td class="num">1</td><td class="mono">2 Ağu&nbsp;Paz</td><td>İstanbul <span class="chip">çıkış</span></td><td><span class="cc">TR</span></td><td>&mdash;</td><td>&mdash;</td></tr>
+          <tr><td class="num">2</td><td class="mono">3 Ağu&nbsp;Pzt</td><td>Kesriye</td><td><span class="cc">GR</span></td><td><span class="load crit">~9 s</span></td><td><span class="chip crit">İpsala +EES</span></td></tr>
+          <tr><td class="num">3</td><td class="mono">4 Ağu&nbsp;Sal</td><td>Ohri</td><td><span class="cc">MK</span></td><td><span class="load good">~3 s</span></td><td><span class="chip">Medžitlija</span></td></tr>
+          <tr><td class="num">4</td><td class="mono">5 Ağu&nbsp;Çar</td><td>İşkodra</td><td><span class="cc">AL</span></td><td><span class="load warn">~5 s</span></td><td><span class="chip">Qafë Thanë</span></td></tr>
+          <tr><td class="num">5</td><td class="mono">6 Ağu&nbsp;Per</td><td>Kotor <span class="chip">Muo/Prčanj</span></td><td><span class="cc">ME</span></td><td><span class="load cau">~4 s</span></td><td><span class="chip">Sukobin</span></td></tr>
+          <tr><td class="num">6</td><td class="mono">7 Ağu&nbsp;Cum</td><td>Trebinje</td><td><span class="cc">BA</span></td><td><span class="load crit">~3 s</span></td><td><span class="chip crit">Debeli Brijeg</span></td></tr>
+          <tr><td class="num">7</td><td class="mono">8 Ağu&nbsp;Cmt</td><td>Mostar</td><td><span class="cc">BA</span></td><td><span class="load good">~2 s</span></td><td>&mdash;</td></tr>
+          <tr><td class="num">8</td><td class="mono">9 Ağu&nbsp;Paz</td><td>Saraybosna</td><td><span class="cc">BA</span></td><td><span class="load good">~2,5 s</span></td><td>&mdash;</td></tr>
+          <tr><td class="num">9</td><td class="mono">10 Ağu&nbsp;Pzt</td><td>Belgrad</td><td><span class="cc">RS</span></td><td><span class="load warn">~5&ndash;6 s</span></td><td><span class="chip">Kotroman</span></td></tr>
+          <tr><td class="num">10</td><td class="mono">11 Ağu&nbsp;Sal</td><td>Sofya</td><td><span class="cc">BG</span></td><td><span class="load cau">~4 s</span></td><td><span class="chip">Kalotina +EES</span></td></tr>
+          <tr><td class="num">&mdash;</td><td class="mono">12 Ağu&nbsp;Çar</td><td>İstanbul <span class="chip">dönüş</span></td><td><span class="cc">TR</span></td><td><span class="load warn">~6,5 s</span></td><td><span class="chip crit">Kapıkule</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="note" style="margin-top:.9rem">
+      <span class="lbl mono" style="color:var(--accent-ink)">Üsküp neden yok?</span>
+      Bilinçli atlandı. Rota batıya ilerliyor, Üsküp kuzeydoğuda kalıyor; dönüş bacağı da (Belgrad&rarr;Sofya) oradan geçmiyor. Bu turda Üsküp'e mantıklı bir yer yok.
+    </div>
+  </section>
+
+  <!-- ============ GÜN GÜN ============ -->
+  <section id="gunler">
+    <div class="sec-head"><span class="sec-num">04</span><h2>Gün gün program</h2></div>
+    <p class="sec-sub">Saatler öneridir, sınır kuyruklarına göre kayabilir.</p>
+    <div class="toolbar"><button class="btn" id="toggleAll" type="button">Tümünü aç</button></div>
+    <div class="days" id="days">
+
+      <details class="day" id="g2">
+        <summary>
+          <span class="day-no">Hzr</span>
+          <span class="day-main"><span class="day-route">İstanbul — hazırlık gecesi</span><span class="day-date">2 Ağu Paz</span></span>
+          <span class="day-meta"><span class="load good">Ev</span></span>
+        </summary>
+        <div class="day-body">
+          <ul class="checklist">
+            <li>İki aracın <b>yeşil kartı</b> hazır, rotadaki ülkeler kapsamda</li>
+            <li><b>Bulgaristan e-vinyeti</b> iki araç için <span class="mono">bgtoll.bg</span>'den alındı (7 gün, €7,67/araç)</li>
+            <li>7 pasaportun Schengen vizesi ve <b>giriş sayısı</b> teyit edildi</li>
+            <li>Araç bakımı: lastik, fren, yağ, klima, yedek lastik</li>
+            <li>Reflektif yelek, üçgen, ilk yardım, yangın söndürücü</li>
+            <li>Konaklama adresleri + ev sahibi telefonları <b>çevrimdışı</b> kayıtlı</li>
+            <li>eSIM / roaming ayarlı</li>
+          </ul>
+          <div class="note crit"><span class="lbl">Erken yatın</span>Yarın 04:30 kalkış.</div>
+        </div>
+      </details>
+
+      <details class="day" id="g3">
+        <summary>
+          <span class="day-no">1</span>
+          <span class="day-main"><span class="day-route">İstanbul → Kesriye</span><span class="day-date">3 Ağu Pzt</span></span>
+          <span class="day-meta"><span class="load crit">Çok ağır</span><span class="day-km">~820 km · ~9 s</span></span>
+        </summary>
+        <div class="day-body">
+          <div class="sched">
+            <div class="row"><span class="t">04:30</span><span class="a"><strong>İstanbul'dan çıkış.</strong> Bu saat pazarlık konusu değil</span></div>
+            <div class="row"><span class="t">08:00</span><span class="a">İpsala Sınır Kapısı — Pazartesi sabahı sakin</span></div>
+            <div class="row"><span class="t">08:00</span><span class="a"><strong>EES ilk kaydı</strong> — 7 kişi, en az 1,5 saat</span></div>
+            <div class="row"><span class="t">11:30</span><span class="a">Kavala — öğle molası + kısa gezi</span></div>
+            <div class="row"><span class="t">15:00</span><span class="a">Selanik çevre yolu (şehre girmeyin)</span></div>
+            <div class="row"><span class="t">~18:00</span><span class="a"><strong>Kesriye'ye varış</strong></span></div>
+          </div>
+          <p class="see"><span class="lbl">Kavala:</span> Panagia eski mahallesi, kale, Kamares su kemerleri, <b>Kavalalı Mehmet Ali Paşa'nın doğduğu ev</b>. Limanda balık.</p>
+          <div class="note crit"><span class="lbl">Uyarı</span>İki sürücü dönüşümlü, 3 saatte bir mola. Farları açık tutun (radar yoğun). Konaklamaya <b>geç check-in</b> bildirin.</div>
+        </div>
+      </details>
+
+      <details class="day" id="g4">
+        <summary>
+          <span class="day-no">2</span>
+          <span class="day-main"><span class="day-route">Kesriye → Ohri</span><span class="day-date">4 Ağu Sal</span></span>
+          <span class="day-meta"><span class="load good">Rahat</span><span class="day-km">~155 km · ~3 s</span></span>
+        </summary>
+        <div class="day-body">
+          <div class="sched">
+            <div class="row"><span class="t">09:00</span><span class="a">Kesriye sabah gezisi</span></div>
+            <div class="row"><span class="t">11:45</span><span class="a">Niki&ndash;Medžitlija sınırı (24 s açık, sakin)</span></div>
+            <div class="row"><span class="t">12:30</span><span class="a">Manastır (Bitola) — öğle + gezi</span></div>
+            <div class="row"><span class="t">~16:45</span><span class="a"><strong>Ohri'ye varış</strong></span></div>
+          </div>
+          <p class="see"><span class="lbl">Manastır:</span> Şirok Sokak yaya caddesi, Eski Çarşı, saat kulesi. <b>Manastır Askerî İdadisi</b> (Atatürk 1896&ndash;99). Şehir dışı: Heraclea Lyncestis antik kenti.</p>
+          <p class="see"><span class="lbl">Ohri akşam:</span> Eski şehir, göl kenarı yemek, gün batımında <b>Sveti Jovan Kaneo</b> kilisesi.</p>
+        </div>
+      </details>
+
+      <details class="day" id="g5">
+        <summary>
+          <span class="day-no">3</span>
+          <span class="day-main"><span class="day-route">Ohri → İşkodra</span><span class="day-date">5 Ağu Çar</span></span>
+          <span class="day-meta"><span class="load warn">Yüklü</span><span class="day-km">~250 km · ~5 s</span></span>
+        </summary>
+        <div class="day-body">
+          <div class="sched">
+            <div class="row"><span class="t">08:00</span><span class="a">Ohri sabah gezisi</span></div>
+            <div class="row"><span class="t">10:15</span><span class="a">Kafasan&ndash;Qafë Thanë sınırı (24 s açık)</span></div>
+            <div class="row"><span class="t">12:30</span><span class="a">Tiran — kısa mola + öğle</span></div>
+            <div class="row"><span class="t">14:45</span><span class="a"><strong>Krujë</strong> — Osmanlı durağı</span></div>
+            <div class="row"><span class="t">~17:45</span><span class="a"><strong>İşkodra'ya varış</strong></span></div>
+          </div>
+          <p class="see"><span class="lbl">Krujë (2 s):</span> Yolun tam üzerinde. <b>İskender Bey Kalesi ve Müzesi</b>, dağ yamacındaki <b>Osmanlı eski çarşısı</b> (halı, bakır, antika), Etnografya Müzesi. Yarım güne Tiran'dan iyi oturur.</p>
+          <p class="see"><span class="lbl">Tiran:</span> Skanderbeg Meydanı, Et'hem Bey Camii, saat kulesi. Uzun durmayın.</p>
+        </div>
+      </details>
+
+      <details class="day" id="g6">
+        <summary>
+          <span class="day-no">4</span>
+          <span class="day-main"><span class="day-route">İşkodra → Kotor</span><span class="day-date">6 Ağu Per</span></span>
+          <span class="day-meta"><span class="load cau">Orta</span><span class="day-km">~195 km · ~4 s</span></span>
+        </summary>
+        <div class="day-body">
+          <div class="sched">
+            <div class="row"><span class="t">08:30</span><span class="a">Rozafa Kalesi (İşkodra)</span></div>
+            <div class="row"><span class="t">10:15</span><span class="a">Muriqan&ndash;Sukobin sınırı — <strong>erken geçin</strong></span></div>
+            <div class="row"><span class="t">11:30</span><span class="a">Sahil: Ulcinj → Bar → Budva (öğle molası)</span></div>
+            <div class="row"><span class="t">~16:00</span><span class="a"><strong>Kotor körfezine varış</strong></span></div>
+          </div>
+          <p class="see"><span class="lbl">Kotor akşam:</span> Eski şehir, Aziz Tryphon Katedrali, <b>kale merdivenleri</b> (1350 basamak, körfez manzarası — serinde çıkın, su alın).</p>
+          <div class="note"><span class="lbl mono" style="color:var(--accent-ink)">Not</span>Kotor'a yalnızca bir öğleden sonra kalıyor; Perast &amp; Lovćen bu programa sığmıyor. 2. gece eklenirse bunlar kazanılır.</div>
+        </div>
+      </details>
+
+      <details class="day" id="g7">
+        <summary>
+          <span class="day-no">5</span>
+          <span class="day-main"><span class="day-route">Kotor → Dubrovnik → Trebinje</span><span class="day-date">7 Ağu Cum</span></span>
+          <span class="day-meta"><span class="load crit">Sınır riski</span><span class="day-km">~110 km · ~3 s</span></span>
+        </summary>
+        <div class="day-body">
+          <div class="note crit"><span class="lbl">06:00 — kalkmadan önce</span><span class="mono">nakordoni.eu</span> veya <span class="mono">borderalarm.com</span>'dan Debeli Brijeg kuyruğunu kontrol edin. Karar buna göre:</div>
+          <p class="see"><span class="lbl" style="color:var(--good)">✓ A planı — kuyruk 1,5 saatten kısaysa</span></p>
+          <div class="sched">
+            <div class="row"><span class="t">06:30</span><span class="a">Kotor'dan çıkış</span></div>
+            <div class="row"><span class="t">07:30</span><span class="a">Debeli Brijeg — 08:00 öncesi kuyruk kısa</span></div>
+            <div class="row"><span class="t">09:30</span><span class="a">Dubrovnik, otoparka giriş + gezi</span></div>
+            <div class="row"><span class="t">16:30</span><span class="a">Çıkış → Brgat&ndash;Ivanica (19:00'a bol vakit)</span></div>
+            <div class="row"><span class="t">17:30</span><span class="a"><strong>Trebinje'ye varış</strong></span></div>
+          </div>
+          <div class="note crit"><span class="lbl">🔄 B planı — kuyruk 1,5 saatten uzunsa</span>Dubrovnik'i o gün iptal edin. <b>Sitnica&ndash;Zupci</b> kapısıyla Kotor'dan doğrudan Trebinje'ye geçin (~1,5 s, ortak kapı, hızlı). Dubrovnik'i <b>yarın sabah 08:00</b> Trebinje'den erken gün gezisiyle yapın (Brgat üzeri 40 dk) — kuyruksuz ve kalabalıksız.</div>
+          <p class="see"><span class="lbl">Dubrovnik:</span> Sur yürüyüşü (2 km, sabah erken — gölge yok), Stradun, Onofrio Çeşmesi, Lovrijenac Kalesi. Otopark eski şehir dışında, iki araç için yer arayın.</p>
+          <p class="see"><span class="lbl">Trebinje:</span> Eski şehir, çınarlı meydan, <b>Arslanağa Köprüsü</b>, tepedeki manastır. Turun en ucuz akşamı.</p>
+        </div>
+      </details>
+
+      <details class="day" id="g8">
+        <summary>
+          <span class="day-no">6</span>
+          <span class="day-main"><span class="day-route">Trebinje → Mostar</span><span class="day-date">8 Ağu Cmt</span></span>
+          <span class="day-meta"><span class="load good">Rahat</span><span class="day-km">~95 km · ~2 s</span></span>
+        </summary>
+        <div class="day-body">
+          <div class="sched">
+            <div class="row"><span class="t">10:30</span><span class="a">Trebinje çıkış, Bileća üzeri</span></div>
+            <div class="row"><span class="t">12:30</span><span class="a">Mostar'a varış, yerleşme</span></div>
+            <div class="row"><span class="t">14:00</span><span class="a"><strong>Blagaj</strong> (12 km güney)</span></div>
+            <div class="row"><span class="t">akşam</span><span class="a">Mostar eski şehir</span></div>
+          </div>
+          <p class="see"><span class="lbl">Blagaj:</span> Buna Nehri kaynağında, kayalık dibindeki <b>Blagaj Tekkesi</b> — bölgenin en etkileyici yeri.</p>
+          <p class="see"><span class="lbl">Mostar:</span> <b>Stari Most</b>, Kujundžiluk bakırcılar çarşısı, Koski Mehmed Paşa Camii (minareden en iyi fotoğraf). Akşam köprü ışıklı — yemeği manzaralı yiyin.</p>
+        </div>
+      </details>
+
+      <details class="day" id="g9">
+        <summary>
+          <span class="day-no">7</span>
+          <span class="day-main"><span class="day-route">Mostar → Saraybosna</span><span class="day-date">9 Ağu Paz</span></span>
+          <span class="day-meta"><span class="load good">Rahat</span><span class="day-km">~130 km · ~2,5 s</span></span>
+        </summary>
+        <div class="day-body">
+          <div class="sched">
+            <div class="row"><span class="t">08:00</span><span class="a">Mostar sabahı (köprü kalabalıksızken)</span></div>
+            <div class="row"><span class="t">09:30</span><span class="a">Çıkış, M17 Neretva vadisi</span></div>
+            <div class="row"><span class="t">11:00</span><span class="a">Konjic molası (Osmanlı taş köprü)</span></div>
+            <div class="row"><span class="t">~12:30</span><span class="a"><strong>Saraybosna'ya varış</strong></span></div>
+          </div>
+          <p class="see"><span class="lbl">Yol:</span> M17 Neretva vadisi — turun en manzaralı bacaklarından. Virajlı, acele etmeyin.</p>
+          <p class="see"><span class="lbl">Saraybosna:</span> Başçarşı, <b>Gazi Hüsrev Bey Camii</b>, Sebilj, Kazandžiluk, Latin Köprüsü (I. Dünya Savaşı suikastı), Vijećnica. Akşam ćevapi. Gün batımı: Sarı Kale.</p>
+        </div>
+      </details>
+
+      <details class="day" id="g10">
+        <summary>
+          <span class="day-no">8</span>
+          <span class="day-main"><span class="day-route">Saraybosna → Belgrad</span><span class="day-date">10 Ağu Pzt</span></span>
+          <span class="day-meta"><span class="load warn">Yüklü</span><span class="day-km">~300 km · ~5&ndash;6 s</span></span>
+        </summary>
+        <div class="day-body">
+          <div class="sched">
+            <div class="row"><span class="t">08:30</span><span class="a">Tünel Müzesi (kuşatma tüneli)</span></div>
+            <div class="row"><span class="t">12:30</span><span class="a"><strong>Višegrad</strong> — öğle molası</span></div>
+            <div class="row"><span class="t">14:00</span><span class="a">Vardište&ndash;Kotroman sınırı</span></div>
+            <div class="row"><span class="t">~18:00</span><span class="a"><strong>Belgrad'a varış</strong></span></div>
+          </div>
+          <div class="note good"><span class="lbl">★ Rota tercihi</span>Zvornik üzeri ~45 dk kısa, ama <b>Višegrad rotasını öneriyorum</b>: <b>Sokollu Mehmed Paşa Köprüsü</b> (Mimar Sinan, UNESCO, Ivo Andrić'in <i>Drina Köprüsü</i> romanı). Ekstra süreye değer.</div>
+          <p class="see"><span class="lbl">Belgrad akşam:</span> Kalemegdan Kalesi (Sava+Tuna, gün batımı), Knez Mihailova, Skadarlija bohem sokağı (yemek).</p>
+        </div>
+      </details>
+
+      <details class="day" id="g11">
+        <summary>
+          <span class="day-no">9</span>
+          <span class="day-main"><span class="day-route">Belgrad → Sofya</span><span class="day-date">11 Ağu Sal</span></span>
+          <span class="day-meta"><span class="load cau">Orta</span><span class="day-km">~395 km · ~4 s</span></span>
+        </summary>
+        <div class="day-body">
+          <div class="sched">
+            <div class="row"><span class="t">09:00</span><span class="a">Belgrad sabahı</span></div>
+            <div class="row"><span class="t">15:00</span><span class="a">Gradina&ndash;Kalotina sınırı</span></div>
+            <div class="row"><span class="t">~17:00</span><span class="a"><strong>Sofya'ya varış</strong></span></div>
+          </div>
+          <p class="see"><span class="lbl">Belgrad sabah:</span> Aziz Sava Tapınağı, Bajraklı Camii (şehirdeki tek Osmanlı camii).</p>
+          <div class="note crit"><span class="lbl">Sınırdan önce</span>Bulgaristan e-vinyeti iki araç için de aktif mi teyit edin — plaka kameraları anında kontrol ediyor, cezası yüksek.</div>
+          <p class="see"><span class="lbl">Sofya akşam:</span> Aleksandr Nevski Katedrali, <b>Banya Başı Camii</b> (1566, Mimar Sinan), antik Serdika (metro içinde), Vitoşa Bulvarı. Yarın erken kalkış — aracı yakına park edin.</p>
+        </div>
+      </details>
+
+      <details class="day" id="g12">
+        <summary>
+          <span class="day-no">10</span>
+          <span class="day-main"><span class="day-route">Sofya → İstanbul (dönüş)</span><span class="day-date">12 Ağu Çar</span></span>
+          <span class="day-meta"><span class="load warn">Yüklü + sınır</span><span class="day-km">~550 km · ~6,5 s</span></span>
+        </summary>
+        <div class="day-body">
+          <div class="sched">
+            <div class="row"><span class="t">06:30</span><span class="a"><strong>Sofya'dan çıkış</strong> — erken kalkış kritik</span></div>
+            <div class="row"><span class="t">08:00</span><span class="a">Plovdiv (isteğe bağlı 1 s mola)</span></div>
+            <div class="row"><span class="t">11:00</span><span class="a">Kapıkule — EES çıkış + Türkiye girişi (1&ndash;3 s)</span></div>
+            <div class="row"><span class="t">~16:00</span><span class="a"><strong>İstanbul'a varış</strong></span></div>
+          </div>
+          <div class="note crit"><span class="lbl">Kapıkule</span>Ağustos 2. haftasında dönüş yoğunluğu başlıyor. <span class="mono">trakyasinirlari.com</span>'dan canlı durumu izleyin. Sabah erken en iyisi.</div>
+          <p class="see"><span class="lbl">Plovdiv:</span> Roma tiyatrosu, renkli konaklar, Kapana mahallesi. Acele varsa atlayın — Kapıkule'ye erken varmak daha kıymetli.</p>
+        </div>
+      </details>
+
+    </div>
+  </section>
+
+  <!-- ============ SINIRLAR ============ -->
+  <section id="sinir">
+    <div class="sec-head"><span class="sec-num">05</span><h2>Sınır kapıları</h2></div>
+    <div class="tscroll">
+      <table>
+        <thead><tr><th>Tarih</th><th>Kapı</th><th>Yön</th><th>Saat</th><th>Not</th></tr></thead>
+        <tbody>
+          <tr><td class="mono">3 Ağu</td><td>İpsala&ndash;Kipoi</td><td class="mono">TR→GR</td><td class="mono">24 s</td><td>EES ilk kayıt</td></tr>
+          <tr><td class="mono">4 Ağu</td><td>Niki&ndash;Medžitlija</td><td class="mono">GR→MK</td><td class="mono">24 s</td><td>Sakin, TIR az</td></tr>
+          <tr><td class="mono">5 Ağu</td><td>Kafasan&ndash;Qafë Thanë</td><td class="mono">MK→AL</td><td class="mono">24 s</td><td>Genelde hızlı</td></tr>
+          <tr><td class="mono">6 Ağu</td><td>Muriqan&ndash;Sukobin</td><td class="mono">AL→ME</td><td class="mono">24 s</td><td>Sabah erken geçin</td></tr>
+          <tr><td class="mono">7 Ağu</td><td>Debeli Brijeg</td><td class="mono">ME→HR</td><td class="mono">24 s</td><td><span class="chip crit">En riskli — Cuma</span></td></tr>
+          <tr><td class="mono">7 Ağu</td><td>Brgat&ndash;Ivanica</td><td class="mono">HR→BA</td><td class="mono">07&ndash;19</td><td><span class="chip warn">Sadece binek araç</span></td></tr>
+          <tr><td class="mono">10 Ağu</td><td>Vardište&ndash;Kotroman</td><td class="mono">BA→RS</td><td class="mono">24 s</td><td>Višegrad rotası</td></tr>
+          <tr><td class="mono">11 Ağu</td><td>Gradina&ndash;Kalotina</td><td class="mono">RS→BG</td><td class="mono">24 s</td><td>E-vinyet hazır olsun</td></tr>
+          <tr><td class="mono">12 Ağu</td><td>Kapitan Andreevo&ndash;Kapıkule</td><td class="mono">BG→TR</td><td class="mono">24 s</td><td><span class="chip crit">Dönüş yoğunluğu</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="note" style="margin-top:.9rem"><span class="lbl mono" style="color:var(--accent-ink)">Canlı kuyruk takibi</span>
+      <span class="mono">nakordoni.eu</span> (HR&ndash;ME) · <span class="mono">borderalarm.com</span> (bölge) · <span class="mono">trakyasinirlari.com</span> (İpsala, Kapıkule)
+    </div>
+  </section>
+
+  <!-- ============ PRATİK ============ -->
+  <section id="pratik">
+    <div class="sec-head"><span class="sec-num">06</span><h2>Pratik notlar</h2></div>
+    <div class="stack">
+
+      <details class="panel">
+        <summary>Araç &amp; evraklar</summary>
+        <div class="panel-body">
+          <p><b>Her iki araç için:</b></p>
+          <ul class="checklist">
+            <li><b>Yeşil Kart</b> — tüm rota ülkeleri kapsamda, kodların üstü çizili değil</li>
+            <li>Ruhsat (araç sahibi sizde değilse <b>noter muvafakatnamesi</b>)</li>
+            <li>Ehliyet (uluslararası sürücü belgesi bulundurmak sorun çıkarmaz)</li>
+            <li>Reflektif yelek, üçgen, ilk yardım çantası, yedek ampul</li>
+            <li>Yangın söndürücü (BA/RS/MK'de zorunlu)</li>
+          </ul>
+          <div class="note crit"><span class="lbl">Kurallar</span>Tüm rotada <b>gündüz farı zorunlu</b> — sürekli kısa far açık gidin. Alkol limiti AL/MK/RS/BA'da neredeyse sıfır tolerans.</div>
+        </div>
+      </details>
+
+      <details class="panel">
+        <summary>Otoyol ücretleri &amp; vinyet</summary>
+        <div class="panel-body">
+          <div class="tscroll">
+            <table>
+              <thead><tr><th>Ülke</th><th>Sistem</th><th>Tahmini</th></tr></thead>
+              <tbody>
+                <tr><td>Yunanistan</td><td>Gişeli (A2)</td><td class="mono">~€15</td></tr>
+                <tr><td>K. Makedonya</td><td>Küçük gişe</td><td class="mono">~€2&ndash;4</td></tr>
+                <tr><td>Arnavutluk</td><td>Rotada gişe yok</td><td class="mono">€0</td></tr>
+                <tr><td>Karadağ</td><td>Sadece tüneller</td><td class="mono">€2,50/tünel</td></tr>
+                <tr><td>Hırvatistan</td><td>Sahil yolu (D8)</td><td class="mono">€0</td></tr>
+                <tr><td>Bosna Hersek</td><td>Gişe, nakit</td><td class="mono">~€4&ndash;6/100km</td></tr>
+                <tr><td>Sırbistan</td><td>Mesafe gişe</td><td class="mono">~€10&ndash;15</td></tr>
+                <tr><td>Bulgaristan</td><td><b>e-Vinyet</b></td><td class="mono">€7,67 / 7 gün</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="note crit"><span class="lbl">Bulgaristan e-vinyet</span><span class="mono">bgtoll.bg</span>'den <b>girmeden önce</b> alın (plakaya bağlı, fiziksel etiket yok). <b>Hafta sonu vinyeti size uymaz</b> (Cuma 12:00&ndash;Pazar 23:59). Salı-Çarşamba geçeceğiniz için <b>7 günlük €7,67</b> gerekir. İki araç = ~€15,34.</div>
+        </div>
+      </details>
+
+      <details class="panel">
+        <summary>Para birimleri</summary>
+        <div class="panel-body">
+          <div class="tscroll">
+            <table>
+              <thead><tr><th>Ülke</th><th>Para</th><th>Not</th></tr></thead>
+              <tbody>
+                <tr><td>Yunanistan</td><td class="mono">Euro €</td><td>&mdash;</td></tr>
+                <tr><td>K. Makedonya</td><td class="mono">MKD</td><td>~61 = €1</td></tr>
+                <tr><td>Arnavutluk</td><td class="mono">Lek</td><td>~100 = €1, euro kabul (kur kötü)</td></tr>
+                <tr><td>Karadağ</td><td class="mono">Euro €</td><td>AB dışı, euro kullanır</td></tr>
+                <tr><td>Hırvatistan</td><td class="mono">Euro €</td><td>2023'ten beri</td></tr>
+                <tr><td>Bosna Hersek</td><td class="mono">BAM</td><td>1€ = 1,96 KM sabit</td></tr>
+                <tr><td>Sırbistan</td><td class="mono">RSD</td><td>~117 = €1</td></tr>
+                <tr><td>Bulgaristan</td><td class="mono">Euro €</td><td><b>Leva geçersiz (Şub 2026)</b></td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="note good"><span class="lbl">Tavsiye</span>Yanınızda <b>euro nakit</b> bulundurun — 4 ülkede doğrudan, Bosna'da neredeyse her yerde geçer. MKD/Lek/RSD için ülkeye girince ATM'den az çekin.</div>
+        </div>
+      </details>
+
+      <details class="panel">
+        <summary>Yakıt &amp; sıcak</summary>
+        <div class="panel-body">
+          <p class="kv"><b>Ucuz:</b> Bosna, Sırbistan, K. Makedonya. <b>Pahalı:</b> Yunanistan, Hırvatistan, Karadağ.</p>
+          <p class="kv"><b>Taktik:</b> Pahalı ülkeye girmeden ucuz ülkede depoyu doldurun. Arnavutluk/Bosna dağlarında istasyon seyrek — depo yarıya inince doldurun.</p>
+          <div class="note crit"><span class="lbl">Ağustos sıcağı</span>Mostar, Trebinje, Belgrad 35&ndash;40°C. Gezileri 09&ndash;12 ve 17 sonrasına yığın, araçta bol su. Dubrovnik/Kotor eski şehir 10&ndash;16 arası kalabalık — erken saatler kritik.</div>
+        </div>
+      </details>
+
+      <details class="panel">
+        <summary>Acil &amp; iletişim</summary>
+        <div class="panel-body">
+          <p class="kv"><b>112</b> — tüm rotada geçerli tek acil numara.</p>
+          <ul>
+            <li><b>Sağlık:</b> 7 kişilik seyahat sağlık sigortası şart (Schengen zaten istiyor).</li>
+            <li><b>Telefon:</b> Bölgesel <b>eSIM</b> (Balkan paketi) en pratik — çoğu ülke AB dışı, roaming pahalı.</li>
+            <li><b>İki araç irtibatta kalsın:</b> Sınırlarda ayrı kuyruklara düşebilirsiniz; buluşma noktalarını önceden kararlaştırın.</li>
+          </ul>
+        </div>
+      </details>
+
+    </div>
+  </section>
+
+  <!-- ============ KONAKLAMA ============ -->
+  <section id="konaklama">
+    <div class="sec-head"><span class="sec-num">07</span><h2>Konaklama</h2></div>
+    <div class="note crit"><span class="lbl">Aciliyet</span>7 kişilik + iki araçlık otoparklı konaklama en hızlı tükenen kategori. Ağustos zirve sezon — aşağıdaki sıraya göre <b>hemen</b> rezerve edin. Vize netleşmediyse <b>yalnızca ücretsiz iptalli</b> yerler alın.</div>
+    <p class="sec-sub" style="margin-top:1rem">Rezervasyon önceliği (kıtlığa göre):</p>
+    <div class="prio">
+      <div class="prio-item"><div class="prio-rank r-crit">1</div><div><div class="prio-city">Kotor körfezi <span class="prio-when">· 6 Ağu</span></div><div class="prio-why">Bölgenin zirve talebi; 7 kişi + iki araç otopark çok kıt. <b>Dobrota</b> veya <b>Muo</b> öneriliyor (ucuz + otoparklı), Prčanj en ucuzu.</div></div></div>
+      <div class="prio-item"><div class="prio-rank r-crit">2</div><div><div class="prio-city">Mostar <span class="prio-when">· 8 Ağu Cmt</span></div><div class="prio-why">Küçük eski şehir + Cumartesi gecesi. Köprünün <b>batı yakası</b> daha geniş sokaklı, otopark kolay.</div></div></div>
+      <div class="prio-item"><div class="prio-rank r-crit">3</div><div><div class="prio-city">Ohri <span class="prio-when">· 4 Ağu</span></div><div class="prio-why">Bölge turizminin zirvesi, göl kenarı hızla doluyor. Otoparklı + eski şehre yürüme mesafesi.</div></div></div>
+      <div class="prio-item"><div class="prio-rank r-warn">4</div><div><div class="prio-city">Saraybosna <span class="prio-when">· 9 Ağu</span></div><div class="prio-why">Başçarşı çevresi/Bistrik ya da geniş sokaklı Marijin Dvor. İki araçlık otoparkı ev sahibine sorun.</div></div></div>
+      <div class="prio-item"><div class="prio-rank r-warn">5</div><div><div class="prio-city">Kesriye <span class="prio-when">· 3 Ağu</span></div><div class="prio-why">Küçük şehir, stok az. <b>Geç check-in</b> teyidi alın (9 saat sürüş sonrası geç varış). Otopark önceliğiniz olsun.</div></div></div>
+      <div class="prio-item"><div class="prio-rank r-good">6</div><div><div class="prio-city">Belgrad <span class="prio-when">· 10 Ağu</span></div><div class="prio-why">Stari Grad/Dorćol. Kapalı/özel otoparklı yer. Seçenek bol.</div></div></div>
+      <div class="prio-item"><div class="prio-rank r-good">7</div><div><div class="prio-city">Sofya <span class="prio-when">· 11 Ağu</span></div><div class="prio-why">Merkez (Serdika/Vitoşa). En rahat. Ertesi sabah erken çıkış — otoparklı seçin.</div></div></div>
+      <div class="prio-item"><div class="prio-rank r-good">8</div><div><div class="prio-city">Trebinje <span class="prio-when">· 7 Ağu</span></div><div class="prio-why">Talep düşük, turun en ucuz gecesi. Otopark sorun değil.</div></div></div>
+      <div class="prio-item"><div class="prio-rank r-good">9</div><div><div class="prio-city">İşkodra <span class="prio-when">· 5 Ağu</span></div><div class="prio-why">Ucuz, bol seçenek. Merkez (Kolë Idromeno caddesi) yeterli.</div></div></div>
+    </div>
+    <div class="note" style="margin-top:1rem"><span class="lbl mono" style="color:var(--accent-ink)">Bütçe beklentisi</span>
+      Trebinje/İşkodra €60&ndash;100 · orta duraklar €100&ndash;180 · Kotor €150&ndash;250 (gece/7 kişi). <b>9 gece toplam kaba ~€1.000&ndash;1.500</b>, daire tipi. Geç kalındıkça hızla artar.
+    </div>
+  </section>
+
+  <footer class="foot">
+    <p><b>Çevrimdışı kullanım:</b> Bu sayfayı Safari'de açıp <span class="mono">Paylaş → Ana Ekrana Ekle</span> ile hızlı erişime alın. Yolda internet zayıfsa <span class="mono">Paylaş → Yazdır → Dosyalara Kaydet (PDF)</span> ile tam çevrimdışı kopya alabilirsiniz — bu sayfa yazdırmada tüm günleri açık gösterir.</p>
+    <p class="mono">2–12 Ağustos 2026 · Süreler ve ücretler yola çıkmadan güncellik açısından teyit edilmelidir.</p>
+  </footer>
+
+</div>
+
+<script>
+  (function () {
+    var btn = document.getElementById('toggleAll');
+    var container = document.getElementById('days');
+    if (!btn || !container) return;
+    btn.addEventListener('click', function () {
+      var items = container.querySelectorAll('details.day');
+      var anyClosed = Array.prototype.some.call(items, function (d) { return !d.open; });
+      Array.prototype.forEach.call(items, function (d) { d.open = anyClosed; });
+      btn.textContent = anyClosed ? 'Tümünü kapat' : 'Tümünü aç';
+    });
+  })();
+
+  // Derin link (#g3, #g7 ...) hedefteki günü açar — etkileşimli haritanın
+  // popup'larından ve sayfa içi bağlantılardan gelen linkler için.
+  (function () {
+    var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    function openFromHash() {
+      if (!/^#g\d+$/.test(location.hash)) return;
+      var el = document.querySelector(location.hash);
+      if (!el || !el.classList.contains('day')) return;
+      el.open = true;
+      if (!reduce) { el.classList.remove('flash'); void el.offsetWidth; el.classList.add('flash'); }
+      el.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'start' });
+    }
+    window.addEventListener('hashchange', openFromHash);
+    openFromHash();
+  })();
+</script>
+
+<script>
+  // ---- Bird's-eye route map (self-contained SVG, real coordinates) ----
+  (function () {
+    var svg = document.getElementById('routeMap');
+    if (!svg) return;
+    var NS = 'http://www.w3.org/2000/svg';
+    var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    function E(tag, attrs, parent) {
+      var e = document.createElementNS(NS, tag);
+      if (attrs) for (var k in attrs) e.setAttribute(k, attrs[k]);
+      if (parent) parent.appendChild(e);
+      return e;
+    }
+
+    // Equirectangular projection with longitude compressed by cos(meanLat)
+    var meanLat = 42.6, k = Math.cos(meanLat * Math.PI / 180);
+    var lonMin = 17.5, lonMax = 29.3, latMin = 40.2, latMax = 45.2;
+    var P = 46, VBW = 980;
+    var geoW = (lonMax - lonMin) * k, geoH = (latMax - latMin);
+    var scale = (VBW - 2 * P) / geoW;
+    var VBH = Math.round(geoH * scale + 2 * P);
+    svg.setAttribute('viewBox', '0 0 ' + VBW + ' ' + VBH);
+    function X(lon) { return P + (lon - lonMin) * k * scale; }
+    function Y(lat) { return P + (latMax - lat) * scale; }
+
+    // sea tint (Adriatic side, west)
+    var defs = E('defs', null, svg);
+    var grad = E('linearGradient', { id: 'seaG', x1: '0', y1: '0', x2: '1', y2: '0' }, defs);
+    E('stop', { offset: '0%', 'stop-color': 'var(--accent)', 'stop-opacity': '0.10' }, grad);
+    E('stop', { offset: '55%', 'stop-color': 'var(--accent)', 'stop-opacity': '0' }, grad);
+    E('rect', { x: 0, y: 0, width: VBW * 0.5, height: VBH, fill: 'url(#seaG)', 'pointer-events': 'none' }, svg);
+
+    // graticule
+    var grat = E('g', { 'class': 'm-grat', 'pointer-events': 'none' }, svg);
+    for (var lo = 18; lo <= 28; lo += 2) E('line', { x1: X(lo), y1: P, x2: X(lo), y2: VBH - P }, grat);
+    for (var la = 41; la <= 44; la += 1) E('line', { x1: P, y1: Y(la), x2: VBW - P, y2: Y(la) }, grat);
+
+    // country + sea labels
+    var countries = [
+      ['TÜRKİYE', 27.7, 41.6], ['BULGARİSTAN', 24.4, 43.4], ['SIRBİSTAN', 21.4, 44.1],
+      ['BOSNA HERSEK', 18.6, 44.4], ['KARADAĞ', 19.55, 42.95], ['ARNAVUTLUK', 20.05, 40.85],
+      ['K. MAKEDONYA', 22.1, 41.55], ['YUNANİSTAN', 23.4, 40.55]
+    ];
+    var cg = E('g', { 'pointer-events': 'none' }, svg);
+    countries.forEach(function (c) {
+      var t = E('text', { x: X(c[1]), y: Y(c[2]), 'class': 'm-country', 'text-anchor': 'middle' }, cg);
+      t.textContent = c[0];
+    });
+    var seaT = E('text', { x: X(17.95), y: Y(41.5), 'class': 'm-sea-label', 'text-anchor': 'middle' }, cg);
+    seaT.textContent = 'ADRİYATİK';
+
+    // route paths
+    var out = [[28.98, 41.01], [21.27, 40.52], [20.80, 41.12], [19.51, 42.07], [18.77, 42.42], [18.34, 42.71], [17.81, 43.34], [18.41, 43.86], [20.45, 44.79]];
+    var ret = [[20.45, 44.79], [23.32, 42.70], [28.98, 41.01]];
+    function toPath(pts) {
+      return pts.map(function (p, i) { return (i ? 'L' : 'M') + X(p[0]).toFixed(1) + ' ' + Y(p[1]).toFixed(1); }).join(' ');
+    }
+    E('path', { d: toPath(out), 'class': 'm-route' }, svg);
+    E('path', { d: toPath(ret), 'class': 'm-route ret' }, svg);
+
+    // direction arrows at segment midpoints
+    function arrows(pts, parent) {
+      for (var i = 0; i < pts.length - 1; i++) {
+        var x1 = X(pts[i][0]), y1 = Y(pts[i][1]), x2 = X(pts[i + 1][0]), y2 = Y(pts[i + 1][1]);
+        var mx = (x1 + x2) / 2, my = (y1 + y2) / 2, a = Math.atan2(y2 - y1, x2 - x1), s = 6.5;
+        var p1 = (mx + Math.cos(a) * s) + ' ' + (my + Math.sin(a) * s);
+        var p2 = (mx + Math.cos(a + 2.5) * s) + ' ' + (my + Math.sin(a + 2.5) * s);
+        var p3 = (mx + Math.cos(a - 2.5) * s) + ' ' + (my + Math.sin(a - 2.5) * s);
+        E('path', { d: 'M' + p1 + 'L' + p2 + 'L' + p3 + 'Z', 'class': 'm-arrow', 'pointer-events': 'none' }, parent);
+      }
+    }
+    var ag = E('g', null, svg);
+    arrows(out, ag); arrows(ret, ag);
+
+    // label placement helper
+    function place(t, x, y, lab, off) {
+      if (lab === 'r') { t.setAttribute('x', x + off); t.setAttribute('y', y); t.setAttribute('text-anchor', 'start'); t.setAttribute('dy', '0.32em'); }
+      else if (lab === 'l') { t.setAttribute('x', x - off); t.setAttribute('y', y); t.setAttribute('text-anchor', 'end'); t.setAttribute('dy', '0.32em'); }
+      else if (lab === 't') { t.setAttribute('x', x); t.setAttribute('y', y - off); t.setAttribute('text-anchor', 'middle'); }
+      else { t.setAttribute('x', x); t.setAttribute('y', y + off); t.setAttribute('text-anchor', 'middle'); t.setAttribute('dy', '0.72em'); }
+    }
+
+    // sights + borders
+    var sights = [
+      ['İpsala', 26.39, 40.92, 'border', 'b'], ['Kavala', 24.41, 40.94, 'sight', 'b'], ['Selanik', 22.94, 40.64, 'sight', 'b'],
+      ['Manastır', 21.34, 41.03, 'sight', 'r'], ['Tiran', 19.82, 41.33, 'sight', 'r'], ['Krujë', 19.79, 41.51, 'sight', 'r'],
+      ['Budva', 18.84, 42.29, 'sight', 'r'], ['Dubrovnik', 18.09, 42.65, 'sight', 'l'], ['Konjic', 17.96, 43.65, 'sight', 'l'],
+      ['Višegrad', 19.29, 43.78, 'sight', 'r'], ['Plovdiv', 24.75, 42.14, 'sight', 'b'], ['Kapıkule', 26.36, 41.72, 'border', 'r']
+    ];
+    var sg = E('g', null, svg);
+    sights.forEach(function (s) {
+      var x = X(s[1]), y = Y(s[2]);
+      if (s[3] === 'border') E('rect', { x: x - 4.5, y: y - 4.5, width: 9, height: 9, transform: 'rotate(45 ' + x + ' ' + y + ')', 'class': 'm-border' }, sg);
+      else E('circle', { cx: x, cy: y, r: 4.6, 'class': 'm-sight' }, sg);
+      var t = E('text', { 'class': 'm-label sight', 'pointer-events': 'none' }, sg);
+      t.textContent = s[0];
+      place(t, x, y, s[4], 8);
+    });
+
+    // nights (interactive)
+    var nights = [
+      ['İstanbul', 28.98, 41.01, 0, '', 'b'],
+      ['Kesriye', 21.27, 40.52, 1, '1', 'b'],
+      ['Ohri', 20.80, 41.12, 2, '2', 'l'],
+      ['İşkodra', 19.51, 42.07, 3, '3', 'l'],
+      ['Kotor', 18.77, 42.42, 4, '4', 'l'],
+      ['Trebinje', 18.34, 42.71, 5, '5', 'r'],
+      ['Mostar', 17.81, 43.34, 6, '6', 'l'],
+      ['Saraybosna', 18.41, 43.86, 7, '7', 't'],
+      ['Belgrad', 20.45, 44.79, 8, '8', 'r'],
+      ['Sofya', 23.32, 42.70, 9, '9', 'r']
+    ];
+    var dayItems = document.querySelectorAll('#days details.day');
+    function openDay(idx) {
+      var t = dayItems[idx];
+      if (!t) return;
+      t.open = true;
+      if (!reduce) { t.classList.remove('flash'); void t.offsetWidth; t.classList.add('flash'); }
+      t.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'start' });
+    }
+    var ng = E('g', null, svg);
+    nights.forEach(function (n) {
+      var x = X(n[1]), y = Y(n[2]);
+      var grp = E('g', { 'class': 'node', tabindex: '0', role: 'button',
+        'aria-label': n[0] + (n[4] ? ' — ' + n[4] + '. gece, programa git' : ' — çıkış ve dönüş') }, ng);
+      E('circle', { cx: x, cy: y, r: 15, 'class': 'm-hit' }, grp);
+      if (n[4] === '') {
+        E('circle', { cx: x, cy: y, r: 8.5, 'class': 'm-home' }, grp);
+        E('circle', { cx: x, cy: y, r: 3.4, fill: 'var(--surface)', 'pointer-events': 'none' }, grp);
+      } else {
+        E('circle', { cx: x, cy: y, r: 9.5, 'class': 'm-night' }, grp);
+        var num = E('text', { x: x, y: y, 'class': 'm-night-num', 'text-anchor': 'middle', dy: '0.35em', 'font-size': '11', 'pointer-events': 'none' }, grp);
+        num.textContent = n[4];
+      }
+      var t = E('text', { 'class': 'm-label', 'pointer-events': 'none' }, grp);
+      t.textContent = n[0];
+      place(t, x, y, n[5], 13);
+      grp.addEventListener('click', function () { openDay(n[3]); });
+      grp.addEventListener('keydown', function (ev) {
+        if (ev.key === 'Enter' || ev.key === ' ') { ev.preventDefault(); openDay(n[3]); }
+      });
+    });
+
+    // compass (north up)
+    var comp = E('g', { 'pointer-events': 'none' }, svg);
+    var ncx = VBW - 66, ncy = 80;
+    E('line', { x1: ncx, y1: ncy + 15, x2: ncx, y2: ncy - 15, 'class': 'm-scale' }, comp);
+    E('path', { d: 'M' + ncx + ' ' + (ncy - 22) + 'L' + (ncx - 5) + ' ' + (ncy - 11) + 'L' + (ncx + 5) + ' ' + (ncy - 11) + 'Z', fill: 'var(--muted)' }, comp);
+    var kt = E('text', { x: ncx, y: ncy + 30, 'class': 'm-scale-t', 'text-anchor': 'middle' }, comp);
+    kt.textContent = 'K';
+
+    // scale bar (~100 km, latitude-based)
+    var kmpx = (100 / 111) * scale, bx = P + 8, by = VBH - P + 4;
+    E('line', { x1: bx, y1: by, x2: bx + kmpx, y2: by, 'class': 'm-scale' }, svg);
+    E('line', { x1: bx, y1: by - 4, x2: bx, y2: by + 4, 'class': 'm-scale' }, svg);
+    E('line', { x1: bx + kmpx, y1: by - 4, x2: bx + kmpx, y2: by + 4, 'class': 'm-scale' }, svg);
+    var st = E('text', { x: bx + kmpx / 2, y: by - 7, 'class': 'm-scale-t', 'text-anchor': 'middle' }, svg);
+    st.textContent = '~100 km';
+  })();
+</script>

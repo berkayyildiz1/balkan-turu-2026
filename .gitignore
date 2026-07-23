@@ -1,0 +1,8 @@
+# macOS
+.DS_Store
+._*
+.Spotlight-V100
+.Trashes
+
+# Claude Code'a ozel proje talimatlari — depoda yayinlanmasina gerek yok
+CLAUDE.md
