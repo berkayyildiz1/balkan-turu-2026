@@ -9,7 +9,7 @@
 |---|---|
 | [**Yol rehberi**](balkan-turu-web.html) | Gün gün program, sınır kapıları, uyarılar, konaklama — yolda hızlı bakış. Giriş noktası budur. |
 | [**Detaylı plan**](balkan-turu-detayli-plan.html) | Her durak için tek tek gezilecek yerler (süre/ücret), yöresel yeme-içme, fotoğraf noktaları ve isteğe bağlı ek rotalar. Rehberden linklidir. |
-| [**Yeme-içme & otopark**](balkan-turu-yeme-otopark.html) | Her durakta ne/nerede yenir (isim isim mekân önerisi) ve iki aracı nereye park ederiz — pratik ek. Rehberden ve detaylı plandan linklidir. |
+| [**Yeme-içme & otopark**](balkan-turu-yeme-otopark.html) | Her durakta ne/nerede yenir (isim isim mekân önerisi) ve iki aracı nereye park ederiz — pratik ek. Mekân ve otopark adları 📍 Google Haritalar'a linklidir. Rehberden ve detaylı plandan linklidir. |
 | [**Etkileşimli harita**](balkan-turu-harita.html) | Gerçek harita üzerinde kaydırılabilir/yakınlaştırılabilir rota. **İnternet ister** (harita döşemeleri için). |
 
 Sayfalar GitHub Pages üzerinden **internet ile** kullanılır; ortak görünüm için `tokens.css` + `guide.css` link'lenir. Çevrimdışı gerektiğinde `.md` özet dosyaları okunabilir (ya da rehber **Yazdır → PDF** ile kaydedilebilir).
