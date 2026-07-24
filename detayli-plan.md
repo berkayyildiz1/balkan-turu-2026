@@ -151,7 +151,7 @@ Günün akışı: **08:30–09:30** Rozafa Kalesi · **10:15** Muriqan–Sukobin
 
 **Fotoğraf** — 🌅 **Kale merdivenlerinden gün batımında** körfezin fiyort manzarası (klasik Kotor karesi). Ayrıca Muo/karşı kıyıdan eski şehir + körfez.
 
-**Vaktiniz varsa** *(ikinci gece eklenirse)* — **Perast + Our Lady of the Rocks** (tekneyle yapay adadaki kiliseye ~15 dk), **Lovćen millî parkı** serpantin manzara yolu, körfezde tekne turu / yüzme. Detay: [balkan-turu-ozet.md](balkan-turu-ozet.md) sonu.
+**Vaktiniz varsa** *(ikinci gece eklenirse)* — **Perast + Kayalıklar Meryem Anası (Gospa od Škrpjela)** (tekneyle yapay adadaki kiliseye ~15 dk), **Lovćen millî parkı** serpantin manzara yolu, körfezde tekne turu / yüzme. Detay: [balkan-turu-ozet.md](balkan-turu-ozet.md) sonu.
 
 ---
 
