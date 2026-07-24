@@ -71,5 +71,6 @@
 | Dosya | İçerik |
 |---|---|
 | [gun-gun-program.md](gun-gun-program.md) | Gün gün kalkış saatleri, sürüş bacakları, görülecek yerler |
+| [detayli-plan.md](detayli-plan.md) | Durak durak derin plan: gezilecek yerler (süre/ücret), yeme-içme, fotoğraf noktaları, ek rotalar |
 | [pratik-notlar.md](pratik-notlar.md) | Vize, EES, sınır kapıları, sigorta, vinyet, para birimleri |
 | [konaklama.md](konaklama.md) | Durak durak 7 kişilik + otoparklı konaklama önerileri |

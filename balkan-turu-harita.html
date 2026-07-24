@@ -733,65 +733,19 @@ svg.leaflet-image-layer.leaflet-interactive path {
 	}
 </style>
 
+<!-- Ortak tasarim token'lari (renk/tema/font) tokens.css'te; balkan-turu-web.html
+     ve balkan-turu-detayli-plan.html ile paylasilir. Haritaya OZEL token --tilefx
+     (asagida) ve Leaflet + harita-ozel bilesen stilleri bu dosyada inline kalir. -->
+<link rel="stylesheet" href="tokens.css">
+
 <style>
-  :root, :root[data-theme="light"] {
-    --bg: #F4F2EC;
-    --surface: #FBFAF7;
-    --surface-2: #ECE8DE;
-    --border: #DED8CB;
-    --text: #23302E;
-    --muted: #626C68;
-    --accent: #0B6E7A;
-    --accent-ink: #075662;
-    --accent-soft: rgba(11,110,122,0.09);
-    --crit: #B23A2E;  --crit-bg: rgba(178,58,46,0.10);
-    --warn: #B26A16;  --warn-bg: rgba(178,106,22,0.10);
-    --cau:  #93760A;  --cau-bg:  rgba(147,118,10,0.12);
-    --good: #2E7D52;  --good-bg: rgba(46,125,82,0.10);
-    --shadow: 0 1px 2px rgba(30,40,38,0.05), 0 6px 18px rgba(30,40,38,0.05);
-    --tilefx: none;
-  }
+  /* Haritaya ozel token: doseme filtresi. Yalniz .leaflet-tile-pane'e uygulanir;
+     koyu temada OSM dosemelerini ters cevirir, overlay'ler etkilenmez. */
+  :root { --tilefx: none; }
   @media (prefers-color-scheme: dark) {
-    :root:not([data-theme="light"]) {
-      --bg: #0F1518;
-      --surface: #182226;
-      --surface-2: #0B1013;
-      --border: #2A363B;
-      --text: #E7ECEA;
-      --muted: #93A19C;
-      --accent: #45B8C6;
-      --accent-ink: #8FD8E1;
-      --accent-soft: rgba(69,184,198,0.12);
-      --crit: #F0776A;  --crit-bg: rgba(240,119,106,0.13);
-      --warn: #E39A4E;  --warn-bg: rgba(227,154,78,0.13);
-      --cau:  #E0C24E;  --cau-bg:  rgba(224,194,78,0.13);
-      --good: #66C08C;  --good-bg: rgba(102,192,140,0.13);
-      --shadow: 0 1px 2px rgba(0,0,0,0.3), 0 8px 22px rgba(0,0,0,0.35);
-      --tilefx: invert(1) hue-rotate(180deg) brightness(0.92) contrast(0.92) saturate(0.82);
-    }
+    :root:not([data-theme="light"]) { --tilefx: invert(1) hue-rotate(180deg) brightness(0.92) contrast(0.92) saturate(0.82); }
   }
-  :root[data-theme="dark"] {
-    --bg: #0F1518;
-    --surface: #182226;
-    --surface-2: #0B1013;
-    --border: #2A363B;
-    --text: #E7ECEA;
-    --muted: #93A19C;
-    --accent: #45B8C6;
-    --accent-ink: #8FD8E1;
-    --accent-soft: rgba(69,184,198,0.12);
-    --crit: #F0776A;  --crit-bg: rgba(240,119,106,0.13);
-    --warn: #E39A4E;  --warn-bg: rgba(227,154,78,0.13);
-    --cau:  #E0C24E;  --cau-bg:  rgba(224,194,78,0.13);
-    --good: #66C08C;  --good-bg: rgba(102,192,140,0.13);
-    --shadow: 0 1px 2px rgba(0,0,0,0.3), 0 8px 22px rgba(0,0,0,0.35);
-    --tilefx: invert(1) hue-rotate(180deg) brightness(0.92) contrast(0.92) saturate(0.82);
-  }
-  :root {
-    --font-display: ui-serif, "New York", "Iowan Old Style", Georgia, "Times New Roman", serif;
-    --font-body: -apple-system, BlinkMacSystemFont, ui-sans-serif, "SF Pro Text", system-ui, "Segoe UI", Roboto, sans-serif;
-    --font-mono: ui-monospace, "SF Mono", "SFMono-Regular", Menlo, Consolas, monospace;
-  }
+  :root[data-theme="dark"] { --tilefx: invert(1) hue-rotate(180deg) brightness(0.92) contrast(0.92) saturate(0.82); }
 
   * { box-sizing: border-box; }
   html, body { height: 100%; }

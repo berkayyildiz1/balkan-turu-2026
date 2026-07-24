@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="tr">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<!-- Arama motorlarina kapali (bkz. balkan-turu-web.html'deki ayni not):
+     gezi tarihlerini icerdigi icin aranabilir olmasini istemiyoruz. -->
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#F4F2EC" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0F1518" media="(prefers-color-scheme: dark)">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="Detaylı Plan">
+<title>Balkanlar Turu — Detaylı Gezi Planı</title>
+
+<!-- Ortak stiller: tokens.css (tasarim token'lari) + guide.css (bilesenler),
+     balkan-turu-web.html ile paylasilir. Bu sayfa ozet yol rehberinin (#gunler)
+     detayli ekidir; sert lojistik (sinir/EES/A-B plani) burada TEKRARLANMAZ,
+     ana rehbere link verilir. Icerik kaynagi: detayli-plan.md. -->
+<link rel="stylesheet" href="tokens.css">
+<link rel="stylesheet" href="guide.css">
+<style>
+  /* Sayfa-ozel: durak baslligi + gezilecek-yer listesi (guide.css'te yok). */
+  .stop { margin: 1.25rem 0 .3rem; }
+  .stop .h { font-weight: 700; font-size: 1rem; }
+  .stop .when { font-family: var(--font-mono); font-size: .72rem; color: var(--muted); margin-left: .5rem; white-space: nowrap; }
+  ul.spots { list-style: none; padding: 0; margin: .35rem 0 0; display: grid; gap: .5rem; }
+  ul.spots li { font-size: .9rem; padding-left: .85rem; border-left: 2px solid var(--border); }
+  ul.spots li b { font-weight: 700; }
+  ul.spots .chip { margin: 0 .15rem .1rem 0; }
+</style>
+
+<div class="wrap">
+  <header class="masthead">
+    <p class="eyebrow">Detaylı Gezi Planı &middot; Özet rehberin eki</p>
+    <h1 class="title">Balkanlar Turu — Detaylı Plan</h1>
+    <p class="subtitle">2&ndash;12 Ağustos 2026 &middot; Her durak: gezilecek yerler, süre &amp; ücret, yeme-içme, fotoğraf</p>
+    <div class="note">
+      <span class="lbl mono" style="color:var(--accent-ink)">Nasıl kullanılır</span>
+      Bu sayfa <a class="inline" href="balkan-turu-web.html#gunler">özet gün gün programın</a> derinleştirilmiş halidir. Saat/km ve sınır lojistiği özet rehberdedir; burada her durağın <b>içeriği</b> var. Ücretler yaklaşıktır — yola çıkmadan teyit edin.
+    </div>
+  </header>
+</div>
+
+<nav class="bar" aria-label="Bölümler">
+  <div class="bar-inner">
+    <a href="balkan-turu-web.html">&larr; Yol rehberi</a>
+    <a href="balkan-turu-harita.html">Harita</a>
+    <a href="#g3">3 Ağu</a>
+    <a href="#g4">4 Ağu</a>
+    <a href="#g5">5 Ağu</a>
+    <a href="#g6">6 Ağu</a>
+    <a href="#g7">7 Ağu</a>
+    <a href="#g8">8 Ağu</a>
+    <a href="#g9">9 Ağu</a>
+    <a href="#g10">10 Ağu</a>
+    <a href="#g11">11 Ağu</a>
+    <a href="#g12">12 Ağu</a>
+  </div>
+</nav>
+
+<div class="wrap">
+  <section id="gunler">
+    <div class="sec-head"><span class="sec-num">◆</span><h2>Gün gün detaylı plan</h2></div>
+    <p class="sec-sub">Saat ve km rakamları özet programla birebir aynıdır. Bir güne dokununca açılır.</p>
+    <div class="toolbar"><button class="btn" id="toggleAll" type="button">Tümünü aç</button></div>
+    <div class="days" id="days">
+
+      <!-- ===== HAZIRLIK ===== -->
+      <details class="day" id="g2">
+        <summary>
+          <span class="day-no">Hzr</span>
+          <span class="day-main"><span class="day-route">İstanbul — hazırlık gecesi</span><span class="day-date">2 Ağu Paz</span></span>
+          <span class="day-meta"><span class="load good">Ev</span></span>
+        </summary>
+        <div class="day-body">
+          <p class="see"><span class="lbl">Detay burada yok</span> Hazırlık kontrol listesi özet programda. Erken yatın — yarın 04:30 kalkış.</p>
+          <p class="see"><span class="lbl">Bağlantı</span> <a class="inline" href="balkan-turu-web.html#g2">Özet program — hazırlık</a></p>
+        </div>
+      </details>
+
+      <!-- ===== 3 AĞU ===== -->
+      <details class="day" id="g3">
+        <summary>
+          <span class="day-no">1</span>
+          <span class="day-main"><span class="day-route">İstanbul → Kesriye</span><span class="day-date">3 Ağu Pzt</span></span>
+          <span class="day-meta"><span class="load crit">Çok ağır</span><span class="day-km">~820 km · ~9 s</span></span>
+        </summary>
+        <div class="day-body">
+          <p class="see"><span class="lbl">Günün akışı</span> 04:30 çıkış · 08:00 İpsala + EES · 11:30 Kavala · 13:00 çıkış · ~15:00 Selanik çevre yolu · 17:30&ndash;18:30 Kesriye</p>
+
+          <div class="stop"><span class="h">Kavala <span class="when">öğle molası · ~1,5 s</span></span></div>
+          <ul class="spots">
+            <li><b>Panagia eski mahallesi</b> <span class="chip">~45 dk</span><span class="chip">ücretsiz</span> — deniz üstündeki yarımadada dar taş sokaklar; yokuşlu, rahat ayakkabı.</li>
+            <li><b>Kavala Kalesi</b> <span class="chip">~30 dk</span><span class="chip">~€2</span> — tepede, liman ve şehir manzarası.</li>
+            <li><b>Kamares su kemerleri</b> <span class="chip">~10 dk</span><span class="chip">ücretsiz</span> — 16. yy Osmanlı su kemeri, şehrin simgesi.</li>
+            <li><b>Mehmet Ali Paşa'nın doğduğu ev</b> <span class="chip">~20 dk</span> — Mısır valisi Kavalalı Mehmet Ali Paşa'nın evi, at heykeliyle.</li>
+          </ul>
+          <p class="see"><span class="lbl">Yeme-içme</span> Limanda taze balık ve deniz ürünleri (kalamar, hamsi tava); Panagia'da meze. Hızlı ama doyurucu tutun — yolun yarısındasınız.</p>
+          <p class="see"><span class="lbl">Fotoğraf</span> Kamares su kemeri (alttan, sokakla) ve kaleden liman panoraması.</p>
+
+          <div class="stop"><span class="h">Kesriye (Kastoria) <span class="when">konaklama · akşam</span></span></div>
+          <ul class="spots">
+            <li><b>Doltso &amp; Apozari eski mahalleleri</b> <span class="chip">akşam</span><span class="chip">ücretsiz</span> — 17.&ndash;18. yy kürk tüccarı konakları, ahşap cumbalar.</li>
+            <li><b>Orestiada Gölü kıyısı</b> <span class="chip">ücretsiz</span> — yarımadayı saran göl; akşam serinliğinde yürüyüş.</li>
+          </ul>
+          <p class="see"><span class="lbl">Yeme-içme</span> Göl kenarında meyhane; göl balığı. 9 saatlik sürüşten sonra ağır kaçırmayın.</p>
+          <p class="see"><span class="lbl">Fotoğraf</span> Gün batımında göl ve yarımada silüeti.</p>
+          <div class="note"><span class="lbl mono" style="color:var(--accent-ink)">Not</span>Çok geç ve yorgun varılırsa akşamı hafif geçin — asıl gezi yarın sabah.</div>
+          <p class="see"><span class="lbl">Bağlantı</span> <a class="inline" href="balkan-turu-web.html#g3">← Özet program (1. gün)</a></p>
+        </div>
+      </details>
+
+      <!-- ===== 4 AĞU ===== -->
+      <details class="day" id="g4">
+        <summary>
+          <span class="day-no">2</span>
+          <span class="day-main"><span class="day-route">Kesriye → Ohri</span><span class="day-date">4 Ağu Sal</span></span>
+          <span class="day-meta"><span class="load good">Rahat</span><span class="day-km">~155 km · ~3 s</span></span>
+        </summary>
+        <div class="day-body">
+          <p class="see"><span class="lbl">Günün akışı</span> 09:00&ndash;11:00 Kesriye sabah · 11:45 Medžitlija sınırı · 12:30 Manastır · 15:30 çıkış · 16:45 Ohri</p>
+
+          <div class="stop"><span class="h">Manastır (Bitola) <span class="when">öğle + gezi · ~3 s</span></span></div>
+          <ul class="spots">
+            <li><b>Şirok Sokak</b> <span class="chip">~1 s</span><span class="chip">ücretsiz</span> — neoklasik cepheli yaya caddesi, kafeler; şehrin kalbi.</li>
+            <li><b>Eski Çarşı &amp; Saat Kulesi</b> <span class="chip">~30 dk</span><span class="chip">ücretsiz</span> — Osmanlı çarşı dokusu.</li>
+            <li><b>Manastır Askerî İdadisi</b> <span class="chip">~20 dk</span> — Atatürk'ün 1896&ndash;1899'da okuduğu bina; önünde anıt.</li>
+            <li><b>Heraclea Lyncestis</b> <span class="chip">~45 dk</span><span class="chip">~€2</span> — 2 km güneyde; geç Roma mozaikleri çok iyi. Vakit darsa atlanır.</li>
+          </ul>
+          <p class="see"><span class="lbl">Yeme-içme</span> Şirok Sokak'ta uzun öğle: ızgara (skara), burek, Makedon şarabı (Tikveš).</p>
+          <p class="see"><span class="lbl">Fotoğraf</span> Şirok Sokak cepheleri ve saat kulesi; Heraclea mozaik zeminleri.</p>
+
+          <div class="stop"><span class="h">Ohri (Ohrid) <span class="when">konaklama · akşam</span></span></div>
+          <ul class="spots">
+            <li><b>Eski çarşı &amp; göl kıyısı</b> <span class="chip">akşam</span><span class="chip">ücretsiz</span> — akşam yürüyüşü.</li>
+            <li><b>Sveti Jovan Kaneo</b> <span class="chip">~20 dk</span><span class="chip">~€1</span> — kayalık burun üstünde 13. yy kilise, Ohri'nin kartpostalı.</li>
+          </ul>
+          <p class="see"><span class="lbl">Yeme-içme</span> Göl kıyısında Ohri alabalığı (çiftlik cinsi), yöresel sarma. Gün batımını yemekle birleştirin.</p>
+          <p class="see"><span class="lbl">Fotoğraf</span> 🌅 <b>Sveti Jovan Kaneo gün batımında</b> — turun en ikonik karesi (kilise + göl + kayalık).</p>
+          <p class="see"><span class="lbl">Bağlantı</span> <a class="inline" href="balkan-turu-web.html#g4">← Özet program (2. gün)</a></p>
+        </div>
+      </details>
+
+      <!-- ===== 5 AĞU ===== -->
+      <details class="day" id="g5">
+        <summary>
+          <span class="day-no">3</span>
+          <span class="day-main"><span class="day-route">Ohri → İşkodra</span><span class="day-date">5 Ağu Çar</span></span>
+          <span class="day-meta"><span class="load warn">Yüklü</span><span class="day-km">~250 km · ~5 s</span></span>
+        </summary>
+        <div class="day-body">
+          <p class="see"><span class="lbl">Günün akışı</span> 08:00&ndash;09:30 Ohri sabah · 10:15 Qafë Thanë sınırı · 12:30 Tiran · 14:00 çıkış · 14:45 Krujë · 16:45 çıkış · 17:45 İşkodra</p>
+
+          <div class="stop"><span class="h">Ohri sabahı <span class="when">~1,5 s</span></span></div>
+          <ul class="spots">
+            <li><b>Samoil Kalesi</b> <span class="chip">~40 dk</span><span class="chip">~€1&ndash;2</span> — surlardan göl ve şehir manzarası.</li>
+            <li><b>Antik tiyatro</b> <span class="chip">~15 dk</span><span class="chip">ücretsiz</span> — Helenistik dönem, yamaçta.</li>
+          </ul>
+
+          <div class="stop"><span class="h">Tiran (Tirana) <span class="when">kısa mola · ~1,5 s</span></span></div>
+          <ul class="spots">
+            <li><b>Skanderbeg Meydanı</b> <span class="chip">~30 dk</span><span class="chip">ücretsiz</span> — geniş tören meydanı.</li>
+            <li><b>Et'hem Bey Camii</b> <span class="chip">~15 dk</span><span class="chip">ücretsiz</span> — 18.&ndash;19. yy, iç duvar freskleriyle ender.</li>
+          </ul>
+          <p class="see"><span class="lbl">Yeme-içme</span> Hızlı öğle; byrek, tavë kosi. Uzun durmayın — asıl durak Krujë.</p>
+
+          <div class="stop"><span class="h">Krujë (Kruja) <span class="when">Osmanlı durağı · ~2 s</span></span></div>
+          <ul class="spots">
+            <li><b>İskender Bey Kalesi ve Müzesi</b> <span class="chip">~1 s</span><span class="chip">~€3&ndash;5</span> — dağ yamacındaki kale; Skanderbeg müzesi, manzara muhteşem.</li>
+            <li><b>Osmanlı eski çarşısı (Pazari i Vjetër)</b> <span class="chip">~45 dk</span><span class="chip">ücretsiz</span> — taş döşeli çarşı; halı, bakır, antika, el işi.</li>
+            <li><b>Etnografya Müzesi</b> <span class="chip">~20 dk</span> — 18. yy konakta yöresel yaşam.</li>
+          </ul>
+          <p class="see"><span class="lbl">Fotoğraf</span> Kaleden vadi panoraması; eski çarşının taş sokağı dağ arka planıyla.</p>
+
+          <div class="stop"><span class="h">İşkodra (Shkodër) <span class="when">konaklama · akşam</span></span></div>
+          <ul class="spots">
+            <li><b>Kolë Idromeno yaya caddesi</b> <span class="chip">akşam</span><span class="chip">ücretsiz</span> — restore cepheler; Arnavutluk'un en canlı akşam kültürü.</li>
+          </ul>
+          <p class="see"><span class="lbl">Yeme-içme</span> Kolë Idromeno çevresinde; İşkodra gölü balığı, yerel şarap. Turun en ucuzlarından.</p>
+          <p class="see"><span class="lbl">Bağlantı</span> <a class="inline" href="balkan-turu-web.html#g5">← Özet program (3. gün)</a></p>
+        </div>
+      </details>
+
+      <!-- ===== 6 AĞU ===== -->
+      <details class="day" id="g6">
+        <summary>
+          <span class="day-no">4</span>
+          <span class="day-main"><span class="day-route">İşkodra → Kotor</span><span class="day-date">6 Ağu Per</span></span>
+          <span class="day-meta"><span class="load cau">Orta</span><span class="day-km">~195 km · ~4 s</span></span>
+        </summary>
+        <div class="day-body">
+          <p class="see"><span class="lbl">Günün akışı</span> 08:30&ndash;09:30 Rozafa · 10:15 Sukobin sınırı · 11:30&ndash;15:00 sahil (Ulcinj→Bar→Budva) · 16:00 Kotor körfezi · 17:30 Kotor eski şehir</p>
+
+          <div class="stop"><span class="h">Rozafa Kalesi (İşkodra) <span class="when">~1 s</span></span></div>
+          <ul class="spots">
+            <li><b>Rozafa Kalesi</b> <span class="chip">~1 s</span><span class="chip">~€4</span> — üç nehrin (Buna, Drin, Kir) ve gölün birleştiği noktaya bakar; örülen kadın efsanesi.</li>
+          </ul>
+          <p class="see"><span class="lbl">Fotoğraf</span> 🌅 Sabah ışığında surlardan üç-nehir ve göl — turun en geniş panoramalarından.</p>
+
+          <div class="stop"><span class="h">Budva <span class="when">öğle molası · ~1,5 s</span></span></div>
+          <ul class="spots">
+            <li><b>Budva eski şehri (Stari Grad)</b> <span class="chip">~1 s</span> — Venedik surları içinde küçük şirin çekirdek, sahil. Ağustos'ta çok kalabalık.</li>
+          </ul>
+          <p class="see"><span class="lbl">Fotoğraf</span> Surlardan Adriyatik ve çatılar. Yolda <b>Sveti Stefan adacığı</b> manzara noktası — durup fotoğraf, girmeden.</p>
+
+          <div class="stop"><span class="h">Kotor <span class="when">konaklama · akşam</span></span></div>
+          <ul class="spots">
+            <li><b>Kotor eski şehir</b> <span class="chip">~1 s</span><span class="chip">ücretsiz</span> — labirent sokaklar, meydanlar.</li>
+            <li><b>Aziz Tryphon Katedrali</b> <span class="chip">~20 dk</span> — 1166, iki kuleli Romanesk.</li>
+            <li><b>Kale merdivenleri (San Giovanni)</b> <span class="chip">~1,5 s g-d</span><span class="chip">~€8 gündüz</span> — 1350 basamak, tepede körfez manzarası. Serinde çıkın, bol su.</li>
+          </ul>
+          <p class="see"><span class="lbl">Yeme-içme</span> Karadağ mutfağı; körfez midyesi (buzara), taze balık, njeguški pršut. Muo/Dobrota'da fiyat daha uygun.</p>
+          <p class="see"><span class="lbl">Fotoğraf</span> 🌅 <b>Kale merdivenlerinden gün batımı</b> (fiyort manzarası); Muo/karşı kıyıdan eski şehir + körfez.</p>
+          <div class="note"><span class="lbl mono" style="color:var(--accent-ink)">Vaktiniz varsa</span>2. gece eklenirse: <b>Perast + Our Lady of the Rocks</b> (tekneyle adadaki kilise), <b>Lovćen</b> serpantin manzara yolu, körfezde tekne/yüzme.</div>
+          <p class="see"><span class="lbl">Bağlantı</span> <a class="inline" href="balkan-turu-web.html#g6">← Özet program (4. gün)</a></p>
+        </div>
+      </details>
+
+      <!-- ===== 7 AĞU ===== -->
+      <details class="day" id="g7">
+        <summary>
+          <span class="day-no">5</span>
+          <span class="day-main"><span class="day-route">Kotor → Dubrovnik → Trebinje</span><span class="day-date">7 Ağu Cum</span></span>
+          <span class="day-meta"><span class="load crit">Sınır riski</span><span class="day-km">~110 km · ~3 s</span></span>
+        </summary>
+        <div class="day-body">
+          <div class="note crit"><span class="lbl">Sınır lojistiği burada değil</span>Debeli Brijeg kuyruğu, A/B planı ve Brgat–Ivanica kapanış saati özet programda. Aşağısı A planına göre gezi içeriğidir.</div>
+          <p class="see"><span class="lbl">Günün akışı (A planı)</span> 06:30 çıkış · 07:30 Debeli Brijeg · 09:30&ndash;10:00 Dubrovnik · 10:00&ndash;16:00 gezi · 16:30 çıkış → Brgat · 17:30 Trebinje</p>
+
+          <div class="stop"><span class="h">Dubrovnik <span class="when">~6 s</span></span></div>
+          <ul class="spots">
+            <li><b>Sur yürüyüşü (Gradske zidine)</b> <span class="chip">~1,5&ndash;2 s</span><span class="chip">~€35</span> — 2 km surlar; <b>sabah erken</b> yapın (gölge yok, kruvaziyer kalabalığı 10:00'da başlar). Yaz ~08:00&ndash;19:30.</li>
+            <li><b>Stradun (Placa)</b> <span class="chip">~30 dk</span><span class="chip">ücretsiz</span> — ana mermer cadde.</li>
+            <li><b>Onofrio Çeşmesi &amp; Fransisken Manastırı</b> <span class="chip">~20 dk</span> — manastır eczanesi.</li>
+            <li><b>Rektörlük Sarayı</b> <span class="chip">~30 dk</span> — Gotik-Rönesans.</li>
+            <li><b>Lovrijenac Kalesi</b> <span class="chip">~30 dk</span> — surların dışında kayalık kale (sur biletine dahil olabilir).</li>
+          </ul>
+          <p class="see"><span class="lbl">Yeme-içme</span> Eski şehir pahalı; hızlı öğle. Asıl akşam yemeği bu akşam <b>Trebinje'de</b> (üçte bir fiyat).</p>
+          <p class="see"><span class="lbl">Fotoğraf</span> Surlardan kırmızı çatı denizi; <b>Minčeta Kulesi</b> en yüksek nokta. İsteğe göre <b>Srđ tepesi</b> (teleferik) kuşbakışı.</p>
+          <div class="note crit"><span class="lbl">Otopark</span>Eski şehir çevresi kıt ve pahalı — iki araca dış otopark + yürüyüş (bkz. özet program).</div>
+
+          <div class="stop"><span class="h">Trebinje <span class="when">konaklama · akşam</span></span></div>
+          <ul class="spots">
+            <li><b>Eski şehir &amp; Trg Slobode</b> <span class="chip">~45 dk</span><span class="chip">ücretsiz</span> — çınarlı meydan, Osmanlı-Akdeniz dokusu.</li>
+            <li><b>Arslanağa Köprüsü</b> <span class="chip">~20 dk</span><span class="chip">ücretsiz</span> — 16. yy Osmanlı köprüsü.</li>
+            <li><b>Hercegovačka Gračanica manastırı</b> <span class="chip">~30 dk</span><span class="chip">ücretsiz</span> — tepede, şehir ve vadi manzarası.</li>
+          </ul>
+          <p class="see"><span class="lbl">Yeme-içme</span> 🍽️ <b>Turun en ucuz akşam yemeği.</b> Meydanda çınar altı ızgara, Hersek şarabı. Dubrovnik'in 30 km yanında fiyatlar üçte bir.</p>
+          <p class="see"><span class="lbl">Fotoğraf</span> Arslanağa Köprüsü; Gračanica'dan gün batımında şehir panoraması.</p>
+          <p class="see"><span class="lbl">Bağlantı</span> <a class="inline" href="balkan-turu-web.html#g7">← Özet program (5. gün · A/B planı)</a></p>
+        </div>
+      </details>
+
+      <!-- ===== 8 AĞU ===== -->
+      <details class="day" id="g8">
+        <summary>
+          <span class="day-no">6</span>
+          <span class="day-main"><span class="day-route">Trebinje → Mostar</span><span class="day-date">8 Ağu Cmt</span></span>
+          <span class="day-meta"><span class="load good">Rahat</span><span class="day-km">~95 km · ~2 s</span></span>
+        </summary>
+        <div class="day-body">
+          <p class="see"><span class="lbl">Günün akışı</span> 09:00&ndash;10:30 Trebinje sabah <i>(B planı: Dubrovnik günü)</i> · 10:30 çıkış (Bileća) · 12:30 Mostar · 14:00&ndash;15:30 Blagaj · 16:30 dönüş · akşam Mostar</p>
+
+          <div class="stop"><span class="h">Blagaj <span class="when">~1,5 s</span></span></div>
+          <ul class="spots">
+            <li><b>Blagaj Tekkesi (Tekija)</b> <span class="chip">~1 s</span><span class="chip">~€3</span> — Buna kaynağında, kayalık dibinde 16. yy derviş tekkesi; bölgenin en etkileyici yeri. Girişte omuz/diz kapatma.</li>
+          </ul>
+          <p class="see"><span class="lbl">Yeme-içme</span> Kaynak mağarası önünde çay/kahve; kıyıda nehir alabalığı (pastrmka).</p>
+          <p class="see"><span class="lbl">Fotoğraf</span> 🏞️ Tekke + kayalık + turkuaz Buna yansıması; suya yakın açıdan.</p>
+
+          <div class="stop"><span class="h">Mostar <span class="when">konaklama · akşam</span></span></div>
+          <ul class="spots">
+            <li><b>Stari Most (Eski Köprü)</b> <span class="chip">~30 dk</span><span class="chip">ücretsiz</span> — 1566 (2004 yeniden); köprüden atlayanları izleyin.</li>
+            <li><b>Kujundžiluk (bakırcılar çarşısı)</b> <span class="chip">~30 dk</span><span class="chip">ücretsiz</span> — köprü yanında Osmanlı çarşısı.</li>
+            <li><b>Koski Mehmed Paşa Camii</b> <span class="chip">~30 dk</span><span class="chip">~€6</span> — <b>minareye çıkılıyor</b> — köprünün en iyi fotoğrafı oradan.</li>
+            <li><b>Eğri Köprü (Kriva Ćuprija)</b> <span class="chip">~10 dk</span><span class="chip">ücretsiz</span> — Stari Most'un küçük prototipi.</li>
+          </ul>
+          <p class="see"><span class="lbl">Yeme-içme</span> 🍽️ Köprü manzaralı teraslarda ćevapi, ražnjići, dolma; Neretva kıyısı. Akşam köprü ışıklanınca manzaralı yiyin.</p>
+          <p class="see"><span class="lbl">Fotoğraf</span> 🌙 <b>Gece ışıklı Stari Most</b> (nehir kıyısından); gündüz <b>Koski minaresinden</b> köprü + eski şehir.</p>
+          <p class="see"><span class="lbl">Bağlantı</span> <a class="inline" href="balkan-turu-web.html#g8">← Özet program (6. gün)</a></p>
+        </div>
+      </details>
+
+      <!-- ===== 9 AĞU ===== -->
+      <details class="day" id="g9">
+        <summary>
+          <span class="day-no">7</span>
+          <span class="day-main"><span class="day-route">Mostar → Saraybosna</span><span class="day-date">9 Ağu Paz</span></span>
+          <span class="day-meta"><span class="load good">Rahat</span><span class="day-km">~130 km · ~2,5 s</span></span>
+        </summary>
+        <div class="day-body">
+          <p class="see"><span class="lbl">Günün akışı</span> 08:00&ndash;09:30 Mostar sabahı · 09:30 çıkış (M17 Neretva vadisi) · 11:00 Konjic · 12:30 Saraybosna · 14:00&ndash; Başçarşı</p>
+          <div class="note"><span class="lbl mono" style="color:var(--accent-ink)">Yol</span>M17 Neretva vadisi — turun en manzaralı bacaklarından. Virajlı, ortalama hız düşük; manzara molası verin.</div>
+
+          <div class="stop"><span class="h">Konjic <span class="when">mola</span></span></div>
+          <ul class="spots">
+            <li><b>Konjic Osmanlı taş köprüsü</b> <span class="chip">~20 dk</span><span class="chip">ücretsiz</span> — 17. yy köprü, Neretva üstünde.</li>
+          </ul>
+          <div class="note"><span class="lbl mono" style="color:var(--accent-ink)">Vaktiniz varsa</span><b>ARK D-0</b> (Tito'nun nükleer sığınağı) — ~1 s, biletli, <b>önceden rezervasyon şart</b>. Rezervasyon yoksa atlayın.</div>
+
+          <div class="stop"><span class="h">Saraybosna (Sarajevo) <span class="when">konaklama · akşam</span></span></div>
+          <ul class="spots">
+            <li><b>Başçarşı</b> <span class="chip">~1 s</span><span class="chip">ücretsiz</span> — Osmanlı çarşı çekirdeği; Sebilj çeşmesi.</li>
+            <li><b>Gazi Hüsrev Bey Camii ve külliyesi</b> <span class="chip">~30 dk</span><span class="chip">~€1,5</span> — 1531; medrese, bezistan, saat kulesi.</li>
+            <li><b>Kazandžiluk (bakır sokağı)</b> <span class="chip">~20 dk</span><span class="chip">ücretsiz</span> — el yapımı bakır işleri.</li>
+            <li><b>Latin Köprüsü</b> <span class="chip">~10 dk</span><span class="chip">ücretsiz</span> — I. Dünya Savaşı suikast noktası; yanında müze.</li>
+            <li><b>Vijećnica (Belediye Sarayı)</b> <span class="chip">~30 dk</span><span class="chip">~€3</span> — mağribi üslup, restore; iç mekân görkemli.</li>
+          </ul>
+          <p class="see"><span class="lbl">Yeme-içme</span> 🍽️ Başçarşı'da <b>ćevapi</b> (Saraybosna imzası), burek/pita, Bosna kahvesi (rahatlık ile).</p>
+          <p class="see"><span class="lbl">Fotoğraf</span> Sebilj + güvercinler; <b>Sarı Kale (Žuta Tabija)</b> gün batımında şehir panoraması.</p>
+          <div class="note"><span class="lbl mono" style="color:var(--accent-ink)">Vaktiniz varsa</span><b>Trebević teleferiği</b> (1984 olimpiyat bobsleyi + manzara); <b>Tünel Müzesi</b> yarına kalabilir.</div>
+          <p class="see"><span class="lbl">Bağlantı</span> <a class="inline" href="balkan-turu-web.html#g9">← Özet program (7. gün)</a></p>
+        </div>
+      </details>
+
+      <!-- ===== 10 AĞU ===== -->
+      <details class="day" id="g10">
+        <summary>
+          <span class="day-no">8</span>
+          <span class="day-main"><span class="day-route">Saraybosna → Belgrad</span><span class="day-date">10 Ağu Pzt</span></span>
+          <span class="day-meta"><span class="load warn">Yüklü</span><span class="day-km">~300 km · ~5&ndash;6 s</span></span>
+        </summary>
+        <div class="day-body">
+          <p class="see"><span class="lbl">Günün akışı</span> 08:30&ndash;10:30 Tünel Müzesi · 10:30 çıkış · 12:30 Višegrad · 14:00 Vardište–Kotroman · 17:30&ndash;18:30 Belgrad</p>
+
+          <div class="stop"><span class="h">Saraybosna sabahı</span></div>
+          <ul class="spots">
+            <li><b>Tünel Müzesi (Tunel spasa)</b> <span class="chip">~1 s</span><span class="chip">~€5</span> — havalimanı yanında, kuşatma sırasında kazılan yaşam tüneli; araçla gidilir.</li>
+          </ul>
+
+          <div class="stop"><span class="h">Višegrad <span class="when">öğle molası</span></span></div>
+          <ul class="spots">
+            <li><b>Sokollu Mehmed Paşa Köprüsü</b> <span class="chip">~40 dk</span><span class="chip">ücretsiz</span> — <b>Mimar Sinan</b>, 1577, UNESCO; Ivo Andrić'in <i>Drina Köprüsü</i> romanının köprüsü.</li>
+            <li><b>Andrićgrad (Kamengrad)</b> <span class="chip">~40 dk</span><span class="chip">ücretsiz</span> — Kusturica'nın taş temalı kasabası; kafeler, Andrić anısı.</li>
+          </ul>
+          <p class="see"><span class="lbl">Yeme-içme</span> Köprü/Andrićgrad kafelerinde öğle; Drina alabalığı.</p>
+          <p class="see"><span class="lbl">Fotoğraf</span> 🏞️ Drina kıyısından köprünün 11 kemeri; Andrićgrad meydanı.</p>
+          <div class="note good"><span class="lbl">★ Rota tercihi</span>Zvornik üzeri ~45 dk kısa ama <b>Višegrad rotası önerilir</b> — köprü bu ek süreye değer.</div>
+
+          <div class="stop"><span class="h">Belgrad (Beograd) <span class="when">konaklama · akşam</span></span></div>
+          <ul class="spots">
+            <li><b>Kalemegdan Kalesi</b> <span class="chip">~1 s</span><span class="chip">ücretsiz</span> — Sava ve Tuna'nın birleştiği burun; askerî müze, park.</li>
+            <li><b>Knez Mihailova</b> <span class="chip">~30 dk</span><span class="chip">ücretsiz</span> — yaya alışveriş caddesi.</li>
+            <li><b>Skadarlija</b> <span class="chip">akşam</span><span class="chip">ücretsiz</span> — arnavut kaldırımlı bohem sokak, canlı müzik.</li>
+          </ul>
+          <p class="see"><span class="lbl">Yeme-içme</span> 🍽️ Skadarlija'da kafana: pljeskavica, ćevapi, roştilj, rakı; canlı müzik.</p>
+          <p class="see"><span class="lbl">Fotoğraf</span> 🌅 Kalemegdan'dan <b>Sava–Tuna birleşimi gün batımı</b>.</p>
+          <div class="note"><span class="lbl mono" style="color:var(--accent-ink)">Vaktiniz varsa</span>Zemun (nehir kıyısı, Gardoš Kulesi), Ada Ciganlija (nehir plajı).</div>
+          <p class="see"><span class="lbl">Bağlantı</span> <a class="inline" href="balkan-turu-web.html#g10">← Özet program (8. gün)</a></p>
+        </div>
+      </details>
+
+      <!-- ===== 11 AĞU ===== -->
+      <details class="day" id="g11">
+        <summary>
+          <span class="day-no">9</span>
+          <span class="day-main"><span class="day-route">Belgrad → Sofya</span><span class="day-date">11 Ağu Sal</span></span>
+          <span class="day-meta"><span class="load cau">Orta</span><span class="day-km">~395 km · ~4 s</span></span>
+        </summary>
+        <div class="day-body">
+          <p class="see"><span class="lbl">Günün akışı</span> 09:00&ndash;11:00 Belgrad sabahı · 11:00 çıkış (A1 güney) · ~13:30 Niš öğle · 15:00 Gradina–Kalotina · 17:00 Sofya</p>
+
+          <div class="stop"><span class="h">Belgrad sabahı</span></div>
+          <ul class="spots">
+            <li><b>Aziz Sava Tapınağı</b> <span class="chip">~40 dk</span><span class="chip">ücretsiz</span> — dünyanın en büyük Ortodoks kiliselerinden; kubbe mozaikleri.</li>
+            <li><b>Bajraklı Camii</b> <span class="chip">~15 dk</span><span class="chip">ücretsiz</span> — şehirdeki tek ayakta Osmanlı camii (16. yy).</li>
+          </ul>
+          <p class="see"><span class="lbl">Fotoğraf</span> Aziz Sava beyaz kütlesi sabah ışığında; iç kubbe altın mozaik.</p>
+
+          <div class="stop"><span class="h">Sofya (Sofia) <span class="when">konaklama · akşam</span></span></div>
+          <ul class="spots">
+            <li><b>Aleksandr Nevski Katedrali</b> <span class="chip">~40 dk</span><span class="chip">ücretsiz</span> — altın kubbeli neo-Bizans, Sofya'nın simgesi (kripta ayrı ücret).</li>
+            <li><b>Banya Başı Camii</b> <span class="chip">~15 dk</span><span class="chip">ücretsiz</span> — 1566 <b>Mimar Sinan</b>, ibadete açık.</li>
+            <li><b>Antik Serdika kalıntıları</b> <span class="chip">~30 dk</span><span class="chip">ücretsiz</span> — metro istasyonu içinde açık sergi.</li>
+            <li><b>Sveta Nedelya &amp; Rotonda Sveti Georgi</b> <span class="chip">~20 dk</span> — Rotonda 4. yy, avlu içinde.</li>
+            <li><b>Vitoşa Bulvarı</b> <span class="chip">akşam</span><span class="chip">ücretsiz</span> — yaya cadde, kafeler, arka planda Vitoşa dağı.</li>
+          </ul>
+          <p class="see"><span class="lbl">Yeme-içme</span> 🍽️ Vitoşa çevresinde Bulgar mutfağı: shopska salata, kavarma, banitsa, yerel şarap.</p>
+          <p class="see"><span class="lbl">Fotoğraf</span> Nevski cephesi ve kubbeleri; Serdika kalıntıları metro üstü açık alanda.</p>
+          <div class="note"><span class="lbl mono" style="color:var(--accent-ink)">Not</span>Yarın erken kalkış — akşamı uzatmayın, aracı yakına park edin.</div>
+          <p class="see"><span class="lbl">Bağlantı</span> <a class="inline" href="balkan-turu-web.html#g11">← Özet program (9. gün)</a></p>
+        </div>
+      </details>
+
+      <!-- ===== 12 AĞU ===== -->
+      <details class="day" id="g12">
+        <summary>
+          <span class="day-no">10</span>
+          <span class="day-main"><span class="day-route">Sofya → İstanbul (dönüş)</span><span class="day-date">12 Ağu Çar</span></span>
+          <span class="day-meta"><span class="load warn">Yüklü + sınır</span><span class="day-km">~550 km · ~6,5 s</span></span>
+        </summary>
+        <div class="day-body">
+          <p class="see"><span class="lbl">Günün akışı</span> 06:30 çıkış · 08:00 Plovdiv (isteğe bağlı 1 s) · 11:00 Kapıkule · 11:00&ndash;13:00 sınır · 15:30&ndash;16:30 İstanbul</p>
+
+          <div class="stop"><span class="h">Plovdiv (Filibe) <span class="when">isteğe bağlı · ~1 s</span></span></div>
+          <ul class="spots">
+            <li><b>Roma Tiyatrosu</b> <span class="chip">~30 dk</span><span class="chip">~€3</span> — 2. yy, hâlâ kullanılan antik tiyatro; şehir manzarası.</li>
+            <li><b>Eski Şehir konakları</b> <span class="chip">~30 dk</span><span class="chip">ücretsiz</span> — renkli Bulgar Rönesansı konakları, arnavut kaldırımı.</li>
+            <li><b>Kapana sanat mahallesi</b> <span class="chip">~20 dk</span><span class="chip">ücretsiz</span> — butik kafe/atölye sokakları.</li>
+          </ul>
+          <p class="see"><span class="lbl">Yeme-içme</span> Kapana'da hızlı kahve/atıştırma. Acele varsa atlayın — Kapıkule'ye erken varmak daha kıymetli.</p>
+          <p class="see"><span class="lbl">Fotoğraf</span> Roma tiyatrosu sahne + şehir arka planı; eski şehir cepheleri.</p>
+          <div class="note crit"><span class="lbl">Kapıkule</span>Ağustos 2. haftası dönüş yoğunluğu. <span class="mono">trakyasinirlari.com</span> canlı durum; sabah erken en iyisi. (Detay: özet program.)</div>
+          <p class="see"><span class="lbl">Bağlantı</span> <a class="inline" href="balkan-turu-web.html#g12">← Özet program (10. gün)</a></p>
+        </div>
+      </details>
+
+    </div>
+  </section>
+
+  <footer class="foot">
+    <p><b>Bu sayfa hakkında:</b> Özet <a class="inline" href="balkan-turu-web.html">yol rehberinin</a> detaylı ekidir; her durağın içeriğini derinleştirir. Sınır, EES ve A/B planı gibi sert lojistik özet rehberdedir. İnternet üzerinden (GitHub Pages) kullanım içindir; çevrimdışı gerektiğinde <span class="mono">.md</span> özet dosyaları okunabilir.</p>
+    <p class="mono">2–12 Ağustos 2026 · Ücretler ve saatler yaklaşıktır, yola çıkmadan teyit edin.</p>
+  </footer>
+</div>
+
+<script>
+  // "Tümünü aç/kapat" — balkan-turu-web.html ile ayni davranis.
+  (function () {
+    var btn = document.getElementById('toggleAll');
+    var container = document.getElementById('days');
+    if (!btn || !container) return;
+    btn.addEventListener('click', function () {
+      var items = container.querySelectorAll('details.day');
+      var anyClosed = Array.prototype.some.call(items, function (d) { return !d.open; });
+      Array.prototype.forEach.call(items, function (d) { d.open = anyClosed; });
+      btn.textContent = anyClosed ? 'Tümünü kapat' : 'Tümünü aç';
+    });
+  })();
+
+  // Derin link (#g3, #g7 ...) hedefteki günü açar/flash yapar — nav bar
+  // ve balkan-turu-web.html'den gelen ayni-numarali gün linkleri icin.
+  (function () {
+    var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    function openFromHash() {
+      if (!/^#g\d+$/.test(location.hash)) return;
+      var el = document.querySelector(location.hash);
+      if (!el || !el.classList.contains('day')) return;
+      el.open = true;
+      if (!reduce) { el.classList.remove('flash'); void el.offsetWidth; el.classList.add('flash'); }
+      el.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'start' });
+    }
+    window.addEventListener('hashchange', openFromHash);
+    openFromHash();
+  })();
+</script>
