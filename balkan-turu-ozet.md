@@ -62,7 +62,7 @@
 
 Şu haliyle Kotor'a **yalnızca bir öğleden sonra** kalıyor: 6 Ağustos'ta İşkodra'dan ~4 saat sürüşle öğleden sonra varılıyor, 7 Ağustos'ta Dubrovnik için 06:30'da çıkılıyor. Bu sürede ancak eski şehir ve kale merdivenleri yapılabiliyor.
 
-**Bir gece eklenirse kazanılacaklar:** Perast ve Our Lady of the Rocks, Lovćen millî parkı ve serpantin manzara yolu, körfezde tekne turu veya yüzme — ve dört gün aralıksız sürüşün ardından bir nefes günü.
+**Bir gece eklenirse kazanılacaklar:** Perast ve Kayalıklar Meryem Anası (Gospa od Škrpjela), Lovćen millî parkı ve serpantin manzara yolu, körfezde tekne turu veya yüzme — ve dört gün aralıksız sürüşün ardından bir nefes günü.
 
 **Maliyet argümanı zayıf:** Konaklama zaten Muo/Prčanj/Dobrota'da planlandığı için ek gecenin marjinal maliyeti düşük. Karar verirseniz tabloya tek satır eklemek ve sonraki tarihleri bir gün kaydırmak yeterli.
 

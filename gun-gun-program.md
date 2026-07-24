@@ -108,7 +108,7 @@ Yola çıkmadan önce tamamlanması gerekenler:
 
 **Kotor'da (akşam):** Eski şehir, Aziz Tryphon Katedrali, ve **kale merdivenleri** — 1350 basamak, tepede körfez manzarası. Akşamüstü serinde çıkın, su alın. Tepeye kadar ~1,5 saat gidiş-dönüş.
 
-> ⚠️ **Bugün Kotor'a yalnızca bir öğleden sonra kalıyor.** Perast, Our Lady of the Rocks ve Lovćen bu programa sığmıyor. İkinci gece eklenirse kazanılacaklar [balkan-turu-ozet.md](balkan-turu-ozet.md) sonunda.
+> ⚠️ **Bugün Kotor'a yalnızca bir öğleden sonra kalıyor.** Perast, Kayalıklar Meryem Anası (Gospa od Škrpjela) ve Lovćen bu programa sığmıyor. İkinci gece eklenirse kazanılacaklar [balkan-turu-ozet.md](balkan-turu-ozet.md) sonunda.
 
 ---
 
