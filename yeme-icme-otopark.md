@@ -27,7 +27,7 @@
 
 ### Kesriye (Kastoria) — konaklama
 - **Ne yenir:** Orestiada göl balığı / alabalık (dağ otlarıyla ızgara), meze, yerel şarap.
-- **Nerede:** Göl kıyısı (Limni) tavernaları — **En Kairo** (göl kıyısında masalar), **Kritsa**, **Omorfos Kosmos** (yöresel göl balığı). *(Geç ve yorgun varılırsa otel yakını yeter.)*
+- **Nerede:** Göl kıyısı (Limni) tavernaları — **En Kairo** (Orestiada gölü kıyısında masalar, meze). Kıyı boyunca yöresel göl balığı yapan başka tavernalar da var. *(Geç ve yorgun varılırsa otel yakını yeter.)*
 - **🅿️ Otopark:** Kastoria göl yarımadası boyunca yayvan; göl kıyısı bulvarı ve merkezde park genelde kolay, çoğu ücretsiz/sokak. Doltso eski mahalle sokakları dar — aracı göl kıyısına bırakıp yürüyün.
 
 ---
@@ -36,7 +36,7 @@
 
 ### Manastır (Bitola) — öğle + gezi
 - **Ne yenir:** Skara (ızgara, kebapi), burek, Bitola et lokantaları, Tikveš/Makedon şarabı, güçlü kahve.
-- **Nerede:** **Široko Sokak** (Şirok Sokak) boyunca kafeler; **Ravenna** (caddenin ortasında, Makedon/Balkan spesiyaliteleri, kebapi). Yan sokaklarda kaliteli lokantalar.
+- **Nerede:** **Široko Sokak** (Şirok Sokak) boyunca kafeler; **Ravenna** (caddenin ortasında; pizza/makarna + Makedon spesiyaliteleri). Skara/ızgara için şehrin et lokantaları; yan sokaklarda kaliteli seçenekler.
 - **🅿️ Otopark:** Široko Sokak yaya. Aracı caddeye dik yan sokaklara / merkez çevresi sokak parkına bırakın; şehir küçük, park sorun değil.
 
 ### Ohri (Ohrid) — konaklama
@@ -56,7 +56,7 @@
 ### Krujë (Kruja) — çarşı + kale
 - **Ne yenir:** Çarşıda kahve/çay molası, kale manzaralı teras; kuzu/ızgara.
 - **Nerede:** **Hotel Panorama** restoranı (eski çarşı girişinin karşısında, kale & dağ manzaralı teras, geleneksel Arnavut yemekleri).
-- **🅿️ Otopark:** Eski çarşı taş döşeli ve yaya. Çarşı girişindeki / kale altındaki otoparka bırakın — **Hotel Panorama**'nın karşısında ücretsiz garaj var.
+- **🅿️ Otopark:** Eski çarşı taş döşeli ve yaya. Çarşı girişindeki / kale altındaki otoparka bırakın — **Hotel Panorama**'nın kendi ücretsiz garajı var (müşteriye).
 
 ### İşkodra (Shkodër) — konaklama
 - **Ne yenir:** İşkodra gölü balığı (sazan, yayın), yerel şarap; turun en uygun fiyatlarından.
@@ -73,11 +73,11 @@
 ### Budva — öğle molası
 - **Ne yenir:** Sahilde deniz ürünleri — Ağustos'ta çok kalabalık ve pahalı, hızlı tutun.
 - **Nerede:** Stari Grad içi/çevresi çok turistik; hızlı bir öğle yeter. Asıl akşam Kotor'da.
-- **🅿️ Otopark:** Stari Grad tamamen yaya. Surların 5 dk yürüme mesafesindeki kapalı ücretli otoparklar — **Jat**, **Zeta Film**, **Exponat**; dolunca Slovenska Plaža arkasındaki garajlar. Yazın çok dolu, kamera-yönlendirmeli sistem var.
+- **🅿️ Otopark:** Stari Grad tamamen yaya. Surların 5 dk yürüme mesafesinde kapalı ücretli otoparklar — **Jat**, **Zeta Film**, **Exponat** (gündüz ~1,5 €/saat); dolunca merkez çevresindeki diğer otoparklar. Yazın öğleden sonra çok dolar, kamera-yönlendirmeli sistem var.
 
 ### Kotor — konaklama
 - **Ne yenir:** Körfez midyesi (buzara), taze Adriyatik balığı, njeguški pršut (füme et) & sir (peynir); Karadağ ızgara.
-- **Nerede:** **Konoba Scala Santa** (eski şehirde, kaliteli-uygun; makarna/rizotto ~€10, yazın kemancı), **Konoba Cesarica** (aile işi, günlük taze balık), **Konoba Portun** (limana yakın, deniz manzaralı). Muo/Dobrota tarafı daha uygun fiyatlı.
+- **Nerede:** **Konoba Scala Santa** (eski şehirde, en eski lokantalardan; makarna/rizotto ~€10, yazın kemancı), **Cesarica** (eski şehir içinde, taze balık/brodet), **Konoba Portun** (Dobrota'da, körfez kıyısı deniz ürünleri). Muo/Dobrota tarafı daha uygun fiyatlı.
 - **🔴 Otopark:** Turun en zor otoparklarından. Deniz Kapısı önü **Parking Old Town** ve kuzeydeki **Tabačina** (surlara & San Giovanni yoluna yakın) yazın ~1,5–2,5 €/saat, 10:00'da dolar; Riva/Benovo lotları da erken dolar. Geç gelirseniz **Autoboka** garajı; ya da Dobrota/Muo yönünde daha ucuz/ücretsiz sokak. İki araç için erken gelin, bozuk para/kart bulundurun.
 
 ---
@@ -87,11 +87,11 @@
 ### Dubrovnik — gündüz
 - **Ne yenir:** Eski şehir pahalı — hızlı öğle (Adriyatik balığı, kalamar). Asıl akşam yemeği bu akşam **Trebinje'de** (üçte bir fiyat).
 - **Nerede:** Buža kapıları dışı / surdan inince yan sokaklar; eski şehirde uzun ve pahalı yemekten kaçının.
-- **🔴🔴 Otopark:** Turun en zor ve pahalı otoparkı. Pile Kapısı batısındaki **Ilijina Glavica** kamu garajı (Zagrebačka Cad., 24 saat, eski şehre ~7 dk, ~€3/saat) en pratik. Daha ucuz: **Dubrovnik Center Parking** (~€24/gün, ~15 dk yürüme) ya da **Gruž** limanı çevresi (**Radeljević** ~€1/saat) + oradan otobüs/taksi. İki araç × tam gün pahalıya patlar — **Gruž'a park + otobüsle merkez** en ekonomiği. Trafiğe kapalı bölgeye (ZTL) girmeyin.
+- **🔴🔴 Otopark:** Turun en zor ve pahalı otoparkı. Pile Kapısı batısındaki **Ilijina Glavica** kamu garajı (Zagrebačka Cad., 24 saat, eski şehre ~7–10 dk yürüyüş — güncel saatlik tarifeyi teyit edin) en pratik. Daha ucuz: **Dubrovnik Center Parking** (~15 dk yürüme) ya da **Gruž** limanı çevresi (**Radeljević** ~€1/saat) + oradan 1A/1B otobüsü. İki araç × tam gün pahalıya patlar — **Gruž'a park + otobüsle merkez** en ekonomiği. Trafiğe kapalı bölgeye (ZTL) girmeyin.
 
 ### Trebinje — konaklama
 - **Ne yenir:** 🍽️ **Turun en ucuz akşam yemeği.** Çınar altında ızgara (roštilj), yavaş pişmiş etler, Hersek şarabı (Trebinje bağcılıkla ünlü).
-- **Nerede:** **Ognjište** (rustik bar-ızgara, cömert porsiyon), **Hotel Platani** (ana meydanda, merkezî), **Tarana / Tarana Vinogradi** (yavaş pişmiş yöresel, taş & bağ), yol üstünde **Drijen** (etno, canlı tamburica). Dubrovnik'in 30 km yanında fiyatlar üçte bir.
+- **Nerede:** Ana meydanda (Trg Slobode) **Hotel Platani**; şehir çıkışında / Dubrovnik yolunda **Ognjište** (rustik ızgara, cömert porsiyon), **Tarana** (kömür ızgara) ve köy tarafında **Tarana Vinogradi** (bağ), **Drijen** (etno, canlı tamburica). Dubrovnik'in 30 km yanında fiyatlar üçte bir.
 - **🅿️ Otopark:** Meydan (Trg Slobode) çınarlı ve yaya-ağırlıklı ama şehir küçük; çevre sokaklarda ve meydan yakınında park kolay, çoğu ücretsiz/sokak. Dubrovnik'ten sonra rahatlarsınız.
 
 ---
@@ -101,7 +101,7 @@
 ### Blagaj — öğleden sonra
 - **Ne yenir:** Buna kaynağında nehir alabalığı (pastrmka — carpaccio, ızgara, tava), kaynak önünde çay/kahve.
 - **Nerede:** **Restoran Vrelo** (Buna kaynağı & tekke manzaralı, alabalık çeşitleri). Tekke önü çay bahçeleri.
-- **🅿️ Otopark:** Tekke ve kaynak yaya; girişteki ücretli otoparka (Vrelo'nun büyük parkı) bırakın — kısa yürüyüş.
+- **🅿️ Otopark:** Tekke ve kaynak yaya; köy girişindeki ücretli ziyaretçi otoparkına bırakın — kaynağa/Vrelo'ya kısa yürüyüş.
 
 ### Mostar — konaklama
 - **Ne yenir:** 🍽️ Ćevapi, ražnjići, dolma/japrak; Neretva & köprü manzaralı teraslar. Akşam köprü ışıklanınca yiyin.
@@ -118,7 +118,7 @@
 
 ### Saraybosna (Sarajevo) — konaklama
 - **Ne yenir:** 🍽️ Ćevapi (somun içinde, soğan + kaymak) — Saraybosna'nın imzası; burek/pita, Bosna kahvesi (lokum ile).
-- **Nerede:** Başçarşı'nın efsane ćevabdžinice'leri — **Željo** (1968; en merkezî, karşılıklı iki şube, hızlı öğle için ideal), **Petica Ferhatović** (1957), **Mrkva**, **Nune** (1966). 5'li porsiyon ~5–7 KM.
+- **Nerede:** Başçarşı'nın efsane ćevabdžinice'leri — **Željo** (1968; en merkezî, karşılıklı iki şube, hızlı öğle için ideal), **Petica** (Ferhatović ailesi), **Mrkva** (1963), **Nune** (1966). 5'li porsiyon ~6–8 KM (teyit edin).
 - **🅿️ Otopark:** Başçarşı yaya. **Garaža Stari Grad** / Josipa Štadlera Cad. garajı (teleferik alt istasyonuna ~5 dk), nehir kıyısı **Obala Kulina Bana** sokak parkı, ya da **BBI / SCC** AVM garajları (Ferhadija'dan ~10 dk yürüyüş). Eski şehir parkları yalnızca **kartla** ödenir; "Parking Sarajevo" uygulaması canlı doluluk gösterir.
 
 ---
@@ -127,7 +127,7 @@
 
 ### Višegrad — öğle molası
 - **Ne yenir:** Drina alabalığı (pastrmka), Balkan ızgarası; köprü/Andrićgrad kafelerinde öğle.
-- **Nerede:** **Andrićgrad** içinde **Zlatna Moruna** (ulusal mutfak) ve çevre lokantaları (ćevapi, alabalık, sač altında kuzu/dana, pita).
+- **Nerede:** **Andrićgrad** girişindeki kulede **Zlatna Moruna** (geleneksel + uluslararası) ve çevre lokantaları (ćevapi, alabalık, sač altında kuzu/dana, pita).
 - **🅿️ Otopark:** Andrićgrad girişinde/çevresinde otopark var (ücretsiz/uygun); köprüye kısa yürüyüş.
 
 ### Belgrad (Beograd) — konaklama
@@ -141,7 +141,7 @@
 
 ### Sofya (Sofia) — konaklama
 - **Ne yenir:** 🍽️ Shopska salata, kavarma, banitsa, kebapche/kyufte; yerel şarap & rakia.
-- **Nerede:** Vitoşa Bulvarı çevresi — **Moma Bulgarian Food & Wine** (Vitoşa yan sokağında, çağdaş Bulgar; patatnik), **Made in Home** (Vitoşa yakını, rustik-samimi, yerel malzeme), **Hadjidraganov's Cellars** (köy mahzeni atmosferi, canlı müzik, güveç & jarret).
+- **Nerede:** Vitoşa Bulvarı çevresi — **Moma Bulgarian Food & Wine** (Solunska Sok., Vitoşa'nın yanında; çağdaş Bulgar, patatnik), **Dark Sister** (eski adı *Made in Home*, Angel Kanchev Cd.), **Hadjidraganov's Cellars / Izbite** (köy mahzeni atmosferi, canlı müzik, güveç & jarret).
 - **🅿️ Otopark:** Vitoşa Bulvarı yaya. Merkezde zonlu ücretli park yerine garaj/otopark tercih edin, aracı konaklamaya yakın bırakın. Yarın erken kalkış — akşamı uzatmayın.
 
 ---
