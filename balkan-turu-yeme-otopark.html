@@ -30,6 +30,14 @@
   ul.spots li b { font-weight: 700; }
   ul.spots .chip { margin: 0 .15rem .1rem 0; }
   /* Otopark notu icinde 🅿️ etiketi guide.css .note ile uyumlu. */
+
+  /* Google Haritalar linki: mekan/otopark adi tiklaninca haritada aranir.
+     maps/search/?api=1&query=... resmi sema — place ID'ye bagli olmadigi icin
+     mekan tasinsa/yeniden adlansa bile link olmez, arama sonucu doner.
+     Renk yerine kucuk 📍 ile isaretlenir: 50+ link sayfayi bogmasin. */
+  a.gm { color: inherit; text-decoration: none; border-bottom: 1px dotted color-mix(in srgb, var(--accent-ink) 55%, var(--border)); }
+  a.gm::after { content: "\00A0📍"; font-size: .78em; opacity: .7; }
+  a.gm:hover, a.gm:focus-visible { color: var(--accent-ink); border-bottom-style: solid; }
 </style>
 
 <div class="wrap">
@@ -39,7 +47,7 @@
     <p class="subtitle">2&ndash;12 Ağustos 2026 &middot; Her durak: ne yenir, nerede yenir &amp; iki aracı nereye park ederiz</p>
     <div class="note">
       <span class="lbl mono" style="color:var(--accent-ink)">Nasıl kullanılır</span>
-      Her durak için <b>yöresel imza yemek + isim isim mekân</b> önerisi ve <b>🅿️ otopark</b> tarifi. Gezilecek yerler için <a class="inline" href="balkan-turu-detayli-plan.html">detaylı plan</a>, saat/km ve sınır için <a class="inline" href="balkan-turu-web.html#gunler">özet program</a>. <b>Mekân/fiyat değişebilir</b> — yola çıkmadan teyit edin; popüler yerlere yoğun sezonda önceden rezervasyon iyi olur.
+      Her durak için <b>yöresel imza yemek + isim isim mekân</b> önerisi ve <b>🅿️ otopark</b> tarifi. <b>📍 işaretli adlara dokununca Google Haritalar'da açılır</b> (telefonda Maps uygulamasında). Gezilecek yerler için <a class="inline" href="balkan-turu-detayli-plan.html">detaylı plan</a>, saat/km ve sınır için <a class="inline" href="balkan-turu-web.html#gunler">özet program</a>. <b>Mekân/fiyat değişebilir</b> — yola çıkmadan teyit edin; popüler yerlere yoğun sezonda önceden rezervasyon iyi olur.
     </div>
     <div class="note"><span class="lbl mono" style="color:var(--accent-ink)">🅿️ Genel otopark stratejisi</span>
       Eski şehirlerin çoğu <b>tamamen yaya</b> — aracı surların/çarşının dışına bırakıp yürüyün (GPS'e <i>“old town parking”</i> yazın). <b>Erken gelin:</b> Ağustos'ta sahil/turist otoparkları 10:00'da dolar ve <b>iki araç = iki yer</b> gerekir. <b>Bozuk para + kart</b> bulundurun (bazı yerde metre yalnız kart). Konaklama otoparkını önceden teyit edin; trafiğe kapalı bölgeye (ZTL) girmeyin. Yandaki nokta = o günün <b>park zorluğu</b>.
@@ -83,17 +91,17 @@
           <div class="stop"><span class="h">Kavala <span class="when">öğle molası</span></span></div>
           <p class="see"><span class="lbl">Ne yenir</span> Taze balık &amp; deniz ürünleri (kalamar, hamsi/gavros tava), Kavala mezeleri, ouzo.</p>
           <ul class="spots">
-            <li><b>Kanados</b> <span class="chip">uygun</span> — Panagia eski mahallesinde, uygun fiyatlı taze balık, gerçek mahalle tavernası. Limana bakan taş sokaklar.</li>
+            <li><b><a class="gm" href="https://www.google.com/maps/search/?api=1&amp;query=Kanados+Kavala" target="_blank" rel="noopener">Kanados</a></b> <span class="chip">uygun</span> — Panagia eski mahallesinde, uygun fiyatlı taze balık, gerçek mahalle tavernası. Limana bakan taş sokaklar.</li>
           </ul>
-          <div class="note"><span class="lbl mono" style="color:var(--accent-ink)">🅿️ Otopark</span>Panagia sokakları çok dar — yukarı araçla çıkmayın. Liman yakınında ~€2 / 6 saat park; <b>Agios Ioannis</b> ve <b>Rodopi</b> otoparkları. Araçları aşağıya bırakıp yürüyün.</div>
+          <div class="note"><span class="lbl mono" style="color:var(--accent-ink)">🅿️ Otopark</span>Panagia sokakları çok dar — yukarı araçla çıkmayın. Liman yakınında ~€2 / 6 saat park; <b><a class="gm" href="https://www.google.com/maps/search/?api=1&amp;query=Agios+Ioannis+Parking+Kavala" target="_blank" rel="noopener">Agios Ioannis</a></b> ve <b><a class="gm" href="https://www.google.com/maps/search/?api=1&amp;query=Rodopi+Parking+Kavala" target="_blank" rel="noopener">Rodopi</a></b> otoparkları. Araçları aşağıya bırakıp yürüyün.</div>
 
           <div class="stop"><span class="h">Kesriye (Kastoria) <span class="when">konaklama · akşam</span></span></div>
           <p class="see"><span class="lbl">Ne yenir</span> Orestiada göl balığı / alabalık (dağ otlarıyla ızgara), meze, yerel şarap.</p>
           <ul class="spots">
-            <li><b>En Kairo</b> — Orestiada gölü kıyısında masalar, meze.</li>
+            <li><b><a class="gm" href="https://www.google.com/maps/search/?api=1&amp;query=En+Kairo+Kastoria" target="_blank" rel="noopener">En Kairo</a></b> — Orestiada gölü kıyısında masalar, meze.</li>
             <li>Kıyı boyunca yöresel göl balığı yapan başka tavernalar da var. <span class="chip">teyit edin</span></li>
           </ul>
-          <div class="note"><span class="lbl mono" style="color:var(--accent-ink)">🅿️ Otopark</span>Şehir göl yarımadası boyunca yayvan; göl kıyısı bulvarı ve merkezde park genelde kolay, çoğu ücretsiz/sokak. Doltso eski mahalle dar — aracı göl kıyısına bırakıp yürüyün.</div>
+          <div class="note"><span class="lbl mono" style="color:var(--accent-ink)">🅿️ Otopark</span>Şehir göl yarımadası boyunca yayvan; göl kıyısı bulvarı ve merkezde park genelde kolay, çoğu ücretsiz/sokak. Doltso eski mahalle dar — aracı göl kıyısına bırakıp yürüyün. <a class="gm" href="https://www.google.com/maps/search/?api=1&amp;query=Parking+Kastoria" target="_blank" rel="noopener">Haritada otoparklar</a></div>
           <div class="note"><span class="lbl mono" style="color:var(--accent-ink)">Not</span>9 saatlik sürüşten sonra çok geç/yorgun varılırsa otel yakını yeter — ağır kaçırmayın.</div>
           <p class="see"><span class="lbl">Bağlantı</span> <a class="inline" href="balkan-turu-detayli-plan.html#g3">Detaylı plan (1. gün)</a> · <a class="inline" href="balkan-turu-web.html#g3">Özet program</a></p>
         </div>
@@ -110,18 +118,18 @@
           <div class="stop"><span class="h">Manastır (Bitola) <span class="when">öğle + gezi</span></span></div>
           <p class="see"><span class="lbl">Ne yenir</span> Skara (ızgara, kebapi), burek, Bitola et lokantaları, Tikveš/Makedon şarabı, güçlü kahve.</p>
           <ul class="spots">
-            <li><b>Ravenna</b> — Široko Sokak'ın ortasında; pizza/makarna + Makedon spesiyaliteleri.</li>
+            <li><b><a class="gm" href="https://www.google.com/maps/search/?api=1&amp;query=Ravenna+Bitola" target="_blank" rel="noopener">Ravenna</a></b> — Široko Sokak'ın ortasında; pizza/makarna + Makedon spesiyaliteleri.</li>
             <li>Skara/ızgara için şehrin et lokantaları; Şirok Sokak boyunca kafeler, yan sokaklarda kaliteli seçenekler.</li>
           </ul>
-          <div class="note"><span class="lbl mono" style="color:var(--accent-ink)">🅿️ Otopark</span>Široko Sokak yaya. Aracı caddeye dik yan sokaklara / merkez çevresi sokak parkına bırakın; şehir küçük, park sorun değil.</div>
+          <div class="note"><span class="lbl mono" style="color:var(--accent-ink)">🅿️ Otopark</span>Široko Sokak yaya. Aracı caddeye dik yan sokaklara / merkez çevresi sokak parkına bırakın; şehir küçük, park sorun değil. <a class="gm" href="https://www.google.com/maps/search/?api=1&amp;query=Parking+Bitola" target="_blank" rel="noopener">Haritada otoparklar</a></div>
 
           <div class="stop"><span class="h">Ohri (Ohrid) <span class="when">konaklama · akşam</span></span></div>
           <p class="see"><span class="lbl">Ne yenir</span> Ohri alabalığı (yabani cinsi koruma altında — çiftlik alabalığı tercih edin), göl balığı, yöresel meze.</p>
           <ul class="spots">
-            <li><b>Kaneo Restaurant &amp; Letna Bavča</b> <span class="chip">manzara</span> — Kaneo plajında göl içinde; alabalık + ev makarnası, kilise &amp; göl manzarası. Biraz tuzlu ama manzara değer; yürüyerek/su taksisiyle.</li>
+            <li><b><a class="gm" href="https://www.google.com/maps/search/?api=1&amp;query=Restaurant+Kaneo+Ohrid" target="_blank" rel="noopener">Kaneo Restaurant &amp; Letna Bavča</a></b> <span class="chip">manzara</span> — Kaneo plajında göl içinde; alabalık + ev makarnası, kilise &amp; göl manzarası. Biraz tuzlu ama manzara değer; yürüyerek/su taksisiyle.</li>
             <li>Eski çarşı ve göl kıyısında bol seçenek.</li>
           </ul>
-          <div class="note"><span class="lbl mono" style="color:var(--accent-ink)">🅿️ Otopark</span>Eski şehir &amp; Kaneo dar/yaya. Aracı liman (Kej) boyu otoparklara ya da eski şehir eteğindeki ücretli otoparklara bırakıp yürüyün. Akşam merkez dolabilir — konaklama otoparkını teyit edin.</div>
+          <div class="note"><span class="lbl mono" style="color:var(--accent-ink)">🅿️ Otopark</span>Eski şehir &amp; Kaneo dar/yaya. Aracı <a class="gm" href="https://www.google.com/maps/search/?api=1&amp;query=Parking+Ohrid" target="_blank" rel="noopener">liman (Kej) boyu otoparklara</a> ya da eski şehir eteğindeki ücretli otoparklara bırakıp yürüyün. Akşam merkez dolabilir — konaklama otoparkını teyit edin.</div>
           <p class="see"><span class="lbl">Bağlantı</span> <a class="inline" href="balkan-turu-detayli-plan.html#g4">Detaylı plan (2. gün)</a> · <a class="inline" href="balkan-turu-web.html#g4">Özet program</a></p>
         </div>
       </details>
@@ -137,24 +145,24 @@
           <div class="stop"><span class="h">Tiran (Tirana) <span class="when">kısa öğle</span></span></div>
           <p class="see"><span class="lbl">Ne yenir</span> Byrek (Arnavut böreği), tavë kosi (yoğurtlu kuzu), fërgesë; hızlı öğle.</p>
           <ul class="spots">
-            <li><b>Oda</b> — Pazari i Ri (Yeni Çarşı), Skanderbeg'e yürüme mesafesi; otantik eski evde, alçak sofralar, Osmanlı etkili Arnavut mutfağı. Turun otantik öğle durağı.</li>
+            <li><b><a class="gm" href="https://www.google.com/maps/search/?api=1&amp;query=Oda+Restaurant+Tirana" target="_blank" rel="noopener">Oda</a></b> — Pazari i Ri (Yeni Çarşı), Skanderbeg'e yürüme mesafesi; otantik eski evde, alçak sofralar, Osmanlı etkili Arnavut mutfağı. Turun otantik öğle durağı.</li>
           </ul>
-          <div class="note"><span class="lbl mono" style="color:var(--accent-ink)">🅿️ Otopark</span>Skanderbeg Meydanı trafiğe kapalı. <b>Toptani AVM</b> yeraltı garajı meydanın yanında — en pratik. Uzun durmayın.</div>
+          <div class="note"><span class="lbl mono" style="color:var(--accent-ink)">🅿️ Otopark</span>Skanderbeg Meydanı trafiğe kapalı. <b><a class="gm" href="https://www.google.com/maps/search/?api=1&amp;query=Toptani+Shopping+Center+Tirana" target="_blank" rel="noopener">Toptani AVM</a></b> yeraltı garajı meydanın yanında — en pratik. Uzun durmayın.</div>
 
           <div class="stop"><span class="h">Krujë (Kruja) <span class="when">çarşı + kale</span></span></div>
           <p class="see"><span class="lbl">Ne yenir</span> Çarşıda kahve/çay molası, kale manzaralı teras; kuzu/ızgara.</p>
           <ul class="spots">
-            <li><b>Hotel Panorama</b> restoranı — eski çarşı girişinin karşısında, kale &amp; dağ manzaralı teras, geleneksel Arnavut yemekleri.</li>
+            <li><b><a class="gm" href="https://www.google.com/maps/search/?api=1&amp;query=Hotel+Panorama+Kruje" target="_blank" rel="noopener">Hotel Panorama</a></b> restoranı — eski çarşı girişinin karşısında, kale &amp; dağ manzaralı teras, geleneksel Arnavut yemekleri.</li>
           </ul>
-          <div class="note"><span class="lbl mono" style="color:var(--accent-ink)">🅿️ Otopark</span>Eski çarşı taş döşeli ve yaya. Çarşı girişindeki / kale altındaki otoparka bırakın — <b>Hotel Panorama</b>'nın kendi ücretsiz garajı var (müşteriye).</div>
+          <div class="note"><span class="lbl mono" style="color:var(--accent-ink)">🅿️ Otopark</span>Eski çarşı taş döşeli ve yaya. <a class="gm" href="https://www.google.com/maps/search/?api=1&amp;query=Kruja+Castle+parking" target="_blank" rel="noopener">Çarşı girişindeki / kale altındaki otoparka</a> bırakın — <b>Hotel Panorama</b>'nın kendi ücretsiz garajı var (müşteriye).</div>
 
           <div class="stop"><span class="h">İşkodra (Shkodër) <span class="when">konaklama · akşam</span></span></div>
           <p class="see"><span class="lbl">Ne yenir</span> İşkodra gölü balığı (sazan, yayın), yerel şarap; turun en uygun fiyatlarından.</p>
           <ul class="spots">
-            <li><b>Tradita Geg &amp; Tosk</b> — 1694 tarihli geleneksel evde ev yapımı yöresel lezzetler, geniş teras. İşkodra'nın en otantik adresi.</li>
-            <li><b>San Francisco</b> — Kolë Idromeno yaya bölgesinde, çatı terası şehir manzaralı.</li>
+            <li><b><a class="gm" href="https://www.google.com/maps/search/?api=1&amp;query=Tradita+Geg+dhe+Tosk+Shkoder" target="_blank" rel="noopener">Tradita Geg &amp; Tosk</a></b> — 1694 tarihli geleneksel evde ev yapımı yöresel lezzetler, geniş teras. İşkodra'nın en otantik adresi.</li>
+            <li><b><a class="gm" href="https://www.google.com/maps/search/?api=1&amp;query=San+Francisco+Restaurant+Shkoder" target="_blank" rel="noopener">San Francisco</a></b> — Kolë Idromeno yaya bölgesinde, çatı terası şehir manzaralı.</li>
           </ul>
-          <div class="note"><span class="lbl mono" style="color:var(--accent-ink)">🅿️ Otopark</span>Kolë Idromeno yaya caddesi. Aracı çevre sokaklara / otele bırakıp yürüyün (Tradita kendi parkını sunar). Şehir sakin, park kolay.</div>
+          <div class="note"><span class="lbl mono" style="color:var(--accent-ink)">🅿️ Otopark</span>Kolë Idromeno yaya caddesi. Aracı <a class="gm" href="https://www.google.com/maps/search/?api=1&amp;query=Parking+Shkoder" target="_blank" rel="noopener">çevre sokaklara</a> / otele bırakıp yürüyün (Tradita kendi parkını sunar). Şehir sakin, park kolay.</div>
           <p class="see"><span class="lbl">Bağlantı</span> <a class="inline" href="balkan-turu-detayli-plan.html#g5">Detaylı plan (3. gün)</a> · <a class="inline" href="balkan-turu-web.html#g5">Özet program</a></p>
         </div>
       </details>
@@ -169,16 +177,16 @@
         <div class="day-body">
           <div class="stop"><span class="h">Budva <span class="when">öğle molası</span></span></div>
           <p class="see"><span class="lbl">Ne yenir</span> Sahilde deniz ürünleri — Ağustos'ta çok kalabalık ve pahalı, hızlı tutun. Asıl akşam Kotor'da.</p>
-          <div class="note crit"><span class="lbl">🅿️ Otopark</span>Stari Grad tamamen yaya. Surların 5 dk yürüme mesafesinde kapalı ücretli otoparklar — <b>Jat</b>, <b>Zeta Film</b>, <b>Exponat</b> (gündüz ~1,5 €/saat); dolunca merkez çevresindeki diğer otoparklar. Yazın öğleden sonra çok dolar, kamera-yönlendirmeli sistem var.</div>
+          <div class="note crit"><span class="lbl">🅿️ Otopark</span>Stari Grad tamamen yaya. Surların 5 dk yürüme mesafesinde kapalı ücretli otoparklar — <b><a class="gm" href="https://www.google.com/maps/search/?api=1&amp;query=Parking+Jat+Budva" target="_blank" rel="noopener">Jat</a></b>, <b><a class="gm" href="https://www.google.com/maps/search/?api=1&amp;query=Parking+Zeta+Film+Budva" target="_blank" rel="noopener">Zeta Film</a></b>, <b><a class="gm" href="https://www.google.com/maps/search/?api=1&amp;query=Parking+Exponat+Budva" target="_blank" rel="noopener">Exponat</a></b> (gündüz ~1,5 €/saat); dolunca merkez çevresindeki diğer otoparklar. Yazın öğleden sonra çok dolar, kamera-yönlendirmeli sistem var.</div>
 
           <div class="stop"><span class="h">Kotor <span class="when">konaklama · akşam</span></span></div>
           <p class="see"><span class="lbl">Ne yenir</span> Körfez midyesi (buzara), taze Adriyatik balığı, njeguški pršut (füme et) &amp; sir (peynir); Karadağ ızgara.</p>
           <ul class="spots">
-            <li><b>Konoba Scala Santa</b> <span class="chip">uygun</span> — eski şehirde, en eski lokantalardan; makarna/rizotto ~€10, yazın kemancı.</li>
-            <li><b>Cesarica</b> — eski şehir içinde, taze balık/brodet.</li>
-            <li><b>Konoba Portun</b> — Dobrota'da, körfez kıyısı deniz ürünleri. Muo/Dobrota tarafı daha uygun.</li>
+            <li><b><a class="gm" href="https://www.google.com/maps/search/?api=1&amp;query=Konoba+Scala+Santa+Kotor" target="_blank" rel="noopener">Konoba Scala Santa</a></b> <span class="chip">uygun</span> — eski şehirde, en eski lokantalardan; makarna/rizotto ~€10, yazın kemancı.</li>
+            <li><b><a class="gm" href="https://www.google.com/maps/search/?api=1&amp;query=Cesarica+Kotor" target="_blank" rel="noopener">Cesarica</a></b> — eski şehir içinde, taze balık/brodet.</li>
+            <li><b><a class="gm" href="https://www.google.com/maps/search/?api=1&amp;query=Konoba+Portun+Dobrota" target="_blank" rel="noopener">Konoba Portun</a></b> — Dobrota'da, körfez kıyısı deniz ürünleri. Muo/Dobrota tarafı daha uygun.</li>
           </ul>
-          <div class="note crit"><span class="lbl">🔴 Otopark</span>Turun en zor otoparklarından. Deniz Kapısı önü <b>Parking Old Town</b> ve kuzeydeki <b>Tabačina</b> (surlara &amp; San Giovanni yoluna yakın) yazın ~1,5–2,5 €/saat, 10:00'da dolar; Riva/Benovo lotları da erken dolar. Geç gelirseniz <b>Autoboka</b> garajı; ya da Dobrota/Muo yönünde daha ucuz/ücretsiz sokak. İki araç için erken gelin, bozuk para/kart bulundurun.</div>
+          <div class="note crit"><span class="lbl">🔴 Otopark</span>Turun en zor otoparklarından. Deniz Kapısı önü <b><a class="gm" href="https://www.google.com/maps/search/?api=1&amp;query=Parking+Old+Town+Kotor" target="_blank" rel="noopener">Parking Old Town</a></b> ve kuzeydeki <b><a class="gm" href="https://www.google.com/maps/search/?api=1&amp;query=Parking+Tabacina+Kotor" target="_blank" rel="noopener">Tabačina</a></b> (surlara &amp; San Giovanni yoluna yakın) yazın ~1,5–2,5 €/saat, 10:00'da dolar; Riva/Benovo lotları da erken dolar. Geç gelirseniz <b><a class="gm" href="https://www.google.com/maps/search/?api=1&amp;query=Autoboka+Parking+Kotor" target="_blank" rel="noopener">Autoboka</a></b> garajı; ya da Dobrota/Muo yönünde daha ucuz/ücretsiz sokak. İki araç için erken gelin, bozuk para/kart bulundurun.</div>
           <p class="see"><span class="lbl">Bağlantı</span> <a class="inline" href="balkan-turu-detayli-plan.html#g6">Detaylı plan (4. gün)</a> · <a class="inline" href="balkan-turu-web.html#g6">Özet program</a></p>
         </div>
       </details>
@@ -196,16 +204,16 @@
           <ul class="spots">
             <li>Buža kapıları dışı / surdan inince yan sokaklar — eski şehirde uzun ve pahalı yemekten kaçının.</li>
           </ul>
-          <div class="note crit"><span class="lbl">🔴🔴 Otopark — turun en zoru</span><b>Ilijina Glavica</b> kamu garajı (Pile Kapısı batısı, Zagrebačka Cad., 24 saat, eski şehre ~7–10 dk yürüyüş — güncel saatlik tarifeyi teyit edin) en pratik. Daha ucuz: <b>Dubrovnik Center Parking</b> (~15 dk yürüme) ya da <b>Gruž</b> limanı çevresi (<b>Radeljević</b> ~€1/saat) + 1A/1B otobüsü. İki araç × tam gün pahalıya patlar — <b>Gruž'a park + otobüsle merkez</b> en ekonomiği. Trafiğe kapalı bölgeye (ZTL) girmeyin.</div>
+          <div class="note crit"><span class="lbl">🔴🔴 Otopark — turun en zoru</span><b><a class="gm" href="https://www.google.com/maps/search/?api=1&amp;query=Parking+Ilijina+Glavica+Dubrovnik" target="_blank" rel="noopener">Ilijina Glavica</a></b> kamu garajı (Pile Kapısı batısı, Zagrebačka Cad., 24 saat, eski şehre ~7–10 dk yürüyüş — güncel saatlik tarifeyi teyit edin) en pratik. Daha ucuz: <b><a class="gm" href="https://www.google.com/maps/search/?api=1&amp;query=Dubrovnik+Center+Parking" target="_blank" rel="noopener">Dubrovnik Center Parking</a></b> (~15 dk yürüme) ya da <b>Gruž</b> limanı çevresi (<b><a class="gm" href="https://www.google.com/maps/search/?api=1&amp;query=Parking+Radeljevic+Gruz+Dubrovnik" target="_blank" rel="noopener">Radeljević</a></b> ~€1/saat) + 1A/1B otobüsü. İki araç × tam gün pahalıya patlar — <b>Gruž'a park + otobüsle merkez</b> en ekonomiği. Trafiğe kapalı bölgeye (ZTL) girmeyin.</div>
 
           <div class="stop"><span class="h">Trebinje <span class="when">konaklama · akşam</span></span></div>
           <p class="see"><span class="lbl">Ne yenir</span> 🍽️ <b>Turun en ucuz akşam yemeği.</b> Çınar altında ızgara (roštilj), yavaş pişmiş etler, Hersek şarabı (Trebinje bağcılıkla ünlü).</p>
           <ul class="spots">
-            <li><b>Hotel Platani</b> — ana meydanda (Trg Slobode), merkezî.</li>
-            <li><b>Ognjište</b> — şehir çıkışında / Dubrovnik yolunda, rustik ızgara, cömert porsiyon.</li>
-            <li><b>Tarana</b> (kömür ızgara) &amp; köy tarafında <b>Tarana Vinogradi</b> (bağ); Dubrovnik yolunda <b>Drijen</b> (etno, canlı tamburica).</li>
+            <li><b><a class="gm" href="https://www.google.com/maps/search/?api=1&amp;query=Hotel+Platani+Trebinje" target="_blank" rel="noopener">Hotel Platani</a></b> — ana meydanda (Trg Slobode), merkezî.</li>
+            <li><b><a class="gm" href="https://www.google.com/maps/search/?api=1&amp;query=Restoran+Ognjiste+Trebinje" target="_blank" rel="noopener">Ognjište</a></b> — şehir çıkışında / Dubrovnik yolunda, rustik ızgara, cömert porsiyon.</li>
+            <li><b><a class="gm" href="https://www.google.com/maps/search/?api=1&amp;query=Restoran+Tarana+Trebinje" target="_blank" rel="noopener">Tarana</a></b> (kömür ızgara) &amp; köy tarafında <b><a class="gm" href="https://www.google.com/maps/search/?api=1&amp;query=Tarana+Vinogradi+Trebinje" target="_blank" rel="noopener">Tarana Vinogradi</a></b> (bağ); Dubrovnik yolunda <b><a class="gm" href="https://www.google.com/maps/search/?api=1&amp;query=Restoran+Drijen+Trebinje" target="_blank" rel="noopener">Drijen</a></b> (etno, canlı tamburica).</li>
           </ul>
-          <div class="note"><span class="lbl mono" style="color:var(--accent-ink)">🅿️ Otopark</span>Meydan (Trg Slobode) çınarlı ve yaya-ağırlıklı ama şehir küçük; çevre sokaklarda ve meydan yakınında park kolay, çoğu ücretsiz/sokak. Dubrovnik'ten sonra rahatlarsınız.</div>
+          <div class="note"><span class="lbl mono" style="color:var(--accent-ink)">🅿️ Otopark</span>Meydan (<a class="gm" href="https://www.google.com/maps/search/?api=1&amp;query=Trg+Slobode+Trebinje" target="_blank" rel="noopener">Trg Slobode</a>) çınarlı ve yaya-ağırlıklı ama şehir küçük; çevre sokaklarda ve meydan yakınında park kolay, çoğu ücretsiz/sokak. Dubrovnik'ten sonra rahatlarsınız.</div>
           <p class="see"><span class="lbl">Bağlantı</span> <a class="inline" href="balkan-turu-detayli-plan.html#g7">Detaylı plan (5. gün)</a> · <a class="inline" href="balkan-turu-web.html#g7">Özet program (A/B planı)</a></p>
         </div>
       </details>
@@ -221,17 +229,17 @@
           <div class="stop"><span class="h">Blagaj <span class="when">öğleden sonra</span></span></div>
           <p class="see"><span class="lbl">Ne yenir</span> Buna kaynağında nehir alabalığı (pastrmka — carpaccio, ızgara, tava), kaynak önünde çay/kahve.</p>
           <ul class="spots">
-            <li><b>Restoran Vrelo</b> — Buna kaynağı &amp; tekke manzaralı, alabalık çeşitleri. Tekke önü çay bahçeleri.</li>
+            <li><b><a class="gm" href="https://www.google.com/maps/search/?api=1&amp;query=Restoran+Vrelo+Blagaj" target="_blank" rel="noopener">Restoran Vrelo</a></b> — Buna kaynağı &amp; tekke manzaralı, alabalık çeşitleri. Tekke önü çay bahçeleri.</li>
           </ul>
-          <div class="note"><span class="lbl mono" style="color:var(--accent-ink)">🅿️ Otopark</span>Tekke ve kaynak yaya; köy girişindeki ücretli ziyaretçi otoparkına bırakın — kaynağa/Vrelo'ya kısa yürüyüş.</div>
+          <div class="note"><span class="lbl mono" style="color:var(--accent-ink)">🅿️ Otopark</span>Tekke ve kaynak yaya; <a class="gm" href="https://www.google.com/maps/search/?api=1&amp;query=Parking+Blagaj+Tekija" target="_blank" rel="noopener">köy girişindeki ücretli ziyaretçi otoparkına</a> bırakın — kaynağa/Vrelo'ya kısa yürüyüş.</div>
 
           <div class="stop"><span class="h">Mostar <span class="when">konaklama · akşam</span></span></div>
           <p class="see"><span class="lbl">Ne yenir</span> 🍽️ Ćevapi, ražnjići, dolma/japrak; Neretva &amp; köprü manzaralı teraslar. Akşam köprü ışıklanınca yiyin.</p>
           <ul class="spots">
-            <li><b>Šadrvan</b> — Stari Most'a yakın, geleneksel kostümlü servis, rustik bakır kaplarda; kolay bulunur.</li>
-            <li><b>Hindin Han</b> — Radobolja kıyısında tarihî binada, cömert porsiyon, ćevapi/dana/balık. <span class="chip">rezervasyon</span> Mayıs–Eylül 24–48 saat önce iyi olur.</li>
+            <li><b><a class="gm" href="https://www.google.com/maps/search/?api=1&amp;query=Restoran+Sadrvan+Mostar" target="_blank" rel="noopener">Šadrvan</a></b> — Stari Most'a yakın, geleneksel kostümlü servis, rustik bakır kaplarda; kolay bulunur.</li>
+            <li><b><a class="gm" href="https://www.google.com/maps/search/?api=1&amp;query=Hindin+Han+Mostar" target="_blank" rel="noopener">Hindin Han</a></b> — Radobolja kıyısında tarihî binada, cömert porsiyon, ćevapi/dana/balık. <span class="chip">rezervasyon</span> Mayıs–Eylül 24–48 saat önce iyi olur.</li>
           </ul>
-          <div class="note"><span class="lbl mono" style="color:var(--accent-ink)">🅿️ Otopark</span>Eski çarşı (Kujundžiluk) yaya ve dar. Köprü çevresindeki ücretli otoparklara (Rade Bitange civarı, çarşı girişleri) bırakın; iki araç için erken gelin, konaklama parkını teyit edin.</div>
+          <div class="note"><span class="lbl mono" style="color:var(--accent-ink)">🅿️ Otopark</span>Eski çarşı (Kujundžiluk) yaya ve dar. Köprü çevresindeki ücretli otoparklara (<a class="gm" href="https://www.google.com/maps/search/?api=1&amp;query=Parking+Rade+Bitange+Mostar" target="_blank" rel="noopener">Rade Bitange civarı</a>, çarşı girişleri) bırakın; iki araç için erken gelin, konaklama parkını teyit edin.</div>
           <p class="see"><span class="lbl">Bağlantı</span> <a class="inline" href="balkan-turu-detayli-plan.html#g8">Detaylı plan (6. gün)</a> · <a class="inline" href="balkan-turu-web.html#g8">Özet program</a></p>
         </div>
       </details>
@@ -246,15 +254,15 @@
         <div class="day-body">
           <div class="stop"><span class="h">Konjic <span class="when">mola</span></span></div>
           <p class="see"><span class="lbl">Ne yenir</span> Köprü başı kafelerinde kısa mola; Neretva alabalığı.</p>
-          <div class="note"><span class="lbl mono" style="color:var(--accent-ink)">🅿️ Otopark</span>Osmanlı taş köprüsü yakınında park kolay; kısa mola.</div>
+          <div class="note"><span class="lbl mono" style="color:var(--accent-ink)">🅿️ Otopark</span><a class="gm" href="https://www.google.com/maps/search/?api=1&amp;query=Stara+cuprija+Konjic" target="_blank" rel="noopener">Osmanlı taş köprüsü</a> yakınında park kolay; kısa mola.</div>
 
           <div class="stop"><span class="h">Saraybosna (Sarajevo) <span class="when">konaklama · akşam</span></span></div>
           <p class="see"><span class="lbl">Ne yenir</span> 🍽️ Ćevapi (somun içinde, soğan + kaymak) — Saraybosna'nın imzası; burek/pita, Bosna kahvesi (lokum ile).</p>
           <ul class="spots">
-            <li><b>Željo</b> <span class="chip">1968</span> — en merkezî, karşılıklı iki şube; hızlı öğle için ideal.</li>
-            <li><b>Petica</b> (Ferhatović ailesi) · <b>Mrkva</b> (1963) · <b>Nune</b> (1966) — Başçarşı'nın efsane ćevabdžinice'leri. 5'li porsiyon ~6–8 KM (teyit edin).</li>
+            <li><b><a class="gm" href="https://www.google.com/maps/search/?api=1&amp;query=Cevabdzinica+Zeljo+Sarajevo" target="_blank" rel="noopener">Željo</a></b> <span class="chip">1968</span> — en merkezî, karşılıklı iki şube; hızlı öğle için ideal.</li>
+            <li><b><a class="gm" href="https://www.google.com/maps/search/?api=1&amp;query=Petica+Ferhatovic+Sarajevo" target="_blank" rel="noopener">Petica</a></b> (Ferhatović ailesi) · <b><a class="gm" href="https://www.google.com/maps/search/?api=1&amp;query=Cevabdzinica+Mrkva+Sarajevo" target="_blank" rel="noopener">Mrkva</a></b> (1963) · <b><a class="gm" href="https://www.google.com/maps/search/?api=1&amp;query=Cevabdzinica+Nune+Sarajevo" target="_blank" rel="noopener">Nune</a></b> (1966) — Başçarşı'nın efsane ćevabdžinice'leri. 5'li porsiyon ~6–8 KM (teyit edin).</li>
           </ul>
-          <div class="note"><span class="lbl mono" style="color:var(--accent-ink)">🅿️ Otopark</span>Başçarşı yaya. <b>Garaža Stari Grad</b> / Josipa Štadlera Cad. garajı (teleferik alt istasyonuna ~5 dk), nehir kıyısı <b>Obala Kulina Bana</b> sokak parkı, ya da <b>BBI / SCC</b> AVM garajları (Ferhadija'dan ~10 dk). Eski şehir parkları yalnızca <b>kartla</b> ödenir; “Parking Sarajevo” uygulaması canlı doluluk gösterir.</div>
+          <div class="note"><span class="lbl mono" style="color:var(--accent-ink)">🅿️ Otopark</span>Başçarşı yaya. <b><a class="gm" href="https://www.google.com/maps/search/?api=1&amp;query=Garaza+Stari+Grad+Sarajevo" target="_blank" rel="noopener">Garaža Stari Grad</a></b> / Josipa Štadlera Cad. garajı (teleferik alt istasyonuna ~5 dk), nehir kıyısı <b><a class="gm" href="https://www.google.com/maps/search/?api=1&amp;query=Obala+Kulina+bana+Sarajevo" target="_blank" rel="noopener">Obala Kulina Bana</a></b> sokak parkı, ya da <b><a class="gm" href="https://www.google.com/maps/search/?api=1&amp;query=BBI+Centar+Sarajevo" target="_blank" rel="noopener">BBI</a></b> / <b><a class="gm" href="https://www.google.com/maps/search/?api=1&amp;query=Sarajevo+City+Center+SCC" target="_blank" rel="noopener">SCC</a></b> AVM garajları (Ferhadija'dan ~10 dk). Eski şehir parkları yalnızca <b>kartla</b> ödenir; “Parking Sarajevo” uygulaması canlı doluluk gösterir.</div>
           <p class="see"><span class="lbl">Bağlantı</span> <a class="inline" href="balkan-turu-detayli-plan.html#g9">Detaylı plan (7. gün)</a> · <a class="inline" href="balkan-turu-web.html#g9">Özet program</a></p>
         </div>
       </details>
@@ -270,17 +278,17 @@
           <div class="stop"><span class="h">Višegrad <span class="when">öğle molası</span></span></div>
           <p class="see"><span class="lbl">Ne yenir</span> Drina alabalığı (pastrmka), Balkan ızgarası; köprü/Andrićgrad kafelerinde öğle.</p>
           <ul class="spots">
-            <li><b>Zlatna Moruna</b> — Andrićgrad girişindeki kulede, geleneksel + uluslararası; çevrede ćevapi, alabalık, sač altında kuzu/dana, pita.</li>
+            <li><b><a class="gm" href="https://www.google.com/maps/search/?api=1&amp;query=Zlatna+Moruna+Visegrad" target="_blank" rel="noopener">Zlatna Moruna</a></b> — Andrićgrad girişindeki kulede, geleneksel + uluslararası; çevrede ćevapi, alabalık, sač altında kuzu/dana, pita.</li>
           </ul>
-          <div class="note"><span class="lbl mono" style="color:var(--accent-ink)">🅿️ Otopark</span>Andrićgrad girişinde/çevresinde otopark var (ücretsiz/uygun); köprüye kısa yürüyüş.</div>
+          <div class="note"><span class="lbl mono" style="color:var(--accent-ink)">🅿️ Otopark</span><a class="gm" href="https://www.google.com/maps/search/?api=1&amp;query=Andricgrad+Visegrad" target="_blank" rel="noopener">Andrićgrad</a> girişinde/çevresinde otopark var (ücretsiz/uygun); köprüye kısa yürüyüş.</div>
 
           <div class="stop"><span class="h">Belgrad (Beograd) <span class="when">konaklama · akşam</span></span></div>
           <p class="see"><span class="lbl">Ne yenir</span> 🍽️ Kafana klasikleri — pljeskavica, ćevapi, roštilj, Karađorđe şnitzeli, ajvar/kajmak; rakı ve canlı müzik.</p>
           <ul class="spots">
-            <li><b>Tri Šešira</b> <span class="chip">1864</span> — Skadarlija'nın simgesi, canlı müzik.</li>
-            <li><b>Šešir Moj</b> — Skadarlija'da, canlı müzik, tablolarla.</li>
+            <li><b><a class="gm" href="https://www.google.com/maps/search/?api=1&amp;query=Tri+Sesira+Skadarlija+Beograd" target="_blank" rel="noopener">Tri Šešira</a></b> <span class="chip">1864</span> — Skadarlija'nın simgesi, canlı müzik.</li>
+            <li><b><a class="gm" href="https://www.google.com/maps/search/?api=1&amp;query=Sesir+Moj+Skadarlija+Beograd" target="_blank" rel="noopener">Šešir Moj</a></b> — Skadarlija'da, canlı müzik, tablolarla.</li>
           </ul>
-          <div class="note"><span class="lbl mono" style="color:var(--accent-ink)">🅿️ Otopark</span>Skadarlija ve Knez Mihailova yaya. Merkez zonlu-ücretli park yerine garaj tercih edin (örn. <b>Obilićev Venac</b> garajı, Knez Mihailova/Skadarlija'ya yakın). Aracı garaja bırakıp yürüyün; akşam merkez dolu olur.</div>
+          <div class="note"><span class="lbl mono" style="color:var(--accent-ink)">🅿️ Otopark</span>Skadarlija ve Knez Mihailova yaya. Merkez zonlu-ücretli park yerine garaj tercih edin (örn. <b><a class="gm" href="https://www.google.com/maps/search/?api=1&amp;query=Garaza+Obilicev+venac+Beograd" target="_blank" rel="noopener">Obilićev Venac</a></b> garajı, Knez Mihailova/Skadarlija'ya yakın). Aracı garaja bırakıp yürüyün; akşam merkez dolu olur.</div>
           <p class="see"><span class="lbl">Bağlantı</span> <a class="inline" href="balkan-turu-detayli-plan.html#g10">Detaylı plan (8. gün)</a> · <a class="inline" href="balkan-turu-web.html#g10">Özet program</a></p>
         </div>
       </details>
@@ -296,11 +304,11 @@
           <div class="stop"><span class="h">Sofya (Sofia) <span class="when">konaklama · akşam</span></span></div>
           <p class="see"><span class="lbl">Ne yenir</span> 🍽️ Shopska salata, kavarma, banitsa, kebapche/kyufte; yerel şarap &amp; rakia.</p>
           <ul class="spots">
-            <li><b>Moma Bulgarian Food &amp; Wine</b> — Solunska Sok. (Vitoşa'nın yanında), çağdaş Bulgar (patatnik vb.).</li>
-            <li><b>Dark Sister</b> — eski adı <i>Made in Home</i>, Angel Kanchev Cd.</li>
-            <li><b>Hadjidraganov's Cellars / Izbite</b> — köy mahzeni atmosferi, canlı müzik, güveç &amp; jarret.</li>
+            <li><b><a class="gm" href="https://www.google.com/maps/search/?api=1&amp;query=Moma+Bulgarian+Food+and+Wine+Sofia" target="_blank" rel="noopener">Moma Bulgarian Food &amp; Wine</a></b> — Solunska Sok. (Vitoşa'nın yanında), çağdaş Bulgar (patatnik vb.).</li>
+            <li><b><a class="gm" href="https://www.google.com/maps/search/?api=1&amp;query=Dark+Sister+Sofia" target="_blank" rel="noopener">Dark Sister</a></b> — eski adı <i>Made in Home</i>, Angel Kanchev Cd.</li>
+            <li><b><a class="gm" href="https://www.google.com/maps/search/?api=1&amp;query=Hadjidraganov+Cellars+Sofia" target="_blank" rel="noopener">Hadjidraganov's Cellars / Izbite</a></b> — köy mahzeni atmosferi, canlı müzik, güveç &amp; jarret.</li>
           </ul>
-          <div class="note"><span class="lbl mono" style="color:var(--accent-ink)">🅿️ Otopark</span>Vitoşa Bulvarı yaya. Merkezde zonlu ücretli park yerine garaj/otopark tercih edin, aracı konaklamaya yakın bırakın. <b>Yarın erken kalkış</b> — akşamı uzatmayın.</div>
+          <div class="note"><span class="lbl mono" style="color:var(--accent-ink)">🅿️ Otopark</span>Vitoşa Bulvarı yaya. Merkezde zonlu ücretli park yerine <a class="gm" href="https://www.google.com/maps/search/?api=1&amp;query=Parking+Vitosha+Boulevard+Sofia" target="_blank" rel="noopener">garaj/otopark</a> tercih edin, aracı konaklamaya yakın bırakın. <b>Yarın erken kalkış</b> — akşamı uzatmayın.</div>
           <p class="see"><span class="lbl">Bağlantı</span> <a class="inline" href="balkan-turu-detayli-plan.html#g11">Detaylı plan (9. gün)</a> · <a class="inline" href="balkan-turu-web.html#g11">Özet program</a></p>
         </div>
       </details>
@@ -316,10 +324,10 @@
           <div class="stop"><span class="h">Plovdiv (Filibe) <span class="when">isteğe bağlı</span></span></div>
           <p class="see"><span class="lbl">Ne yenir</span> Kapana sanat mahallesinde hızlı kahve/atıştırma; Bulgar mutfağı. Acele varsa atlayın — Kapıkule'ye erken varmak daha kıymetli.</p>
           <ul class="spots">
-            <li><b>Pavaj</b> — Kapana'da (Zlatarska Sok.); mevsimlik, kendi bahçelerinden ürün, Bulgar şarapları.</li>
-            <li><b>Hebros</b> — Eski Şehir (Konstantin Stoilov 51); modern-geleneksel Bulgar, kendi parkı var.</li>
+            <li><b><a class="gm" href="https://www.google.com/maps/search/?api=1&amp;query=Pavaj+Plovdiv" target="_blank" rel="noopener">Pavaj</a></b> — Kapana'da (Zlatarska Sok.); mevsimlik, kendi bahçelerinden ürün, Bulgar şarapları.</li>
+            <li><b><a class="gm" href="https://www.google.com/maps/search/?api=1&amp;query=Hebros+Hotel+Plovdiv" target="_blank" rel="noopener">Hebros</a></b> — Eski Şehir (Konstantin Stoilov 51); modern-geleneksel Bulgar, kendi parkı var.</li>
           </ul>
-          <div class="note"><span class="lbl mono" style="color:var(--accent-ink)">🅿️ Otopark</span>Eski Şehir taş döşeli ve dik — araçla girmeyin. Kapana/Eski Şehir çevresinde ücretli sokak parkı zor bulunur; merkez otoparklarına bırakıp yürüyün.</div>
+          <div class="note"><span class="lbl mono" style="color:var(--accent-ink)">🅿️ Otopark</span>Eski Şehir taş döşeli ve dik — araçla girmeyin. Kapana/Eski Şehir çevresinde ücretli sokak parkı zor bulunur; <a class="gm" href="https://www.google.com/maps/search/?api=1&amp;query=Parking+Kapana+Plovdiv" target="_blank" rel="noopener">merkez otoparklarına</a> bırakıp yürüyün.</div>
           <div class="note crit"><span class="lbl">Kapıkule</span>Ağustos 2. haftası dönüş yoğunluğu — Plovdiv'i uzatmayın. Sınır detayı özet programda.</div>
           <p class="see"><span class="lbl">Bağlantı</span> <a class="inline" href="balkan-turu-detayli-plan.html#g12">Detaylı plan (10. gün)</a> · <a class="inline" href="balkan-turu-web.html#g12">Özet program</a></p>
         </div>
