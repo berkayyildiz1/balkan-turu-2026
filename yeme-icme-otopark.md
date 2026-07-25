@@ -84,21 +84,26 @@
 
 ---
 
-## 7 Ağustos — Kotor → Dubrovnik → Trebinje
+## 7 Ağustos — Kotor → Trebinje
 
-### Dubrovnik — gündüz
-- **Ne yenir:** Eski şehir pahalı — hızlı öğle (Adriyatik balığı, kalamar). Asıl akşam yemeği bu akşam **Trebinje'de** (üçte bir fiyat).
-- **Nerede:** Buža kapıları dışı / surdan inince yan sokaklar; eski şehirde uzun ve pahalı yemekten kaçının.
-- **🔴🔴 Otopark:** Turun en zor ve pahalı otoparkı. Pile Kapısı batısındaki **[Ilijina Glavica](https://www.google.com/maps/search/?api=1&query=Parking+Ilijina+Glavica+Dubrovnik)** kamu garajı (Zagrebačka Cad., 24 saat, eski şehre ~7–10 dk yürüyüş — güncel saatlik tarifeyi teyit edin) en pratik. Daha ucuz: **[Dubrovnik Center Parking](https://www.google.com/maps/search/?api=1&query=Dubrovnik+Center+Parking)** (~15 dk yürüme) ya da **Gruž** limanı çevresi (**[Radeljević](https://www.google.com/maps/search/?api=1&query=Parking+Radeljevic+Gruz+Dubrovnik)** ~€1/saat) + oradan 1A/1B otobüsü. İki araç × tam gün pahalıya patlar — **Gruž'a park + otobüsle merkez** en ekonomiği. Trafiğe kapalı bölgeye (ZTL) girmeyin.
+### Perast — isteğe bağlı, sabah
+- **Ne yenir:** Körfez kıyısında kahve/kahvaltı molası; taze balık isterseniz rıhtımdaki teraslar (fiyatlar Kotor seviyesinde).
+- **🅿️ Otopark:** Perast merkezi araca kapalı — kasabanın [giriş ve çıkışındaki ücretli otoparklara](https://www.google.com/maps/search/?api=1&query=Perast+Parking) bırakıp yürüyün (~5 dk). Sabah erken saatte yer bulmak kolay.
 
 ### Trebinje — konaklama
 - **Ne yenir:** 🍽️ **Turun en ucuz akşam yemeği.** Çınar altında ızgara (roštilj), yavaş pişmiş etler, Hersek şarabı (Trebinje bağcılıkla ünlü).
 - **Nerede:** Ana meydanda (Trg Slobode) **[Hotel Platani](https://www.google.com/maps/search/?api=1&query=Hotel+Platani+Trebinje)**; şehir çıkışında / Dubrovnik yolunda **[Ognjište](https://www.google.com/maps/search/?api=1&query=Restoran+Ognjiste+Trebinje)** (rustik ızgara, cömert porsiyon), **[Tarana](https://www.google.com/maps/search/?api=1&query=Restoran+Tarana+Trebinje)** (kömür ızgara) ve köy tarafında **[Tarana Vinogradi](https://www.google.com/maps/search/?api=1&query=Tarana+Vinogradi+Trebinje)** (bağ), **[Drijen](https://www.google.com/maps/search/?api=1&query=Restoran+Drijen+Trebinje)** (etno, canlı tamburica). Dubrovnik'in 30 km yanında fiyatlar üçte bir.
-- **🅿️ Otopark:** Meydan ([Trg Slobode](https://www.google.com/maps/search/?api=1&query=Trg+Slobode+Trebinje)) çınarlı ve yaya-ağırlıklı ama şehir küçük; çevre sokaklarda ve meydan yakınında park kolay, çoğu ücretsiz/sokak. Dubrovnik'ten sonra rahatlarsınız.
+- **🅿️ Otopark:** Meydan ([Trg Slobode](https://www.google.com/maps/search/?api=1&query=Trg+Slobode+Trebinje)) çınarlı ve yaya-ağırlıklı ama şehir küçük; çevre sokaklarda ve meydan yakınında park kolay, çoğu ücretsiz/sokak. Turun en rahat park günü — yarınki Dubrovnik'ten önce keyfini çıkarın.
 
 ---
 
-## 8 Ağustos — Trebinje → Mostar
+## 8 Ağustos — Trebinje → Dubrovnik → Mostar
+
+### Dubrovnik — sabah 08:00–12:00
+- **Ne yenir:** Eski şehir pahalı — kahvaltı/hızlı öğle yeter (Adriyatik balığı, kalamar). Asıl akşam yemeği bu akşam **Mostar'da**, köprü manzarasında.
+- **Nerede:** Buža kapıları dışı / surdan inince yan sokaklar; eski şehirde uzun ve pahalı yemekten kaçının.
+- **🔴🔴 Otopark:** Turun en zor ve pahalı otoparkı. Pile Kapısı batısındaki **[Ilijina Glavica](https://www.google.com/maps/search/?api=1&query=Parking+Ilijina+Glavica+Dubrovnik)** kamu garajı (Zagrebačka Cad., 24 saat, eski şehre ~7–10 dk yürüyüş — güncel saatlik tarifeyi teyit edin) en pratik. Daha ucuz: **[Dubrovnik Center Parking](https://www.google.com/maps/search/?api=1&query=Dubrovnik+Center+Parking)** (~15 dk yürüme) ya da **Gruž** limanı çevresi (**[Radeljević](https://www.google.com/maps/search/?api=1&query=Parking+Radeljevic+Gruz+Dubrovnik)** ~€1/saat) + oradan 1A/1B otobüsü. Bu sefer yalnızca ~4 saat park edeceğiniz için **Ilijina Glavica** makul kalıyor; sabah 08:00'de yer var. Trafiğe kapalı bölgeye (ZTL) girmeyin.
+- **💡 Bagaj:** Dönüşte yine Trebinje'den geçiyorsunuz — sabah otelden çıkış yapıp bagajları otelde bıraktırın, Dubrovnik'e boş araçla gidin.
 
 ### Blagaj — öğleden sonra
 - **Ne yenir:** Buna kaynağında nehir alabalığı (pastrmka — carpaccio, ızgara, tava), kaynak önünde çay/kahve.

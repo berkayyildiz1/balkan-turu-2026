@@ -112,54 +112,63 @@ Yola çıkmadan önce tamamlanması gerekenler:
 
 ---
 
-## ⚠️⚠️ 7 Ağustos Cuma — Kotor → Dubrovnik → Trebinje
-**~110 km · ~3 saat sürüş · TURUN EN RİSKLİ GÜNÜ**
+## 7 Ağustos Cuma — Kotor → Trebinje *(B planı — asıl plan)*
+**~90 km · ~1,5-2 saat sürüş · Dağ yolu, rahat gün**
 
-> **Neden riskli:** Debeli Brijeg sınırında kuyruklar **Cuma ve Pazar günleri zirve yapıyor** (Ağustos'ta 1-3 saat, zirvede 4-5 saat). Üstelik Dubrovnik'ten sonraki **Brgat–Ivanica kapısı 19:00'da kapanıyor** ve sadece binek araç alıyor.
+> **Neden B planı asıl plan:** 7 Ağustos bir **Cuma** ve Debeli Brijeg'de kuyruklar tam olarak Cuma-Pazar günleri zirve yapıyor (Ağustos'ta 1-3 saat, zirvede 4-5 saat). Dubrovnik'i bu güne sıkıştırmak yerine **Sitnica–Zupci** kapısından doğrudan Trebinje'ye geçip Dubrovnik'i ertesi sabah erken yapıyoruz: kuyruksuz sınır, kalabalıksız sur yürüyüşü, üstüne bir de sabah Kotor körfezi kazanılıyor.
 
-### Kalkmadan önce (06:00)
-`nakordoni.eu` veya `borderalarm.com` üzerinden **Debeli Brijeg kuyruğunu kontrol edin.** Karar buna göre:
+| Saat | |
+|---|---|
+| 08:00 | Kotor'dan çıkış — körfez kuzey kıyısı (Perast / Risan) üzerinden |
+| *08:30–10:00* | *(İsteğe bağlı)* **Perast** molası + Kayalıklar Meryem Anası'na tekne — rota zaten Perast'tan geçiyor |
+| 10:30 | **Sitnica–Zupci sınırı** *(2025 baharından beri ortak sınır kapısı — kuyruklar belirgin şekilde kısaldı)* |
+| **11:30** | **Trebinje'ye varış**, yerleşme |
+| Öğleden sonra | Trebinje gezisi + serinlemek için mola *(Ağustos'ta 35-40°C)* |
+| Akşam | Eski şehir, çınarlı meydan, turun en ucuz akşam yemeği |
 
-### ✅ A planı — kuyruk 1,5 saatten kısaysa
+**Trebinje'de:** Eski şehir, çınarlı Trg Slobode meydanı, **Arslanağa Köprüsü** (Osmanlı dönemi), tepedeki Hercegovačka Gračanica manastırı (manzara). Turun en ucuz akşam yemeği burada — Dubrovnik'in 30 km yanında fiyatlar üçte bir.
+
+> 💡 **Perast bonusu:** Sitnica rotası körfezin kuzey kıyısından, yani Perast'ın içinden geçiyor. Eski planda sığmayan **Perast + Gospa od Škrpjela** bu sabah gerçekten yapılabilir — Trebinje'ye varışı 13:00'e çekmeyi göze alırsanız.
+
+### 🔄 A planı — Dubrovnik'i 7 Ağustos'ta yapmak isterseniz
+
+Sabah **06:00**'da `nakordoni.eu` veya `borderalarm.com`'dan Debeli Brijeg kuyruğuna bakın. **Kuyruk 1,5 saatten kısaysa** bu da uygulanabilir:
 
 | Saat | |
 |---|---|
 | **06:30** | Kotor'dan çıkış |
 | 07:30 | **Debeli Brijeg sınırı** — 08:00 öncesi kuyruk belirgin şekilde kısa |
 | 09:30–10:00 | **Dubrovnik**, otoparka giriş |
-| 10:00–16:00 | Dubrovnik gezisi |
-| **16:30** | Çıkış → **Brgat–Ivanica** *(19:00 kapanışına bol vakit)* |
+| 10:00–16:00 | Dubrovnik gezisi *(10:00-16:00 kruvaziyer kalabalığının zirvesi)* |
+| **16:30** | Çıkış → **Brgat–Ivanica** *(19:00 kapanışına bol vakit; sadece binek araç)* |
 | **17:30** | **Trebinje'ye varış** |
 
-### 🔄 B planı — kuyruk 1,5 saatten uzunsa
-
-| Saat | |
-|---|---|
-| 08:00 | Kotor'dan çıkış, **Sitnica–Zupci** kapısına *(2025'ten beri ortak sınır kapısı, hızlı)* |
-| 09:30 | **Trebinje'ye varış**, yerleşme + Trebinje gezisi |
-| — | Dubrovnik **yarın sabah** erken gün gezisi olarak yapılır |
-| *8 Ağu 07:00* | Trebinje → Brgat → Dubrovnik (40 dk), 08:00'de surlarda — kuyruksuz ve kalabalıksız |
-| *8 Ağu 12:00* | Dubrovnik'ten Mostar'a devam |
-
-**Dubrovnik'te:** **Sur yürüyüşü** (2 km, ~1,5 saat — sabah erken yapın, gölge yok ve Ağustos'ta çok sıcak), Stradun ana caddesi, Onofrio Çeşmesi, Rektörlük Sarayı, Lovrijenac Kalesi. Kruvaziyer yolcuları 10:00-16:00 arası şehri doldurur.
-
-⚠️ **Otopark:** Eski şehir çevresinde otopark hem kıt hem çok pahalı (saatlik). Eski şehir dışındaki otoparklara park edip yürüyün; iki araç için yer arayacağınızı hesaba katın.
-
-**Trebinje'de (akşam):** Eski şehir, çınarlı Trg Slobode meydanı, **Arslanağa Köprüsü** (Osmanlı dönemi), tepedeki Hercegovačka Gračanica manastırı (manzara). Turun en ucuz akşam yemeği burada — Dubrovnik'in 30 km yanında fiyatlar üçte bir.
+Bu durumda 8 Ağustos sabahı Dubrovnik yerine Trebinje gezisi olur, Mostar'a 10:30'da çıkılır.
 
 ---
 
-## 8 Ağustos Cumartesi — Trebinje → Mostar
-**~95 km · ~2 saat sürüş · Rahat gün**
+## ⚠️ 8 Ağustos Cumartesi — Trebinje → Dubrovnik → Mostar
+**~200 km · ~4 saat sürüş · Günün tamamı dolu**
 
 | Saat | |
 |---|---|
-| 09:00–10:30 | Trebinje sabah gezisi *(B planı uygulandıysa: Dubrovnik günü)* |
-| 10:30 | Çıkış, Bileća üzeri |
-| 12:30 | **Mostar'a varış**, yerleşme |
-| 14:00–15:30 | **Blagaj** *(12 km güneyde)* |
-| 16:30 | Mostar'a dönüş |
+| **07:00** | Trebinje'den çıkış — **Brgat–Ivanica** kapısı 07:00'de açılıyor *(sadece binek araç)* |
+| **07:45** | **Dubrovnik**, otoparka giriş |
+| **08:00–12:00** | **Dubrovnik gezisi** — surlarda 08:00'de: kuyruksuz, kalabalıksız, henüz serin |
+| 12:00 | Çıkış → Brgat–Ivanica → Trebinje → Bileća |
+| **15:00** | **Mostar'a varış**, yerleşme |
+| 16:00–17:30 | **Blagaj** *(12 km güneyde)* |
 | Akşam | Mostar eski şehir |
+
+**Dubrovnik'te:** **Sur yürüyüşü** (2 km, ~1,5 saat — ilk iş bunu yapın, gölge yok ve Ağustos'ta çok sıcak), Stradun ana caddesi, Onofrio Çeşmesi, Rektörlük Sarayı, Lovrijenac Kalesi. Kruvaziyer yolcuları 10:00'dan sonra şehri doldurur — siz o saatte çıkmaya hazır olun.
+
+⚠️ **Otopark:** Eski şehir çevresinde otopark hem kıt hem çok pahalı (saatlik). Eski şehir dışındaki otoparklara park edip yürüyün; iki araç için yer arayacağınızı hesaba katın.
+
+💡 **Bagaj:** Gün sonunda Trebinje'den tekrar geçtiğiniz için bagajları otelde bıraktırıp Dubrovnik'e boş araçla gidin, dönüşte alın (çıkış işlemini sabah yapın).
+
+🛣️ **Alternatif dönüş:** Dubrovnik → Neum → Metković → Mostar sahil yolu ~1 saat kısa, ama üç sınır geçişi var (Neum koridoru) ve Cumartesi öğleden sonra kuyruk yapabiliyor. Trebinje–Bileća üzerinden dönüş tek geçişle, bilinen yoldan gider.
+
+> ⚠️ **Kritik:** Brgat–Ivanica **07:00–19:00** çalışıyor ve **yalnızca binek araç** alıyor. Sabah 07:00'de kapıda olun; kapı kapalıysa/sıra varsa gün baştan sarkar.
 
 **Blagaj'da:** Buna Nehri'nin kaynağında, kayalığın dibindeki **Blagaj Tekkesi** — bölgenin en etkileyici yerlerinden. Kaynak suyunun çıktığı mağaranın önünde çay içilir.
 

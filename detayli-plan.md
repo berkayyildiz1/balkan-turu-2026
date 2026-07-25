@@ -151,33 +151,22 @@ Günün akışı: **08:30–09:30** Rozafa Kalesi · **10:15** Muriqan–Sukobin
 
 **Fotoğraf** — 🌅 **Kale merdivenlerinden gün batımında** körfezin fiyort manzarası (klasik Kotor karesi). Ayrıca Muo/karşı kıyıdan eski şehir + körfez.
 
-**Vaktiniz varsa** *(ikinci gece eklenirse)* — **Perast + Kayalıklar Meryem Anası (Gospa od Škrpjela)** (tekneyle yapay adadaki kiliseye ~15 dk), **Lovćen millî parkı** serpantin manzara yolu, körfezde tekne turu / yüzme. Detay: [balkan-turu-ozet.md](balkan-turu-ozet.md) sonu.
+**Vaktiniz varsa** *(ikinci gece eklenirse)* — **Lovćen millî parkı** serpantin manzara yolu, körfezde tekne turu / yüzme. Detay: [balkan-turu-ozet.md](balkan-turu-ozet.md) sonu. *(**Perast + Kayalıklar Meryem Anası** artık ertesi sabah Trebinje rotası üzerinde — aşağıya bakın.)*
 
 ---
 
-## ⚠️⚠️ 7 Ağustos Cuma — Kotor → Dubrovnik → Trebinje
-**~110 km · ~3 saat sürüş · Turun en riskli günü**
+## 7 Ağustos Cuma — Kotor → Trebinje
+**~90 km · ~1,5-2 saat sürüş · Dağ yolu, rahat gün**
 
-> Sınır lojistiği ve A/B planı burada tekrarlanmaz — [özet program 7. gün](balkan-turu-web.html#g7) ve [pratik notlar](pratik-notlar.md)'a bakın. Aşağısı A planına göre gezi içeriğidir.
+> Sınır lojistiği ve A planı alternatifi burada tekrarlanmaz — [özet program 7. gün](balkan-turu-web.html#g7) ve [pratik notlar](pratik-notlar.md)'a bakın.
 
-Günün akışı (A planı): **06:30** Kotor çıkış · **07:30** Debeli Brijeg · **09:30–10:00** Dubrovnik · **10:00–16:00** gezi · **16:30** çıkış → Brgat–Ivanica · **17:30** Trebinje.
+Günün akışı: **08:00** Kotor çıkış (körfezin kuzey kıyısı) · *isteğe bağlı Perast molası* · **10:30** Sitnica–Zupci sınırı · **11:30** Trebinje, yerleşme · öğleden sonra + akşam Trebinje.
 
-### Dubrovnik (Dubrovnik) — ~6 saat
+### Perast (Perast) — isteğe bağlı, ~1,5 saat
 
-**Gezilecek yerler**
-- **Sur yürüyüşü (Gradske zidine)** — ~1,5–2 saat · ~€35, teyit edin · 2 km şehir surları; **sabah erken yapın** (gölge yok, Ağustos'ta çok sıcak; kruvaziyer kalabalığı 10:00'da başlar). Yaz ~08:00–19:30.
-- **Stradun (Placa)** — ~30 dk · ücretsiz · ana mermer cadde.
-- **Onofrio Çeşmesi & Fransisken Manastırı** — ~20 dk · manastır eczanesi küçük ücret.
-- **Rektörlük Sarayı** — ~30 dk · küçük ücret · Gotik-Rönesans.
-- **Lovrijenac Kalesi** — ~30 dk · sur biletine dahil olabilir, teyit edin · surların dışında kayalık kale.
+Sitnica rotası körfezin kuzey kıyısından geçtiği için Perast **yol üstünde**. Barok taş kasaba (~30 dk) ve tekneyle **Kayalıklar Meryem Anası / Gospa od Škrpjela** yapay adasındaki kilise (~1 saat, tekne ~€5-10 kişi başı, teyit edin). Trebinje'ye varış 13:00'e kayar — gün buna müsait.
 
-**Yeme-içme** — Eski şehir pahalı; hızlı bir öğle için Buža kapıları dışındaki yerler ya da surdan inince yan sokaklar. Asıl akşam yemeği bu akşam **Trebinje'de** (üçte bir fiyat).
-
-**Fotoğraf** — Surlardan kırmızı çatı denizi ve Adriyatik; **Minčeta Kulesi** en yüksek nokta. İsteğe göre **Srđ tepesi** (teleferik/araç) şehrin kuşbakışı için.
-
-⚠️ **Otopark:** Eski şehir çevresi kıt ve pahalı; iki araca dış otopark + yürüyüş planlayın (bkz. özet program).
-
-### Trebinje (Trebinje) — konaklama, akşam
+### Trebinje (Trebinje) — konaklama, öğleden sonra + akşam
 
 **Gezilecek yerler**
 - **Eski şehir (Stari Grad) & Trg Slobode** — ~45 dk · ücretsiz · çınarlı meydan, Osmanlı-Akdeniz dokusu.
@@ -190,10 +179,28 @@ Günün akışı (A planı): **06:30** Kotor çıkış · **07:30** Debeli Brije
 
 ---
 
-## 8 Ağustos Cumartesi — Trebinje → Mostar
-**~95 km · ~2 saat sürüş · Rahat gün**
+## ⚠️ 8 Ağustos Cumartesi — Trebinje → Dubrovnik → Mostar
+**~200 km · ~4 saat sürüş · Günün tamamı dolu**
 
-Günün akışı: **09:00–10:30** Trebinje sabah *(B planı uygulandıysa: Dubrovnik günü)* · **10:30** çıkış (Bileća üzeri) · **12:30** Mostar, yerleşme · **14:00–15:30** Blagaj · **16:30** dönüş · akşam Mostar.
+Günün akışı: **07:00** Trebinje çıkış → Brgat–Ivanica *(07:00'de açılır, sadece binek araç)* · **07:45** Dubrovnik · **08:00–12:00** gezi · **12:00** çıkış → Ivanica → Trebinje → Bileća · **15:00** Mostar, yerleşme · **16:00–17:30** Blagaj · akşam Mostar.
+
+> 💡 Bagajları Trebinje'de otelde bıraktırın (sabah çıkış işlemini yapın), Dubrovnik'e boş araçla gidin — dönüşte zaten Trebinje'den geçiyorsunuz.
+> 🛣️ Alternatif dönüş: Dubrovnik → Neum → Metković → Mostar sahil yolu ~1 saat kısa, ama üç sınır geçişi var.
+
+### Dubrovnik (Dubrovnik) — ~4 saat, sabah
+
+**Gezilecek yerler**
+- **Sur yürüyüşü (Gradske zidine)** — ~1,5–2 saat · ~€35, teyit edin · 2 km şehir surları; **ilk iş bunu yapın** (gölge yok, Ağustos'ta çok sıcak; kruvaziyer kalabalığı 10:00'da başlar). Yaz ~08:00–19:30.
+- **Stradun (Placa)** — ~30 dk · ücretsiz · ana mermer cadde.
+- **Onofrio Çeşmesi & Fransisken Manastırı** — ~20 dk · manastır eczanesi küçük ücret.
+- **Rektörlük Sarayı** — ~30 dk · küçük ücret · Gotik-Rönesans.
+- **Lovrijenac Kalesi** — ~30 dk · sur biletine dahil olabilir, teyit edin · surların dışında kayalık kale.
+
+**Yeme-içme** — Eski şehir pahalı; kahvaltı/erken öğle için Buža kapıları dışındaki yerler ya da surdan inince yan sokaklar. Asıl akşam yemeği bu akşam Mostar'da, köprü manzarasında.
+
+**Fotoğraf** — Surlardan kırmızı çatı denizi ve Adriyatik; **Minčeta Kulesi** en yüksek nokta. İsteğe göre **Srđ tepesi** (teleferik/araç) şehrin kuşbakışı için.
+
+⚠️ **Otopark:** Eski şehir çevresi kıt ve pahalı; iki araca dış otopark + yürüyüş planlayın (bkz. özet program).
 
 ### Blagaj (Blagaj) — ~1,5 saat
 
