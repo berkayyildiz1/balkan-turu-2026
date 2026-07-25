@@ -26,20 +26,23 @@
 | 4 | 5 Ağu **Çar** | İşkodra (Shkodër) | Arnavutluk | ~5 s / 250 km | Kafasan–Qafë Thanë *(24 s açık)* |
 | 5 | 6 Ağu **Per** | Kotor *(Muo / Prčanj / Dobrota)* | Karadağ | ~4 s / 195 km | Muriqan–Sukobin |
 | 6 | 7 Ağu **Cum** | Trebinje | Bosna Hersek | ~3 s / 110 km | Debeli Brijeg ⚠️ + Brgat–Ivanica ⚠️ |
-| 7 | 8 Ağu **Cmt** | Mostar | Bosna Hersek | ~2 s / 95 km | — |
-| 8 | 9 Ağu **Paz** | Saraybosna | Bosna Hersek | ~2,5 s / 130 km | — |
-| 9 | 10 Ağu **Pzt** | Belgrad | Sırbistan | ~5-6 s / 300 km ⭐ | Vardište–Kotroman *(veya Karakaj–Mali Zvornik)* |
+| 7 | 8 Ağu **Cmt** | Saraybosna | Bosna Hersek | ~4,5 s / 225 km | — |
+| 8 | 9 Ağu **Paz** | Belgrad | Sırbistan | ~5-6 s / 300 km ⭐ | Vardište–Kotroman *(veya Karakaj–Mali Zvornik)* |
+| 9 | 10 Ağu **Pzt** | Belgrad *(2. gece)* | Sırbistan | **— sürüşsüz gün** | — |
 | 10 | 11 Ağu **Sal** | Sofya | Bulgaristan | ~4 s / 395 km | Gradina–Kalotina *(+EES)* |
 | — | 12 Ağu **Çar** | İstanbul *(dönüş)* | Türkiye | ~6,5 s / 550 km | Kapitan Andreevo–Kapıkule ⚠️ |
 
-**Yol üstünde görülecek, konaklamasız duraklar:** Kavala (3 Ağu öğle) · Manastır/Bitola (4 Ağu öğle) · Tiran + Krujë (5 Ağu) · Budva (6 Ağu) · **Dubrovnik (7 Ağu)** · Blagaj (8 Ağu) · Konjic (9 Ağu) · Višegrad (10 Ağu) · Plovdiv (12 Ağu)
+**Yol üstünde görülecek, konaklamasız duraklar:** Kavala (3 Ağu öğle) · Manastır/Bitola (4 Ağu öğle) · Tiran + Krujë (5 Ağu) · Budva (6 Ağu) · **Dubrovnik (7 Ağu)** · Blagaj + **Mostar** (8 Ağu) · Konjic (8 Ağu) · Višegrad (9 Ağu) · Plovdiv (12 Ağu)
 
-> ⭐ **10 Ağustos rota tercihi:** Belgrad'a Zvornik üzerinden gitmek ~45 dk daha kısa, ama **Višegrad rotası önerilir** — Sokollu Mehmed Paşa Köprüsü (Mimar Sinan, UNESCO, *Drina Köprüsü* romanının köprüsü) bu ek süreye değer.
+> ⭐ **9 Ağustos rota tercihi:** Belgrad'a Zvornik üzerinden gitmek ~45 dk daha kısa, ama **Višegrad rotası önerilir** — Sokollu Mehmed Paşa Köprüsü (Mimar Sinan, UNESCO, *Drina Köprüsü* romanının köprüsü) bu ek süreye değer.
 
-## Dikkat gerektiren üç gün
+> 🔄 **Mostar artık yol üstü durak, Belgrad iki gece.** 8 Ağustos'ta Trebinje'den çıkıp Blagaj ve Mostar görülüyor, gece Saraybosna'da geçiriliyor; kazanılan gece Belgrad'a eklendi (9–10 Ağustos). **10 Ağustos turun tek sürüşsüz günü.** Ayrıntı için aşağıdaki [karşılaştırma](#değişen-ne-mostar-yol-üstü--belgrad-iki-gece) bölümüne bakın.
+
+## Dikkat gerektiren dört gün
 
 - **3 Ağustos Pazartesi — turun en ağır günü.** 820 km, ~9 saat sürüş + İpsala'da EES ilk kaydı. 04:30 kalkış ve sürücü değişimi şart.
 - **7 Ağustos Cuma — turun en riskli günü.** Debeli Brijeg sınırında kuyruklar **Cuma ve Pazar günleri zirve yapıyor** (Ağustos'ta 1-3 saat, zirvede 4-5 saat). Üstelik Dubrovnik'ten sonraki Brgat–Ivanica kapısı **19:00'da kapanıyor** ve sadece binek araç kabul ediyor. B planı [pratik-notlar.md](pratik-notlar.md)'de.
+- **8 Ağustos Cumartesi — yeni yüklü gün.** Mostar konaklamadan çıkınca bu gün Trebinje → Blagaj → Mostar → Konjic → Saraybosna'ya dönüştü: ~4,5 saat sürüş + iki gezi durağı, Saraybosna'ya akşam varış (~19:30). Mostar'ı öğle sıcağında gezeceksiniz (35-40°C); Koski minaresi ve çarşıyı erken yapıp öğlen saatlerini Neretva kıyısındaki gölgeli teraslarda geçirin. **8 ve 9 Ağustos arka arkaya iki yüklü gün** — sürücü değişimini ihmal etmeyin.
 - **12 Ağustos Çarşamba — dönüş.** Ağustos'un ikinci haftasında Kapıkule'de dönüş yoğunluğu başlıyor. Erken saatte geçin.
 
 ## Ülkelere göre özet
@@ -52,11 +55,31 @@
 | **Arnavutluk** | Tiran *(mola)* → Krujë *(mola)* → İşkodra | 1 |
 | **Karadağ** | Budva *(mola)* → Kotor | 1 |
 | **Hırvatistan** | Dubrovnik *(mola, konaklama yok)* | — |
-| **Bosna Hersek** | Trebinje → Blagaj *(mola)* → Mostar → Konjic *(mola)* → Saraybosna | 3 |
-| **Sırbistan** | Višegrad *(mola)* → Belgrad | 1 |
+| **Bosna Hersek** | Trebinje → Blagaj *(mola)* → Mostar *(mola)* → Konjic *(mola)* → Saraybosna | 2 |
+| **Sırbistan** | Višegrad *(mola)* → Belgrad | **2** |
 | **Bulgaristan** | Sofya → Plovdiv *(mola)* | 1 |
 
 > **Not:** Üsküp bilinçli olarak atlandı. Rota batıya ilerliyor, Üsküp kuzeydoğuda kalıyor; dönüş bacağı (Belgrad→Sofya) da Üsküp'ten geçmiyor. Bu turda Üsküp'e mantıklı bir yer yok — karar doğru.
+
+## Değişen ne: Mostar yol üstü → Belgrad iki gece
+
+**Eski hali:** 8 Ağu Mostar (gece) · 9 Ağu Saraybosna (gece) · 10 Ağu Belgrad (gece)
+**Yeni hali:** 8 Ağu Mostar *(yol üstü)* → Saraybosna (gece) · 9–10 Ağu **Belgrad (iki gece)**
+
+Toplam gece sayısı, toplam km ve toplam sürüş süresi **değişmedi** — sadece dağılımı değişti.
+
+**Ne kazanıldı**
+- **10 Ağustos tamamen sürüşsüz.** Turun tek gerçek nefes günü, hem de dokuz günlük aralıksız sürüşün sonunda.
+- Belgrad artık akşam + tam gün + sabah alıyor. Bu sürede Kalemegdan gün batımı, Skadarlija, Aziz Sava Tapınağı, **Nikola Tesla Müzesi**, **Ada Ciganlija** nehir plajı ve **Zemun** (Gardoš Kulesi, Tuna kıyısı balık restoranları) rahatça yapılıyor — tek geceyle yalnızca ilk üçü sığıyordu.
+- Rotanın en sıcak bacağında (Ağustos'ta Belgrad 35-40°C) klimalı müze ve nehir plajı seçeneği doğuyor; 7 kişilik grupta gezi temposunu düşürecek bir gün değerli.
+- Bir gece daha az taşınma: valiz toplama/yerleşme döngüsü bir kez azalıyor.
+
+**Ne verildi**
+- **Mostar'ın gece ışıklı Stari Most manzarası.** Turun en güzel karelerinden biriydi; yol üstü durakta bunu göremeyeceksiniz. Karşılığında köprüyü öğle ışığında ve Koski Mehmed Paşa minaresinden göreceksiniz.
+- **Saraybosna bir akşam + bir sabaha sıkıştı.** Başçarşı, Gazi Hüsrev Bey Camii ve Latin Köprüsü sığıyor; **Tünel Müzesi, Vijećnica ve Trebević teleferiği** büyük ihtimalle sığmıyor. Bu şehirdeki en belirgin kayıp Tünel Müzesi.
+- 8 Ağustos rahat bir günden yüklü bir güne dönüştü (bkz. yukarıdaki uyarı).
+
+> 💡 **Fikrinizi değiştirirseniz** geri dönüş kolay: 8 Ağustos'u Mostar'da bitirip 9 Ağustos'u Saraybosna'ya, 10 Ağustos'u Belgrad'a ayırmak yeterli — tarihlerin geri kalanı zaten aynı.
 
 ## İleride değerlendirilebilecek: Kotor'a 2. gece
 

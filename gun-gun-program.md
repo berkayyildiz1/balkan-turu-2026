@@ -138,8 +138,11 @@ Yola çıkmadan önce tamamlanması gerekenler:
 | 08:00 | Kotor'dan çıkış, **Sitnica–Zupci** kapısına *(2025'ten beri ortak sınır kapısı, hızlı)* |
 | 09:30 | **Trebinje'ye varış**, yerleşme + Trebinje gezisi |
 | — | Dubrovnik **yarın sabah** erken gün gezisi olarak yapılır |
-| *8 Ağu 07:00* | Trebinje → Brgat → Dubrovnik (40 dk), 08:00'de surlarda — kuyruksuz ve kalabalıksız |
-| *8 Ağu 12:00* | Dubrovnik'ten Mostar'a devam |
+| *8 Ağu 06:30* | Trebinje → Brgat → Dubrovnik (40 dk), 07:30'da surlarda — kuyruksuz ve kalabalıksız |
+| *8 Ağu 11:00* | Dubrovnik'ten çıkış → **Blagaj atlanır** → Mostar 13:30 |
+| *8 Ağu 17:00* | Mostar'dan çıkış → Saraybosna ~19:45 |
+
+> ⚠️ **B planı artık daha sıkışık.** Mostar konaklamadan çıktığı için 8 Ağustos zaten dolu bir gün (Blagaj + Mostar + Saraybosna). B planına düşerseniz Dubrovnik'i sur yürüyüşüyle sınırlayın (07:30–11:00) ve **Blagaj'ı feda edin.** Üçü birden sığmaz. Alternatif: Dubrovnik'i tümüyle atlayıp 7 Ağustos'u Trebinje'de rahat geçirin — Trebinje gerçekten güzel bir kasaba ve turun en ucuz akşamı orada.
 
 **Dubrovnik'te:** **Sur yürüyüşü** (2 km, ~1,5 saat — sabah erken yapın, gölge yok ve Ağustos'ta çok sıcak), Stradun ana caddesi, Onofrio Çeşmesi, Rektörlük Sarayı, Lovrijenac Kalesi. Kruvaziyer yolcuları 10:00-16:00 arası şehri doldurur.
 
@@ -149,61 +152,91 @@ Yola çıkmadan önce tamamlanması gerekenler:
 
 ---
 
-## 8 Ağustos Cumartesi — Trebinje → Mostar
-**~95 km · ~2 saat sürüş · Rahat gün**
+## ⚠️ 8 Ağustos Cumartesi — Trebinje → Blagaj → Mostar → Saraybosna
+**~225 km · ~4,5 saat sürüş · Yüklü gün**
 
 | Saat | |
 |---|---|
-| 09:00–10:30 | Trebinje sabah gezisi *(B planı uygulandıysa: Dubrovnik günü)* |
-| 10:30 | Çıkış, Bileća üzeri |
-| 12:30 | **Mostar'a varış**, yerleşme |
-| 14:00–15:30 | **Blagaj** *(12 km güneyde)* |
-| 16:30 | Mostar'a dönüş |
-| Akşam | Mostar eski şehir |
+| 08:00–08:45 | Trebinje kısa sabah gezisi *(B planı uygulandıysa: Dubrovnik sabahı — 8 Ağu bölümüne bakın)* |
+| 08:45 | Çıkış, Bileća üzeri |
+| **10:30–11:45** | **Blagaj Tekkesi** |
+| 12:00 | **Mostar'a varış** — öğle yemeği |
+| 12:30–16:30 | **Mostar gezisi** |
+| 16:30 | Çıkış, M17 Neretva vadisi |
+| 17:45–18:15 | **Konjic** molası |
+| **19:30** | **Saraybosna'ya varış** |
+| Akşam | Başçarşı, ćevapi |
 
-**Blagaj'da:** Buna Nehri'nin kaynağında, kayalığın dibindeki **Blagaj Tekkesi** — bölgenin en etkileyici yerlerinden. Kaynak suyunun çıktığı mağaranın önünde çay içilir.
+**Blagaj'da (1,5 saat):** Buna Nehri'nin kaynağında, kayalığın dibindeki **Blagaj Tekkesi** — bölgenin en etkileyici yerlerinden. Kaynak suyunun çıktığı mağaranın önünde çay içilir. İçeri girişte omuz/diz kapatın.
 
-**Mostar'da (akşam):** **Stari Most** (Eski Köprü), Kujundžiluk bakırcılar çarşısı, **Koski Mehmed Paşa Camii** *(minaresine çıkılıyor — köprünün en iyi fotoğrafı oradan)*, Eğri Köprü. Köprüden atlayanları izleyin.
+**Mostar'da (4 saat):** **Stari Most** (Eski Köprü), Kujundžiluk bakırcılar çarşısı, **Koski Mehmed Paşa Camii** *(minaresine çıkılıyor — köprünün en iyi fotoğrafı oradan)*, Eğri Köprü. Köprüden atlayanları izleyin.
 
-> 💡 Köprü akşam ışıklandırılınca turun en güzel manzaralarından biri oluyor. Akşam yemeğini köprü manzaralı bir yerde yiyin.
+> ☀️ **Mostar'ı öğle sıcağında gezeceksiniz** — Ağustos'ta 35-40°C ve köprü çevresinde gölge yok. Sıralamayı buna göre yapın: **12:30–14:00 çarşı + Koski minaresi** (sıcak ama iş biter), **14:00–15:30 Neretva kıyısında gölgeli terasta uzun öğle**, **15:30–16:30 köprü ve Eğri Köprü.** Bol su alın.
 
----
+> 💡 **Kaybettiğiniz şey:** Köprünün gece ışıklı hali. Yol üstü durak tercihinin bedeli bu. Karşılığında Koski minaresinden öğle ışığında köprü fotoğrafı ve Belgrad'da tam bir serbest gün kazandınız.
 
-## 9 Ağustos Pazar — Mostar → Saraybosna
-**~130 km · ~2,5 saat sürüş**
+**Yol (Mostar → Saraybosna):** M17, Neretva Nehri vadisi boyunca — turun en manzaralı karayolu bacaklarından. *(Otoyol değil, virajlı; ortalama hız düşük.)* Akşam ışığında çok güzel ama karanlıkta virajlı yol yorucu — 16:30 çıkışa sadık kalın.
 
-| Saat | |
-|---|---|
-| 08:00–09:30 | **Mostar sabahı** — köprü kalabalıksızken |
-| 09:30 | Çıkış, M17 Neretva vadisi |
-| 11:00 | **Konjic** molası |
-| **12:30** | **Saraybosna'ya varış** |
-| 14:00– | Başçarşı ve çevresi |
+**Konjic'te (30 dk):** Osmanlı dönemi taş köprü. *(Tito'nun nükleer sığınağı ARK D-0 bu programa artık sığmıyor — önceden rezervasyon da gerekiyor.)*
 
-**Yol:** M17, Neretva Nehri vadisi boyunca — turun en manzaralı karayolu bacaklarından. Acele etmeyin, manzara molası verin. *(Otoyol değil, virajlı; ortalama hız düşük.)*
-
-**Konjic'te:** Osmanlı dönemi taş köprü. İsteyene: Tito'nun nükleer sığınağı (ARK D-0, önceden rezervasyon gerekir).
-
-**Saraybosna'da:** **Başçarşı**, **Gazi Hüsrev Bey Camii** ve külliyesi, Sebilj çeşmesi, Bakır işleme sokağı (Kazandžiluk), **Latin Köprüsü** *(I. Dünya Savaşı'nı başlatan suikast noktası)*, Vijećnica (Belediye Sarayı). Akşam Başçarşı'da ćevapi.
-
-💡 Vakit kalırsa: **Sarı Kale (Žuta Tabija)** — gün batımında şehir manzarası.
+**Saraybosna'da (akşam):** **Başçarşı**, Sebilj çeşmesi meydanı, Bakır işleme sokağı (Kazandžiluk). Başçarşı akşamları canlı — geç varış sorun değil. Akşam yemeği: ćevapi.
 
 ---
 
-## 10 Ağustos Pazartesi — Saraybosna → Belgrad
+## 9 Ağustos Pazar — Saraybosna → Belgrad
 **~300 km · ~5 saat sürüş** *(Višegrad rotasıyla ~6 saat)*
 
 | Saat | |
 |---|---|
-| 08:30–10:30 | Saraybosna devam: **Tünel Müzesi** *(kuşatma tüneli, havalimanı yanında — araçla gidilir)* |
+| 08:30–10:30 | **Saraybosna sabahı** — Başçarşı çevresi yürüyerek |
 | 10:30 | Çıkış |
 | 12:30 | ⭐ **Višegrad** — öğle molası |
 | 14:00 | **Vardište–Kotroman sınırı** |
 | **17:30–18:30** | **Belgrad'a varış** |
+| Akşam | Kalemegdan gün batımı + Skadarlija |
 
-> ⭐ **Rota önerisi:** Belgrad'a iki yol var. Zvornik üzeri ~30-45 dk daha kısa, ama **Višegrad rotasını öneriyorum**: burada **Sokollu Mehmed Paşa Köprüsü** var — Mimar Sinan yapısı, UNESCO listesinde ve Ivo Andrić'in Nobel ödüllü *Drina Köprüsü* romanının köprüsü. Bu tur için ekstra 45 dakikaya kesinlikle değer. Yanında Andrićgrad da gezilebilir.
+**Saraybosna'da sabah (2 saat):** **Gazi Hüsrev Bey Camii** ve külliyesi, **Latin Köprüsü** *(I. Dünya Savaşı'nı başlatan suikast noktası)*, Vijećnica (Belediye Sarayı, dıştan). Hepsi Başçarşı'dan yürüme mesafesinde — araca binmeden yapılır.
 
-**Belgrad'da (akşam):** **Kalemegdan Kalesi** *(Sava ve Tuna'nın birleştiği yer, gün batımı)*, Knez Mihailova yaya caddesi, Skadarlija bohem sokağı *(akşam yemeği)*.
+> ⚠️ **Saraybosna'da neyi feda ettiğinizi bilin.** Bir akşam + bir sabahla **Tünel Müzesi** (havalimanı yanında, araçla gidilir, ~2,5 saat sapma) ve **Trebević teleferiği** sığmıyor. Tünel Müzesi'ni gerçekten istiyorsanız 07:30'da kalkıp sabahı ona ayırın ve Višegrad molasını 40 dakikaya indirin — ya da Vardište yerine daha kısa olan **Zvornik** rotasına geçip Sokollu Köprüsü'nden vazgeçin. İkisini birden alamazsınız.
+
+### ⭐ Višegrad — öğle molası
+
+**Sokollu Mehmed Paşa Köprüsü** — Mimar Sinan yapısı, 1577, UNESCO listesinde ve Ivo Andrić'in Nobel ödüllü *Drina Köprüsü* romanının köprüsü. Yanında **Andrićgrad** (Emir Kusturica'nın taş temalı kasabası) gezilebilir, kafelerinde öğle yenir.
+
+> ⭐ **Rota önerisi:** Belgrad'a iki yol var. Zvornik üzeri ~30-45 dk daha kısa, ama **Višegrad rotasını öneriyorum** — köprü bu ek süreye değer.
+
+**Belgrad'da (akşam):** **Kalemegdan Kalesi** *(Sava ve Tuna'nın birleştiği yer — gün batımı için ~20:00'de orada olun)*, Knez Mihailova yaya caddesi, **Skadarlija** bohem sokağı *(akşam yemeği, canlı müzik)*.
+
+---
+
+## 10 Ağustos Pazartesi — Belgrad *(serbest gün)*
+**0 km · sürüş yok · Turun tek nefes günü**
+
+Dokuz gündür aralıksız yoldasınız. Bugün valiz toplamak yok, sınır yok, kalkış saati yok. Aşağısı bir öneri — istediğiniz kadarını yapın.
+
+| Saat | |
+|---|---|
+| 09:30–10:30 | **Aziz Sava Tapınağı** |
+| 11:00–12:30 | **Nikola Tesla Müzesi** |
+| 12:30–14:00 | Öğle — Dorćol / Beton Hala |
+| 14:00–17:00 | 🔥 Sıcaktan kaçış: **Ada Ciganlija** *(nehir plajı)* veya **Yugoslavya Müzesi** *(klimalı)* |
+| 17:30–20:00 | **Zemun** — Gardoš Kulesi, Tuna kıyısı |
+| Akşam | Zemun'da Tuna kıyısı balık restoranı |
+
+**Aziz Sava Tapınağı (Hram Svetog Save):** Dünyanın en büyük Ortodoks kiliselerinden. Kubbe altındaki altın mozaik son yıllarda tamamlandı — içeri mutlaka girin. Ücretsiz.
+
+**Nikola Tesla Müzesi:** Turun en beğenilecek müzesi olabilir. Giriş ücretine **45 dakikalık rehberli tur** dahil ve turda **canlı elektrik deneyleri** yapılıyor (Tesla bobini, elde yanan floresan tüpler) — çocuklar bayılıyor. Tesla'nın külleri de burada. Küçük müze, ~1,5 saat.
+- 💵 **800 RSD (~€7), yalnızca dinar nakit** — kart geçmiyor, gelmeden bozdurun.
+- ⏳ **Rezervasyon yapamıyorsunuz** (sadece 10+ kişilik gruplara açık, siz 7 kişisiniz). Tur başına ~60 kişi alınıyor; **30-45 dk sıra** olabilir. Bu yüzden programda sabaha koydum — erken gidin.
+- ⚠️ **Kalp pili olanlar** deney bölümüne katılamıyor.
+
+**Ada Ciganlija:** Sava üzerinde yapay göl ve nehir plajı — Belgradlıların yaz sığınağı. Ağustos'ta 35-40°C'de 7 kişilik bir grup için günün en iyi kararı olabilir. Şezlong/şemsiye kiralanır, kafeler ve gölge var. Havuz sevmeyenler için alternatif: **Yugoslavya Müzesi** (Tito'nun mezarı, Kuća Cveća) — klimalı, ~1,5 saat, bölge tarihini anlamak için turun en iyi durağı.
+
+**Zemun:** Belgrad'ın Tuna kıyısındaki eski Avusturya-Macaristan kasabası, merkeze ~20 dk. **Gardoš Kulesi**'ne çıkın *(kısa ama dik yokuş)* — Tuna ve şehir manzarası, gün batımı için ideal. Aşağıda **Kej oslobođenja** rıhtımı boyunca sıralanan balık restoranları Belgrad'ın klasiğidir (en bilineni **Šaran**, yüzyılı aşkın, balık çorbasıyla ünlü); akşam yemeğini burada yiyin, rezervasyon yaptırın.
+
+> 💡 **Sıra dışı bir alternatif:** Tuna'da akşam tekne turu ya da Kalemegdan altındaki **splav**'larda (nehir üstü yüzer mekânlar) bir akşam. Grubun yaş dağılımına göre karar verin.
+
+> 🚗 **Araçları bugün hiç kullanmayabilirsiniz.** Merkezde kaldıysanız Aziz Sava + Tesla + Dorćol yürüme/taksi mesafesinde; Ada Ciganlija ve Zemun için taksi (Belgrad'da ucuz) araç park derdinden kurtarır.
 
 ---
 
@@ -218,7 +251,7 @@ Yola çıkmadan önce tamamlanması gerekenler:
 | 15:00 | **Gradina–Kalotina sınırı** ⚠️ E-vinyet alınmış olmalı |
 | **17:00** | **Sofya'ya varış** |
 
-**Belgrad'da sabah:** **Aziz Sava Tapınağı** *(dünyanın en büyük Ortodoks kiliselerinden)*, Bajraklı Camii *(şehirdeki tek Osmanlı camii)*, Sava kıyısı.
+**Belgrad'da sabah:** **Bajraklı Camii** *(şehirdeki tek ayakta Osmanlı camii, 16. yy)*, Knez Mihailova'da son alışveriş, Sava kıyısı / Beton Hala'da kahvaltı. *(Aziz Sava'yı dün yaptınız.)* Sabah hafif — isterseniz 10:00'da çıkıp Sofya'ya erken varın.
 
 ⚠️ **Sınırdan önce:** Bulgaristan e-vinyetiniz iki araç için de aktif mi teyit edin. Plaka okuma kameraları anında kontrol ediyor, cezası yüksek.
 
@@ -254,10 +287,12 @@ Yola çıkmadan önce tamamlanması gerekenler:
 | 3 | 5 Ağu | ~5 s | 🟠 Yüklü |
 | 4 | 6 Ağu | ~4 s | 🟡 Orta |
 | 5 | 7 Ağu | ~3 s | 🔴 Sınır riski yüksek |
-| 6 | 8 Ağu | ~2 s | 🟢 Rahat |
-| 7 | 9 Ağu | ~2,5 s | 🟢 Rahat |
-| 8 | 10 Ağu | ~5-6 s | 🟠 Yüklü |
+| 6 | 8 Ağu | ~4,5 s | 🟠 Yüklü *(2 gezi durağı + akşam varış)* |
+| 7 | 9 Ağu | ~5-6 s | 🟠 Yüklü |
+| 8 | 10 Ağu | **— yok** | 🟢🟢 **Serbest gün (Belgrad)** |
 | 9 | 11 Ağu | ~4 s | 🟡 Orta |
 | 10 | 12 Ağu | ~6,5 s | 🟠 Yüklü + sınır |
 
 **Toplam: ~44 saat sürüş / ~3.000 km** *(sınır beklemeleri hariç)*
+
+> ⚠️ **8–9 Ağustos arka arkaya iki yüklü gün.** Mostar'ı yol üstüne almanın bedeli bu: eskiden 8 ve 9 Ağustos rahat günlerdi, yük 10 Ağustos'a biniyordu. Şimdi yük öne alındı, karşılığında 10 Ağustos tamamen boşaldı. İki gün sıkı sürüp sonra bir tam gün dinleniyorsunuz. **Bu iki günde sürücü değişimini ihmal etmeyin.**

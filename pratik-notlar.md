@@ -46,7 +46,8 @@ AB Giriş/Çıkış Sistemi **10 Nisan 2026'da** tüm Schengen ülkelerinde tam 
 | 6 Ağu | **Muriqan – Sukobin** | AL → ME | 24 s | Sahil rotası. Yaz sabahı erken geçin; öğleden sonra kuyruk uzuyor |
 | 7 Ağu | **Debeli Brijeg – Karasovići** | ME → HR | 24 s | ⚠️ **En riskli kapı.** Aşağıya bakın |
 | 7 Ağu | **Brgat Gornji – Ivanica** | HR → BiH | **07:00–19:00** | ⚠️ **Sadece binek araç.** Geç kalırsanız kapalı |
-| 10 Ağu | **Vardište – Kotroman** | BiH → SRB | 24 s | Višegrad rotası. Alternatif: Karakaj–Mali Zvornik |
+| 9 Ağu | **Vardište – Kotroman** | BiH → SRB | 24 s | Višegrad rotası. Alternatif: Karakaj–Mali Zvornik |
+| 10 Ağu | *(sınır yok)* | — | — | Belgrad'da serbest gün |
 | 11 Ağu | **Gradina – Kalotina** | SRB → BG | 24 s | EES. Girmeden **önce** e-vinyet alın |
 | 12 Ağu | **Kapitan Andreevo – Kapıkule** | BG → TR | 24 s | ⚠️ Ağustos 2. haftasından itibaren dönüş yoğunluğu |
 
@@ -62,7 +63,9 @@ Debeli Brijeg'de kuyruklar **Cuma ve Pazar günleri zirve yapıyor**; Temmuz-Ağ
 **B planı — sabah kalkarken kuyruk 1,5 saatten uzunsa:**
 1. Dubrovnik'i o gün iptal edin.
 2. **Sitnica – Zupci** kapısıyla Kotor'dan doğrudan Trebinje'ye geçin (~1,5 saat). Bu kapı 2025 baharından beri **ortak sınır kapısı** — kuyruklar belirgin şekilde kısaldı.
-3. Dubrovnik'i **8 Ağustos Cumartesi sabahı** Trebinje'den erken gün gezisiyle yapın (Brgat üzerinden 40 dk). 08:00'de Dubrovnik'te olursanız hem kuyruksuz hem kalabalıksız gezersiniz; öğleden sonra Mostar'a devam edersiniz.
+3. Dubrovnik'i **8 Ağustos Cumartesi sabahı** Trebinje'den erken gün gezisiyle yapın (Brgat üzerinden 40 dk). **06:30**'da çıkıp 07:30'da surlarda olursanız hem kuyruksuz hem kalabalıksız gezersiniz; **11:00**'de çıkıp Mostar'a devam edersiniz.
+
+> ⚠️ **B planı artık daha dar.** Mostar konaklamadan çıktığı için 8 Ağustos zaten dolu bir gün (Blagaj + Mostar + Konjic + Saraybosna, ~4,5 saat sürüş). Dubrovnik'i o sabaha sıkıştırırsanız **Blagaj'ı feda edin** — üçü birden sığmaz ve Saraybosna'ya gece varırsınız. Grubunuz yorgunsa daha temiz karar: **Dubrovnik'i tümüyle atlayıp 7 Ağustos'u Trebinje'de rahat geçirmek.** Trebinje gerçekten güzel bir kasaba, turun en ucuz akşamı orada ve o gün zaten riskin kaynağı Dubrovnik'in kendisi.
 
 **Kalkmadan önce canlı kuyruk kontrolü:**
 - `nakordoni.eu` — Hırvatistan-Karadağ sınır kuyrukları, canlı
@@ -146,7 +149,7 @@ Debeli Brijeg'de kuyruklar **Cuma ve Pazar günleri zirve yapıyor**; Temmuz-Ağ
 
 ## 9. Ağustos'a özel uyarılar
 
-- **Sıcak:** Mostar, Trebinje ve Belgrad Ağustos'ta 35-40°C görüyor. Gezileri sabah 09:00-12:00 ve akşam 17:00 sonrasına yığın. Araçta bol su bulundurun.
+- **Sıcak:** Mostar, Trebinje ve Belgrad Ağustos'ta 35-40°C görüyor. Gezileri sabah 09:00-12:00 ve akşam 17:00 sonrasına yığın. Araçta bol su bulundurun. ⚠️ **İki istisna kaçınılmaz:** 8 Ağustos'ta Mostar öğle saatlerine denk geliyor (gölgeli teras molası şart) ve 10 Ağustos Belgrad'da tam gün — o gün öğleden sonrayı **Ada Ciganlija** nehir plajında ya da klimalı **Yugoslavya Müzesi**'nde geçirmeyi planlayın.
 - **Kalabalık:** Dubrovnik ve Kotor eski şehirleri Ağustos'ta zirvede. Kruvaziyer gemileri 10:00-16:00 arası boşalıyor — erken saatler kritik.
 - **Otopark:** Dubrovnik ve Kotor'da otopark hem zor hem pahalı. Dubrovnik için otoparkı önceden belirleyin (eski şehir dışındaki otoparklar + yürüyüş).
 - **Rezervasyon:** Ağustos'ta 7 kişilik konaklama kıt. Bkz. [konaklama.md](konaklama.md) — rezervasyon aciliyeti orada sıralı.

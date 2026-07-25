@@ -804,6 +804,9 @@ svg.leaflet-image-layer.leaflet-interactive path {
   @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .mk-night { color: #0F1518; } }
   :root[data-theme="dark"] .mk-night { color: #0F1518; }
   .mk-night.sev-crit { outline: 2.5px solid var(--crit); outline-offset: 1px; }
+  /* Belgrad gibi iki gecelik duraklarda etiket "7·8" olur; tek haneye gore
+     ayarlanmis 13px yuvarlaga tasar, o yuzden kucultuyoruz. */
+  .mk-night.multi { font-size: 10px; letter-spacing: -.5px; }
   .mk-home {
     width: 26px; height: 26px; background: var(--accent-ink);
     border: 2.5px solid var(--surface); box-shadow: 0 1px 6px rgba(0,0,0,.4);
@@ -1004,28 +1007,28 @@ svg.leaflet-image-layer.leaflet-interactive path {
       d:'Turun en riskli günü buraya varışla biter: Debeli Brijeg kuyruğu Cuma günleri zirve yapar, Brgat–Ivanica kapısı 19:00’da kapanır. Eski şehir, çınarlı meydan, Arslanağa Köprüsü.' },
 
     { n:'Blagaj', loc:'Bosna Hersek', lat:43.2570, lon:17.8850, t:'sight', no:'', day:'g8',
-      m:'8 Ağu · ~14:00', sev:'', sevT:'',
+      m:'8 Ağu · ~10:30', sev:'', sevT:'',
       d:'Buna Nehri’nin kaynağında, kayalığın dibindeki Blagaj Tekkesi — bölgenin en etkileyici yeri. Mostar’a 12 km.' },
 
-    { n:'Mostar', loc:'Bosna Hersek', lat:43.3400, lon:17.8100, t:'night', no:'6', day:'g8',
-      m:'6. gece · 8 Ağu Cmt', sev:'good', sevT:'~95 km · ~2 s',
-      d:'Stari Most, Kujundžiluk bakırcılar çarşısı, Koski Mehmed Paşa Camii (minareden en iyi fotoğraf). Akşam köprü ışıklı — yemeği manzaralı yiyin.' },
+    { n:'Mostar', loc:'Bosna Hersek', lat:43.3400, lon:17.8100, t:'sight', no:'', day:'g8',
+      m:'8 Ağu · 12:00–16:30 · yol üstü', sev:'', sevT:'',
+      d:'Stari Most, Kujundžiluk bakırcılar çarşısı, Koski Mehmed Paşa Camii (minareye çıkın — köprünün en iyi fotoğrafı orada). Öğle sıcağına denk geliyor: çarşı ve minareyi erken yapıp öğleni Neretva kıyısında gölgeli terasta geçirin. Gece ışıklı köprü bu programda yok — konaklama Saraybosna’da.' },
 
-    { n:'Konjic', loc:'Bosna Hersek', lat:43.6500, lon:17.9600, t:'sight', no:'', day:'g9',
-      m:'9 Ağu · ~11:00', sev:'', sevT:'',
-      d:'Osmanlı taş köprüsü. M17 Neretva vadisi turun en manzaralı bacaklarından — virajlı, acele etmeyin.' },
+    { n:'Konjic', loc:'Bosna Hersek', lat:43.6500, lon:17.9600, t:'sight', no:'', day:'g8',
+      m:'8 Ağu · ~17:45 · kısa mola', sev:'', sevT:'',
+      d:'Osmanlı taş köprüsü. M17 Neretva vadisi turun en manzaralı bacaklarından — virajlı; karanlıkta yorucu, Mostar’dan 16:30’da çıkın.' },
 
-    { n:'Saraybosna', loc:'Bosna Hersek', lat:43.8600, lon:18.4100, t:'night', no:'7', day:'g9',
-      m:'7. gece · 9 Ağu Paz', sev:'good', sevT:'~130 km · ~2,5 s',
-      d:'Başçarşı, Gazi Hüsrev Bey Camii, Sebilj, Kazandžiluk, Latin Köprüsü, Vijećnica. Akşam ćevapi; gün batımı için Sarı Kale.' },
+    { n:'Saraybosna', loc:'Bosna Hersek', lat:43.8600, lon:18.4100, t:'night', no:'6', day:'g8',
+      m:'6. gece · 8 Ağu Cmt', sev:'warn', sevT:'~225 km · ~4,5 s',
+      d:'Akşam ~19:30 varış: Başçarşı, Sebilj, Kazandžiluk, ćevapi. Sabah: Gazi Hüsrev Bey Camii, Latin Köprüsü, Vijećnica. Tek akşam + tek sabah — Tünel Müzesi ve Trebević teleferiği bu programa sığmıyor.' },
 
-    { n:'Višegrad', loc:'Bosna Hersek', lat:43.7800, lon:19.2900, t:'sight', no:'', day:'g10',
-      m:'10 Ağu · öğle molası', sev:'', sevT:'',
+    { n:'Višegrad', loc:'Bosna Hersek', lat:43.7800, lon:19.2900, t:'sight', no:'', day:'g9',
+      m:'9 Ağu · öğle molası', sev:'', sevT:'',
       d:'Sokollu Mehmed Paşa Köprüsü — Mimar Sinan, UNESCO, Ivo Andrić’in Drina Köprüsü romanının köprüsü. Zvornik rotası ~45 dk kısa ama bu köprü o süreye değer.' },
 
-    { n:'Belgrad', loc:'Sırbistan', lat:44.7900, lon:20.4500, t:'night', no:'8', day:'g10',
-      m:'8. gece · 10 Ağu Pzt', sev:'warn', sevT:'~300 km · ~5–6 s',
-      d:'Kalemegdan Kalesi (Sava + Tuna, gün batımı), Knez Mihailova, Skadarlija bohem sokağı. Sabah: Aziz Sava Tapınağı ve Bajraklı Camii.' },
+    { n:'Belgrad', loc:'Sırbistan', lat:44.7900, lon:20.4500, t:'night', no:'7·8', day:'g9',
+      m:'7. ve 8. gece · 9–10 Ağu · iki gece', sev:'warn', sevT:'~300 km · ~5–6 s',
+      d:'1. akşam: Kalemegdan (Sava + Tuna gün batımı), Knez Mihailova, Skadarlija. 10 Ağustos turun tek sürüşsüz günü: Aziz Sava Tapınağı, Nikola Tesla Müzesi (canlı elektrik deneyleri; 800 RSD, yalnızca dinar nakit, rezervasyon yok — erken gidin), sıcaktan kaçış için Ada Ciganlija nehir plajı veya klimalı Yugoslavya Müzesi, akşam Zemun’da Gardoš Kulesi ve Tuna kıyısı balık restoranları.' },
 
     { n:'Sofya', loc:'Bulgaristan', lat:42.7000, lon:23.3200, t:'night', no:'9', day:'g11',
       m:'9. gece · 11 Ağu Sal', sev:'cau', sevT:'~395 km · ~4 s',
@@ -1107,7 +1110,8 @@ svg.leaflet-image-layer.leaflet-interactive path {
     if (s.t === 'night') {
       return L.divIcon({
         className: '', iconSize: [28, 28], iconAnchor: [14, 14], popupAnchor: [0, -15],
-        html: '<div class="mk mk-night' + (s.sev === 'crit' ? ' sev-crit' : '') + '">' + s.no + '</div>'
+        html: '<div class="mk mk-night' + (s.sev === 'crit' ? ' sev-crit' : '') +
+              (s.no.length > 1 ? ' multi' : '') + '">' + s.no + '</div>'
       });
     }
     if (s.t === 'home') {
@@ -1145,7 +1149,7 @@ svg.leaflet-image-layer.leaflet-interactive path {
       title: s.n,
       riseOnHover: true,
       keyboard: true,
-      alt: s.n + (s.no ? ' — ' + s.no + '. gece' : '')
+      alt: s.n + (s.no ? ' — ' + (s.no.indexOf('·') > -1 ? s.no.replace('·', '. ve ') + '. gece' : s.no + '. gece') : '')
     }).addTo(map);
 
     mk.bindPopup(popupFor(s), { maxWidth: 300, minWidth: 210 });

@@ -98,44 +98,59 @@
 
 ---
 
-## 8 Ağustos — Trebinje → Mostar
+## 8 Ağustos — Trebinje → Blagaj → Mostar → Saraybosna
 
-### Blagaj — öğleden sonra
+### Blagaj — geç sabah
 - **Ne yenir:** Buna kaynağında nehir alabalığı (pastrmka — carpaccio, ızgara, tava), kaynak önünde çay/kahve.
 - **Nerede:** **[Restoran Vrelo](https://www.google.com/maps/search/?api=1&query=Restoran+Vrelo+Blagaj)** (Buna kaynağı & tekke manzaralı, alabalık çeşitleri). Tekke önü çay bahçeleri.
 - **🅿️ Otopark:** Tekke ve kaynak yaya; [köy girişindeki ücretli ziyaretçi otoparkına](https://www.google.com/maps/search/?api=1&query=Parking+Blagaj+Tekija) bırakın — kaynağa/Vrelo'ya kısa yürüyüş.
 
-### Mostar — konaklama
-- **Ne yenir:** 🍽️ Ćevapi, ražnjići, dolma/japrak; Neretva & köprü manzaralı teraslar. Akşam köprü ışıklanınca yiyin.
-- **Nerede:** **[Šadrvan](https://www.google.com/maps/search/?api=1&query=Restoran+Sadrvan+Mostar)** (Stari Most'a yakın, geleneksel kostümlü servis, rustik bakır kaplarda; kolay bulunur), **[Hindin Han](https://www.google.com/maps/search/?api=1&query=Hindin+Han+Mostar)** (Radobolja kıyısında tarihî binada, cömert porsiyon, ćevapi/dana/balık). *(Mayıs–Eylül 24–48 saat önce rezervasyon iyi olur.)*
-- **🅿️ Otopark:** Eski çarşı (Kujundžiluk) yaya ve dar. Köprü çevresindeki ücretli otoparklara ([Rade Bitange civarı](https://www.google.com/maps/search/?api=1&query=Parking+Rade+Bitange+Mostar), çarşı girişleri) bırakın; iki araç için erken gelin, konaklama parkını teyit edin.
+### Mostar — öğle yemeği + gezi *(yol üstü durak)*
+- **Ne yenir:** 🍽️ Ćevapi, ražnjići, dolma/japrak; Neretva & köprü manzaralı teraslar. ☀️ **Öğlen sıcağı burada geçiyor** — gölgeli, nehre bakan bir teras seçin ve öğleyi uzun tutun (14:00–15:30).
+- **Nerede:** **[Šadrvan](https://www.google.com/maps/search/?api=1&query=Restoran+Sadrvan+Mostar)** (Stari Most'a yakın, geleneksel kostümlü servis, rustik bakır kaplarda; kolay bulunur), **[Hindin Han](https://www.google.com/maps/search/?api=1&query=Hindin+Han+Mostar)** (Radobolja kıyısında tarihî binada, gölgeli su kenarı terası, cömert porsiyon). *(Mayıs–Eylül 24–48 saat önce rezervasyon iyi olur — bu sefer öğle için arayın.)*
+- **🅿️ Otopark:** Eski çarşı (Kujundžiluk) yaya ve dar. Köprü çevresindeki ücretli otoparklara ([Rade Bitange civarı](https://www.google.com/maps/search/?api=1&query=Parking+Rade+Bitange+Mostar), çarşı girişleri) bırakın. ⚠️ **Artık burada konaklamadığınız için otopark kritik:** öğlen saatinde geliyorsunuz ve iki araçlık yer bulmak gerekiyor. Otoparklar 10:00'dan sonra dolmaya başlıyor — bir araç yer ararken diğeri beklemesin, telsiz/telefon irtibatı kurun.
 
----
-
-## 9 Ağustos — Mostar → Saraybosna
-
-### Konjic — mola
-- **Ne yenir:** Köprü başı kafelerinde kısa mola; Neretva alabalığı.
+### Konjic — kısa mola *(~17:45)*
+- **Ne yenir:** Köprü başı kafelerinde kısa mola; Neretva alabalığı. *(Öğle Mostar'da yendi — burada yalnızca kahve/soğuk içecek yeter.)*
 - **🅿️ Otopark:** [Osmanlı taş köprüsü](https://www.google.com/maps/search/?api=1&query=Stara+cuprija+Konjic) yakınında park kolay; kısa mola.
 
-### Saraybosna (Sarajevo) — konaklama
+### Saraybosna (Sarajevo) — konaklama *(~19:30 varış)*
 - **Ne yenir:** 🍽️ Ćevapi (somun içinde, soğan + kaymak) — Saraybosna'nın imzası; burek/pita, Bosna kahvesi (lokum ile).
 - **Nerede:** Başçarşı'nın efsane ćevabdžinice'leri — **[Željo](https://www.google.com/maps/search/?api=1&query=Cevabdzinica+Zeljo+Sarajevo)** (1968; en merkezî, karşılıklı iki şube, hızlı öğle için ideal), **[Petica](https://www.google.com/maps/search/?api=1&query=Petica+Ferhatovic+Sarajevo)** (Ferhatović ailesi), **[Mrkva](https://www.google.com/maps/search/?api=1&query=Cevabdzinica+Mrkva+Sarajevo)** (1963), **[Nune](https://www.google.com/maps/search/?api=1&query=Cevabdzinica+Nune+Sarajevo)** (1966). 5'li porsiyon ~6–8 KM (teyit edin).
 - **🅿️ Otopark:** Başçarşı yaya. **[Garaža Stari Grad](https://www.google.com/maps/search/?api=1&query=Garaza+Stari+Grad+Sarajevo)** / Josipa Štadlera Cad. garajı (teleferik alt istasyonuna ~5 dk), nehir kıyısı **[Obala Kulina Bana](https://www.google.com/maps/search/?api=1&query=Obala+Kulina+bana+Sarajevo)** sokak parkı, ya da **[BBI](https://www.google.com/maps/search/?api=1&query=BBI+Centar+Sarajevo)** / **[SCC](https://www.google.com/maps/search/?api=1&query=Sarajevo+City+Center+SCC)** AVM garajları (Ferhadija'dan ~10 dk yürüyüş). Eski şehir parkları yalnızca **kartla** ödenir; "Parking Sarajevo" uygulaması canlı doluluk gösterir.
+- 🕗 **Geç varıyorsunuz (~19:30) ve Cumartesi gecesi.** Ćevabdžinice'lerin çoğu akşam geç saate kadar açık ama en yoğun saatlerine denk geleceksiniz. Yorgun bir grupla sıra beklememek için konaklamanın yürüme mesafesinde bir yedek adres belirleyin.
 
 ---
 
-## 10 Ağustos — Saraybosna → Belgrad
+## 9 Ağustos — Saraybosna → Belgrad
 
 ### Višegrad — öğle molası
 - **Ne yenir:** Drina alabalığı (pastrmka), Balkan ızgarası; köprü/Andrićgrad kafelerinde öğle.
 - **Nerede:** **Andrićgrad** girişindeki kulede **[Zlatna Moruna](https://www.google.com/maps/search/?api=1&query=Zlatna+Moruna+Visegrad)** (geleneksel + uluslararası) ve çevre lokantaları (ćevapi, alabalık, sač altında kuzu/dana, pita).
 - **🅿️ Otopark:** [Andrićgrad](https://www.google.com/maps/search/?api=1&query=Andricgrad+Visegrad) girişinde/çevresinde otopark var (ücretsiz/uygun); köprüye kısa yürüyüş.
 
-### Belgrad (Beograd) — konaklama
+### Belgrad (Beograd) — konaklama, 1. akşam
 - **Ne yenir:** 🍽️ Kafana klasikleri — pljeskavica, ćevapi, roštilj, Karađorđe şnitzeli, ajvar/kajmak; rakı ve canlı müzik.
-- **Nerede:** **Skadarlija** (arnavut kaldırımlı bohem sokak) — **[Tri Šešira](https://www.google.com/maps/search/?api=1&query=Tri+Sesira+Skadarlija+Beograd)** (1864'ten, Skadarlija'nın simgesi, canlı müzik), **[Šešir Moj](https://www.google.com/maps/search/?api=1&query=Sesir+Moj+Skadarlija+Beograd)** (canlı müzik, tablolarla). 
+- **Nerede:** **Skadarlija** (arnavut kaldırımlı bohem sokak) — **[Tri Šešira](https://www.google.com/maps/search/?api=1&query=Tri+Sesira+Skadarlija+Beograd)** (1864'ten, Skadarlija'nın simgesi, canlı müzik), **[Šešir Moj](https://www.google.com/maps/search/?api=1&query=Sesir+Moj+Skadarlija+Beograd)** (canlı müzik, tablolarla). *(7 kişi için akşam rezervasyon yaptırın.)*
 - **🅿️ Otopark:** Skadarlija ve Knez Mihailova yaya. Merkez zonlu-ücretli park (kısıtlı süre) yerine garaj tercih edin (örn. **[Obilićev Venac](https://www.google.com/maps/search/?api=1&query=Garaza+Obilicev+venac+Beograd)** garajı, Knez Mihailova/Skadarlija'ya yakın). Aracı garaja bırakıp yürüyün; akşam merkez dolu olur.
+
+---
+
+## 10 Ağustos — Belgrad *(serbest gün, sürüş yok)*
+
+### Öğle — merkez
+- **Ne yenir:** 🍽️ Çağdaş Sırp mutfağı ya da nehir kıyısı. Sava kıyısındaki **[Beton Hala](https://www.google.com/maps/search/?api=1&query=Beton+Hala+Beograd)** sırası (Karađorđeva Cd., Kalemegdan'ın altında; nehre bakan teraslar, turistik ve pahalı ama manzara iyi) veya **Dorćol** semtinin butik lokantaları.
+- **Nerede:** Skadarlija'yı dün akşam yaptığınız için bugün tekrar etmeyin. **[Ambar](https://www.google.com/maps/search/?api=1&query=Ambar+Restaurant+Beton+Hala+Beograd)** (Beton Hala, Karađorđeva 2–4; çağdaş Balkan mutfağı, **paylaşımlı tapas boy porsiyonlar** — 7 kişilik masa için biçilmiş kaftan, Sava manzarası). *(Rezervasyon önerilir.)*
+
+### Öğleden sonra — sıcaktan kaçış
+- **[Ada Ciganlija](https://www.google.com/maps/search/?api=1&query=Ada+Ciganlija+Beograd)** — göl çevresinde onlarca kafe/splav ve büfe var; ayrı restoran aramaya gerek yok. Şezlong-şemsiye kiralık, gölge bol.
+- Alternatif (klimalı): **[Yugoslavya Müzesi](https://www.google.com/maps/search/?api=1&query=Muzej+Jugoslavije+Beograd)** çevresinde kafe sınırlı — müzeden önce/sonra merkeze dönün.
+- **🅿️ Otopark:** Ada Ciganlija'da geniş otopark var (yaz hafta sonları dolabiliyor, hafta içi rahat). Yine de **taksi öneririm** — Belgrad'da taksi ucuz ve bugün iki araçla uğraşmanın anlamı yok.
+
+### Akşam — Zemun
+- **Ne yenir:** 🍽️ **Tuna kıyısı balık restoranları** — Belgrad'ın klasiği. Taze tatlı su balığı (sazan, som, alabalık), riblja čorba (balık çorbası), kaymak, rakija.
+- **Nerede:** Zemun rıhtımı (Kej oslobođenja) boyunca sıralanır — **[Šaran](https://www.google.com/maps/search/?api=1&query=Restoran+Saran+Kej+oslobodjenja+53+Zemun)** (Kej oslobođenja 53; **yüzyılı aşkın**, balıkçı Vicentije Vukotić kurmuş, geleneksel tarifli **balık çorbasıyla** ünlü — bölgenin klasiği), **[Pasa](https://www.google.com/maps/search/?api=1&query=Pasa+Restaurant+Kej+oslobodjenja+7+Zemun)** (Kej oslobođenja 7; balık restoranı). *(Akşam için rezervasyon yaptırın; 7 kişi + nehir manzaralı masa talep edilir.)*
+- **🅿️ Otopark:** [Gardoš Kulesi](https://www.google.com/maps/search/?api=1&query=Gardos+Tower+Zemun) yokuşu dar ve dik — araçla çıkmayın. Rıhtım (Kej oslobođenja) boyunca ve **[Zemun pazarı](https://www.google.com/maps/search/?api=1&query=Zemunska+pijaca+parking)** çevresinde park edip yürüyün.
 
 ---
 
