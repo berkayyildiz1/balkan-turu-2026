@@ -11,7 +11,7 @@ Bu rota **Schengen bölgesine üç ayrı kez** giriyor. Bulgaristan 1 Ocak 2025'
 | # | Giriş | Çıkış |
 |---|-------|-------|
 | 1 | İpsala → Yunanistan *(3 Ağu)* | Yunanistan → K. Makedonya *(4 Ağu)* |
-| 2 | Bosna Hersek → Hırvatistan / Dubrovnik *(8 Ağu, Ivanica)* | Hırvatistan → Bosna Hersek *(8 Ağu, aynı gün dönüş)* |
+| 2 | Bosna Hersek → Hırvatistan / Dubrovnik *(8 Ağu, Brgat–Ivanica)* | Hırvatistan → Bosna Hersek *(8 Ağu, Nova Sela–Bijača; Pelješac üzeri, aynı gün)* |
 | 3 | Sırbistan → Bulgaristan *(11 Ağu)* | Bulgaristan → Türkiye / Kapıkule *(12 Ağu)* |
 
 > **Tek girişli Schengen vizesiyle bu tur yapılamaz.** 7 kişinin de en az **3 girişli, tercihen çok girişli (multi-entry)** vizesi olmalı. Türkiye'den Balkanlar'a karayolu ancak Yunanistan veya Bulgaristan üzerinden geçer; ikisi de Schengen — vizesiz alternatif kara rotası yoktur.
@@ -45,8 +45,8 @@ AB Giriş/Çıkış Sistemi **10 Nisan 2026'da** tüm Schengen ülkelerinde tam 
 | 5 Ağu | **Kafasan – Qafë Thanë** | KM → AL | 24 s | Ohri'ye yakın, genelde hızlı |
 | 6 Ağu | **Muriqan – Sukobin** | AL → ME | 24 s | Sahil rotası. Yaz sabahı erken geçin; öğleden sonra kuyruk uzuyor |
 | 7 Ağu | **Sitnica – Zupci** | ME → BiH | 24 s | 2025'ten beri ortak kapı, hızlı. Kotor → Trebinje |
-| 8 Ağu | **Ivanica – Brgat Gornji** | BiH → HR | 24 s | Uluslararası yolcu+yük kapısı (araç tipi kısıtı yok). Yine de sabah erken geçin — kruvaziyer kalabalığı öncesi |
-| 8 Ağu | **Brgat Gornji – Ivanica** | HR → BiH | 24 s | Dubrovnik dönüşü, aynı kapı |
+| 8 Ağu | **Ivanica – Brgat Gornji** | BiH → HR | 24 s | Sabah Trebinje→Dubrovnik girişi. Uluslararası yolcu+yük kapısı. Erken geçin — kruvaziyer kalabalığı öncesi |
+| 8 Ağu | **Nova Sela – Bijača** | HR → BiH | 24 s | Dubrovnik sonrası Mostar çıkışı — **Pelješac Köprüsü** ile Neum'u atlayıp Metković yakınından. *(Trebinje'ye dönmüyoruz)* |
 | *(A planı)* | **Debeli Brijeg – Karasovići** | ME → HR | 24 s | ⚠️ **En riskli kapı** — bu yüzden asıl plandan çıkarıldı. Aşağıya bakın |
 | 10 Ağu | **Vardište – Kotroman** | BiH → SRB | 24 s | Višegrad rotası. Alternatif: Karakaj–Mali Zvornik |
 | 11 Ağu | **Gradina – Kalotina** | SRB → BG | 24 s | EES. Girmeden **önce** e-vinyet alın |
@@ -58,16 +58,20 @@ Debeli Brijeg'de kuyruklar **Cuma ve Pazar günleri zirve yapıyor**; Temmuz-Ağ
 
 **✅ Asıl plan (eski B planı):**
 1. **7 Ağu Cuma 08:00** — Kotor'dan çıkın, körfezin kuzey kıyısından (Perast/Risan) **Sitnica – Zupci** kapısına gidin. Bu kapı 2025 baharından beri **ortak sınır kapısı** — kuyruklar belirgin şekilde kısaldı. Trebinje'ye ~11:30 varış; öğleden sonra ve akşam Trebinje.
-2. **8 Ağu Cmt 07:00** — Trebinje'den çıkın (**Brgat–Ivanica 24 saat açık**). Dubrovnik'te 07:45'te olursunuz: surlarda 08:00'de, kuyruksuz, kalabalıksız ve henüz serin.
-3. **12:00** — Dubrovnik'ten çıkın, aynı kapıdan Trebinje'ye dönün → Bileća → **Mostar ~15:00**. Öğleden sonra Blagaj.
+2. **8 Ağu Cmt 07:00** — Trebinje otelinden **tüm bagajla tam çıkış** yapın (bugün dönmüyoruz) ve **Brgat–Ivanica**'dan geçin. Dubrovnik'te 07:45'te olursunuz: surlarda 08:00'de, kuyruksuz, kalabalıksız ve henüz serin.
+3. **12:00** — Dubrovnik'ten çıkın; **Trebinje'ye dönmeden** Ston → **Pelješac Köprüsü** → Ploče → **Nova Sela–Bijača** kapısı → Neretva vadisi → **Mostar ~15:30**. Öğleden sonra Blagaj.
 
 **Neden bu sıralama daha iyi:** Cuma zirvesindeki Debeli Brijeg tamamen devre dışı kalıyor; Dubrovnik surları günün en serin ve en boş saatinde geziliyor (kruvaziyer kalabalığı 10:00'da başlar); Kotor'da bir sabah daha kalındığı için Perast + Gospa od Škrpjela rota üstünde yapılabilir hale geliyor.
 
-**💡 Not:** Brgat–Ivanica **24 saat açık** ve uluslararası yolcu+yük kapısı (araç tipi kısıtı yok) — 8 Ağustos'ta bu kapıdan iki kez geçeceksiniz. Erken çıkmanın nedeni kapı saati değil, Dubrovnik'i kruvaziyer kalabalığı (10:00) öncesi serinde gezmek.
+**🛣️ Neden Pelješac (Trebinje'ye dönmüyoruz):** Dubrovnik → Ploče arasındaki **Neum koridoru** (~9 km Bosna sahili) HR'den çıkıp tekrar HR'ye girmenizi gerektirir — yani **fazladan bir Schengen girişi**. Pelješac Köprüsü Neum'u tamamen atlar; Hırvatistan'dan yalnızca bir kez (**Nova Sela–Bijača**) çıkarsınız ve Schengen giriş bütçeniz bozulmaz. Ayrıca Trebinje'ye geri dönüş (Trebinje↔Dubrovnik iki kez) ortadan kalkar.
 
-**💡 Bagaj:** Dönüşte Trebinje'den yine geçtiğiniz için sabah otelden çıkış yapıp bagajları otelde bıraktırın, Dubrovnik'e boş araçla gidin.
+**💡 Not (Brgat–Ivanica):** Sabah giriş kapısı 24 saat açık; erken çıkmanın nedeni kapı saati değil, Dubrovnik'i kruvaziyer kalabalığı (10:00) öncesi serinde gezmek.
 
-**🛣️ Alternatif dönüş:** Dubrovnik → Neum → Metković → Mostar sahil yolu ~1 saat kısa ama üç sınır geçişi içeriyor (Neum koridoru) ve Cumartesi öğleden sonra kuyruk yapabiliyor.
+**💡 Bagaj:** Trebinje'ye dönmediğiniz için sabah otelden tam çıkış yapıp **bagajları yanınıza alın**; Dubrovnik'te iki araç için dış otoparka park edin, araçta görünür değerli eşya bırakmayın.
+
+**🔄 Alternatifler (Dubrovnik → Mostar):**
+- **En kısa (Neum koridoru):** Dubrovnik → Neum → Metković → Mostar ~30-40 dk daha kısa asfalt, ama Neum'dan sonra HR'ye tekrar giriş = **+1 Schengen girişi** *(çok girişli vizede sorun değil; sınırlı girişliyse riskli)* ve Cumartesi öğleden sonra Neum'da kuyruk olabilir.
+- **En az geçiş (iç yol):** Dubrovnik → Trebinje → **Ljubinje → Stolac** → Mostar; tek HR→BiH çıkışı ama Trebinje'ye geri dönülür ve dağ yolu yavaştır. *(Bileća üzeri değil — Bileća kuzeydoğuya sapmadır.)*
 
 **🔄 A planı — Dubrovnik'i 7 Ağustos'ta yapmak isterseniz:** Sabah kuyruk kontrolünde Debeli Brijeg 1,5 saatten kısaysa uygulanabilir. Kotor'dan **06:30**'da çıkın, sınırda **07:30**'dan önce olun; Dubrovnik'e ~09:30-10:00 varın; **16:00-16:30**'da çıkıp Brgat–Ivanica üzerinden Trebinje'ye geçin. Bu durumda 8 Ağustos sabahı Trebinje gezisi olur, Mostar'a 10:30'da çıkılır.
 

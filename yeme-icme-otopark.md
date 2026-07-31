@@ -103,7 +103,7 @@
 - **Ne yenir:** Eski şehir pahalı — kahvaltı/hızlı öğle yeter (Adriyatik balığı, kalamar). Asıl akşam yemeği bu akşam **Mostar'da**, köprü manzarasında.
 - **Nerede:** Buža kapıları dışı / surdan inince yan sokaklar; eski şehirde uzun ve pahalı yemekten kaçının.
 - **🔴🔴 Otopark:** Turun en zor ve pahalı otoparkı. Pile Kapısı batısındaki **[Ilijina Glavica](https://www.google.com/maps/search/?api=1&query=Parking+Ilijina+Glavica+Dubrovnik)** kamu garajı (Zagrebačka Cad., 24 saat, eski şehre ~7–10 dk yürüyüş — güncel saatlik tarifeyi teyit edin) en pratik. Daha ucuz: **[Dubrovnik Center Parking](https://www.google.com/maps/search/?api=1&query=Dubrovnik+Center+Parking)** (~15 dk yürüme) ya da **Gruž** limanı çevresi (**[Radeljević](https://www.google.com/maps/search/?api=1&query=Parking+Radeljevic+Gruz+Dubrovnik)** ~€1/saat) + oradan 1A/1B otobüsü. Bu sefer yalnızca ~4 saat park edeceğiniz için **Ilijina Glavica** makul kalıyor; sabah 08:00'de yer var. Trafiğe kapalı bölgeye (ZTL) girmeyin.
-- **💡 Bagaj:** Dönüşte yine Trebinje'den geçiyorsunuz — sabah otelden çıkış yapıp bagajları otelde bıraktırın, Dubrovnik'e boş araçla gidin.
+- **💡 Bagaj:** Dubrovnik'ten sonra Trebinje'ye **dönmüyoruz** (Pelješac Köprüsü ile doğrudan Mostar'a) — bagajları yanınıza alın. Yani Dubrovnik'te **dolu araçla** park edeceksiniz: kapalı/gözetimli garajı (**Ilijina Glavica** gibi) tercih edin, araçta görünür değerli eşya bırakmayın.
 
 ### Blagaj — öğleden sonra
 - **Ne yenir:** Buna kaynağında nehir alabalığı (pastrmka — carpaccio, ızgara, tava), kaynak önünde çay/kahve.

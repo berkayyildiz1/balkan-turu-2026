@@ -80,6 +80,8 @@ Yola çıkmadan önce tamamlanması gerekenler:
 | 16:45 | Krujë'den çıkış |
 | **17:45** | **İşkodra'ya varış** |
 
+> 🛣️ **Alternatif rota:** Ohri→İşkodra en kısa yol kuzey Arnavutluk'tan (Debar–Peshkopi) geçen dağ yoludur, ama yavaş ve yorucu. Tiran + Krujë üzeri hem otoyol (SH3/A3) hem de günün gezi durakları olduğu için bilinçli tercih edildi.
+
 **Ohri'de (1,5 saat):** Samoil Kalesi, Sveti Jovan Kaneo, antik tiyatro, eski çarşı. *(Sveti Naum manastırı 30 km güneyde ve çok güzel ama bugün vakit yok — Ohri'ye 2. gece eklemeyi düşünürseniz burası kazanılır.)*
 
 **Tiran'da (1,5 saat):** Skanderbeg Meydanı, Et'hem Bey Camii, saat kulesi. Uzun durmayın — asıl durak Krujë.
@@ -130,6 +132,8 @@ Yola çıkmadan önce tamamlanması gerekenler:
 
 > 💡 **Perast bonusu:** Sitnica rotası körfezin kuzey kıyısından, yani Perast'ın içinden geçiyor. Eski planda sığmayan **Perast + Gospa od Škrpjela** bu sabah gerçekten yapılabilir — Trebinje'ye varışı 13:00'e çekmeyi göze alırsanız.
 
+> 🛣️ **Alternatif rota:** Perast'ı atlarsanız Tivat üzerinden **Kamenari–Lepetane feribotu** ile Herceg Novi'ye ~30 km kısa geçilir (feribot sık, kısa bekleme). Ama bu sabahki Perast bonusu kaçar — Perast planınızdaysa kuzey kıyı (Perast/Risan) doğru tercih.
+
 ### 🔄 A planı — Dubrovnik'i 7 Ağustos'ta yapmak isterseniz
 
 Sabah **06:00**'da `nakordoni.eu` veya `borderalarm.com`'dan Debeli Brijeg kuyruğuna bakın. **Kuyruk 1,5 saatten kısaysa** bu da uygulanabilir:
@@ -152,11 +156,12 @@ Bu durumda 8 Ağustos sabahı Dubrovnik yerine Trebinje gezisi olur, Mostar'a 10
 
 | Saat | |
 |---|---|
-| **07:00** | Trebinje'den çıkış — **Brgat–Ivanica** kapısı 24 saat açık *(erken çıkış kalabalık/sıcak için)* |
+| **07:00** | Trebinje otelinden **tam çıkış — tüm bagajla** (bugün dönmüyoruz) → **Brgat–Ivanica** kapısı 24 saat açık |
 | **07:45** | **Dubrovnik**, otoparka giriş |
 | **08:00–12:00** | **Dubrovnik gezisi** — surlarda 08:00'de: kuyruksuz, kalabalıksız, henüz serin |
-| 12:00 | Çıkış → Brgat–Ivanica → Trebinje → Bileća |
-| **15:00** | **Mostar'a varış**, yerleşme |
+| 12:00 | Çıkış → D8 kuzeybatı → Ston → **Pelješac Köprüsü** *(Neum'u köprüyle atla)* → Ploče |
+| ~13:30 | **Nova Sela–Bijača sınırı** *(otoyol, HR→BiH çıkış)* → Neretva vadisi (E73/A1) |
+| **~15:30** | **Mostar'a varış**, yerleşme |
 | 16:00–17:30 | **Blagaj** *(12 km güneyde)* |
 | Akşam | Mostar eski şehir |
 
@@ -164,11 +169,15 @@ Bu durumda 8 Ağustos sabahı Dubrovnik yerine Trebinje gezisi olur, Mostar'a 10
 
 ⚠️ **Otopark:** Eski şehir çevresinde otopark hem kıt hem çok pahalı (saatlik). Eski şehir dışındaki otoparklara park edip yürüyün; iki araç için yer arayacağınızı hesaba katın.
 
-💡 **Bagaj:** Gün sonunda Trebinje'den tekrar geçtiğiniz için bagajları otelde bıraktırıp Dubrovnik'e boş araçla gidin, dönüşte alın (çıkış işlemini sabah yapın).
+💡 **Bagaj:** Bu güne kadarki plandan farklı olarak Dubrovnik'ten Trebinje'ye **geri dönmüyoruz** — bagajları yanınıza alın, sabah Trebinje otelinden tam çıkış yapın. Dubrovnik'te iki araç için dış otoparka park edin; araçta görünür değerli eşya bırakmayın.
 
-🛣️ **Alternatif dönüş:** Dubrovnik → Neum → Metković → Mostar sahil yolu ~1 saat kısa, ama üç sınır geçişi var (Neum koridoru) ve Cumartesi öğleden sonra kuyruk yapabiliyor. Trebinje–Bileća üzerinden dönüş tek geçişle, bilinen yoldan gider.
+🛣️ **Neden Pelješac Köprüsü:** Dubrovnik → Ploče arasında Neum koridoru (~9 km Bosna sahil şeridi) HR'den çıkıp tekrar HR'ye girmenizi gerektirir — bu **fazladan bir Schengen girişi** demek. Pelješac Köprüsü Neum'u tamamen atlar, Hırvatistan'dan yalnızca bir kez (Nova Sela–Bijača) çıkarsınız; Schengen giriş bütçesi bozulmaz.
 
-> 💡 **Not:** Brgat–Ivanica **24 saat açık** ve uluslararası yolcu+yük kapısı (araç tipi kısıtı yok). Yine de erken çıkın — amaç kapı saati değil, Dubrovnik surlarını 10:00 kruvaziyer kalabalığı ve sıcak öncesi gezmek.
+> 🔄 **Alternatifler:**
+> - **En kısa (Neum koridoru):** Dubrovnik → Neum → Metković → Mostar ~30-40 dk daha kısa asfalt, ama Neum'dan sonra HR'ye tekrar giriş = **+1 Schengen girişi** *(çok girişli vizede sorun değil; sınırlı girişliyse riskli)* ve Cumartesi öğleden sonra Neum'da kuyruk olabilir.
+> - **En az geçiş (iç yol):** Dubrovnik → Trebinje → **Ljubinje → Stolac** → Mostar. Tek HR→BiH çıkışı ama Trebinje'ye geri dönülür ve dağ yolu yavaştır. *(Bileća üzeri değil — Bileća kuzeydoğuya sapmadır.)*
+
+> 💡 **Not:** Sabah çıkış kapısı **Brgat–Ivanica** 24 saat açık; yine de erken çıkın — amaç kapı saati değil, Dubrovnik surlarını 10:00 kruvaziyer kalabalığı ve sıcak öncesi gezmek.
 
 **Blagaj'da:** Buna Nehri'nin kaynağında, kayalığın dibindeki **Blagaj Tekkesi** — bölgenin en etkileyici yerlerinden. Kaynak suyunun çıktığı mağaranın önünde çay içilir.
 
@@ -190,6 +199,8 @@ Bu durumda 8 Ağustos sabahı Dubrovnik yerine Trebinje gezisi olur, Mostar'a 10
 | 14:00– | Başçarşı ve çevresi |
 
 **Yol:** M17, Neretva Nehri vadisi boyunca — turun en manzaralı karayolu bacaklarından. Acele etmeyin, manzara molası verin. *(Otoyol değil, virajlı; ortalama hız düşük.)*
+
+> 🛣️ **Alternatif rota:** Yeni **A1 (Koridor Vc) otoyolunun** açık bölümleri (Tarčin–Konjic çevresi) daha hızlıdır. M17 Neretva vadisi manzarası için bilinçli seçildi; vakit darsa açık otoyol kesimleri kullanılabilir.
 
 **Konjic'te:** Osmanlı dönemi taş köprü. İsteyene: Tito'nun nükleer sığınağı (ARK D-0, önceden rezervasyon gerekir).
 
@@ -263,7 +274,7 @@ Bu durumda 8 Ağustos sabahı Dubrovnik yerine Trebinje gezisi olur, Mostar'a 10
 | 3 | 5 Ağu | ~5 s | 🟠 Yüklü |
 | 4 | 6 Ağu | ~4 s | 🟡 Orta |
 | 5 | 7 Ağu | ~3 s | 🔴 Sınır riski yüksek |
-| 6 | 8 Ağu | ~2 s | 🟢 Rahat |
+| 6 | 8 Ağu | ~4 s | 🟠 Dolu gün (Dubrovnik + Pelješac + Mostar) |
 | 7 | 9 Ağu | ~2,5 s | 🟢 Rahat |
 | 8 | 10 Ağu | ~5-6 s | 🟠 Yüklü |
 | 9 | 11 Ağu | ~4 s | 🟡 Orta |
