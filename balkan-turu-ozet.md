@@ -26,7 +26,7 @@
 | 4 | 5 Ağu **Çar** | İşkodra (Shkodër) | Arnavutluk | ~5 s / 250 km | Kafasan–Qafë Thanë *(24 s açık)* |
 | 5 | 6 Ağu **Per** | Kotor *(Muo / Prčanj / Dobrota)* | Karadağ | ~4 s / 195 km | Muriqan–Sukobin |
 | 6 | 7 Ağu **Cum** | Trebinje | Bosna Hersek | ~1,5-2 s / 90 km | Sitnica–Zupci *(ortak kapı, hızlı)* |
-| 7 | 8 Ağu **Cmt** | Mostar | Bosna Hersek | ~4 s / 200 km ⚠️ | Brgat–Ivanica *(gidiş-dönüş, 24 s açık)* |
+| 7 | 8 Ağu **Cmt** | Mostar | Bosna Hersek | ~4 s / 200 km ⚠️ | Brgat–Ivanica *(giriş)* + Nova Sela–Bijača *(çıkış, Pelješac üzeri)* |
 | 8 | 9 Ağu **Paz** | Saraybosna | Bosna Hersek | ~2,5 s / 130 km | — |
 | 9 | 10 Ağu **Pzt** | Belgrad | Sırbistan | ~5-6 s / 300 km ⭐ | Vardište–Kotroman *(veya Karakaj–Mali Zvornik)* |
 | 10 | 11 Ağu **Sal** | Sofya | Bulgaristan | ~4 s / 395 km | Gradina–Kalotina *(+EES)* |
@@ -39,7 +39,7 @@
 ## Dikkat gerektiren üç gün
 
 - **3 Ağustos Pazartesi — turun en ağır günü.** 820 km, ~9 saat sürüş + İpsala'da EES ilk kaydı. 04:30 kalkış ve sürücü değişimi şart.
-- **7–8 Ağustos — Dubrovnik lojistiği.** Debeli Brijeg sınırında kuyruklar **Cuma ve Pazar günleri zirve yapıyor** (Ağustos'ta 1-3 saat, zirvede 4-5 saat) ve geçişiniz tam Cuma'ya denk geliyordu. Bu yüzden **Dubrovnik 8 Ağustos Cumartesi sabahına alındı**: 7 Ağustos'ta Kotor'dan Sitnica–Zupci ortak kapısıyla doğrudan Trebinje'ye geçiliyor, ertesi sabah 08:00'de kuyruksuz ve kalabalıksız Dubrovnik yapılıyor. **Brgat–Ivanica kapısı 24 saat açık** (uluslararası yolcu+yük); erken çıkışın nedeni gişe saati değil, Dubrovnik'i kruvaziyer kalabalığı öncesi gezmek. Alternatif (A planı) ve detay [pratik-notlar.md](pratik-notlar.md)'de.
+- **7–8 Ağustos — Dubrovnik lojistiği.** Debeli Brijeg sınırında kuyruklar **Cuma ve Pazar günleri zirve yapıyor** (Ağustos'ta 1-3 saat, zirvede 4-5 saat) ve geçişiniz tam Cuma'ya denk geliyordu. Bu yüzden **Dubrovnik 8 Ağustos Cumartesi sabahına alındı**: 7 Ağustos'ta Kotor'dan Sitnica–Zupci ortak kapısıyla doğrudan Trebinje'ye geçiliyor, ertesi sabah 08:00'de kuyruksuz ve kalabalıksız Dubrovnik yapılıyor (**Brgat–Ivanica** girişinden). Dubrovnik'ten sonra **Trebinje'ye dönülmüyor**: bagajlar sabah yanınıza alınıp Mostar'a **Pelješac Köprüsü** üzerinden (Neum'u atlayarak, tek çıkış: **Nova Sela–Bijača**) geçiliyor — Neum koridoru fazladan bir Schengen girişi doğuracağı için köprü tercih edildi. Alternatifler (Neum sahil yolu / iç yol) ve A planı [pratik-notlar.md](pratik-notlar.md)'de.
 - **12 Ağustos Çarşamba — dönüş.** Ağustos'un ikinci haftasında Kapıkule'de dönüş yoğunluğu başlıyor. Erken saatte geçin.
 
 ## Ülkelere göre özet

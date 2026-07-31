@@ -79,6 +79,8 @@ Günün akışı: **09:00–11:00** Kesriye sabah gezisi · **11:45** Niki–Med
 
 Günün akışı: **08:00–09:30** Ohri sabah · **10:15** Kafasan–Qafë Thanë · **12:30** Tiran · **14:00** çıkış · **14:45** Krujë · **16:45** çıkış · **17:45** İşkodra.
 
+> 🛣️ **Alternatif rota:** En kısa yol kuzey Arnavutluk (Debar–Peshkopi) dağ yoludur ama yavaş/yorucu. Tiran + Krujë üzeri hem otoyol hem gezi durakları olduğu için tercih edildi.
+
 ### Ohri sabahı — ~1,5 saat
 
 **Gezilecek yerler**
@@ -166,6 +168,8 @@ Günün akışı: **08:00** Kotor çıkış (körfezin kuzey kıyısı) · *iste
 
 Sitnica rotası körfezin kuzey kıyısından geçtiği için Perast **yol üstünde**. Barok taş kasaba (~30 dk) ve tekneyle **Kayalıklar Meryem Anası / Gospa od Škrpjela** yapay adasındaki kilise (~1 saat, tekne ~€5-10 kişi başı, teyit edin). Trebinje'ye varış 13:00'e kayar — gün buna müsait.
 
+> 🛣️ **Alternatif rota:** Perast'ı atlarsanız Tivat → **Kamenari–Lepetane feribotu** ile ~30 km kısalır (feribot sık) ama Perast bonusu kaçar. Perast planınızdaysa kuzey kıyı doğru tercih.
+
 ### Trebinje (Trebinje) — konaklama, öğleden sonra + akşam
 
 **Gezilecek yerler**
@@ -182,10 +186,11 @@ Sitnica rotası körfezin kuzey kıyısından geçtiği için Perast **yol üst�
 ## ⚠️ 8 Ağustos Cumartesi — Trebinje → Dubrovnik → Mostar
 **~200 km · ~4 saat sürüş · Günün tamamı dolu**
 
-Günün akışı: **07:00** Trebinje çıkış → Brgat–Ivanica *(24 saat açık)* · **07:45** Dubrovnik · **08:00–12:00** gezi · **12:00** çıkış → Ivanica → Trebinje → Bileća · **15:00** Mostar, yerleşme · **16:00–17:30** Blagaj · akşam Mostar.
+Günün akışı: **07:00** Trebinje çıkış (tüm bagajla, otelden tam çıkış) → Brgat–Ivanica *(24 saat açık)* · **07:45** Dubrovnik · **08:00–12:00** gezi · **12:00** çıkış → Ston → **Pelješac Köprüsü** → Ploče → **~13:30 Nova Sela–Bijača** (HR→BiH) → Neretva vadisi · **~15:30** Mostar, yerleşme · **16:00–17:30** Blagaj · akşam Mostar.
 
-> 💡 Bagajları Trebinje'de otelde bıraktırın (sabah çıkış işlemini yapın), Dubrovnik'e boş araçla gidin — dönüşte zaten Trebinje'den geçiyorsunuz.
-> 🛣️ Alternatif dönüş: Dubrovnik → Neum → Metković → Mostar sahil yolu ~1 saat kısa, ama üç sınır geçişi var.
+> 💡 **Bagaj:** Dubrovnik'ten Trebinje'ye **dönmüyoruz** — bagajları yanınıza alın, sabah Trebinje otelinden tam çıkış yapın; Dubrovnik'te dış otoparka park edin.
+> 🛣️ **Neden Pelješac:** Neum koridoru HR'den çıkıp tekrar girmeyi (fazladan Schengen girişi) gerektirir; Pelješac Köprüsü Neum'u atlar, tek HR→BiH çıkışıyla (Nova Sela–Bijača) geçilir.
+> 🔄 **Alternatifler:** (1) *En kısa:* Dubrovnik → Neum → Metković → Mostar — daha kısa ama **+1 Schengen girişi** ve Cmt öğleden sonra kuyruk. (2) *En az geçiş:* Dubrovnik → Trebinje → **Ljubinje → Stolac** → Mostar iç yolu — tek çıkış ama geri dönüşlü/yavaş (Bileća üzeri değil).
 
 ### Dubrovnik (Dubrovnik) — ~4 saat, sabah
 
@@ -232,6 +237,8 @@ Günün akışı: **08:00–09:30** Mostar sabahı (köprü kalabalıksızken) �
 
 ### Yol — M17 Neretva vadisi
 Turun en manzaralı karayolu bacaklarından; virajlı, ortalama hız düşük. Manzara molası verin, acele etmeyin.
+
+> 🛣️ **Alternatif rota:** Yeni **A1 (Koridor Vc)** otoyolunun açık bölümleri (Tarčin–Konjic çevresi) daha hızlı; M17 manzara için bilinçli seçildi. Vakit darsa açık otoyol kesimleri kullanılabilir.
 
 ### Konjic (Konjic) — mola
 
