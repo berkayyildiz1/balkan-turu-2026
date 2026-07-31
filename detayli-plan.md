@@ -127,7 +127,7 @@ Günün akışı: **08:30–09:30** Rozafa Kalesi · **10:15** Muriqan–Sukobin
 ### Rozafa Kalesi (İşkodra) — ~1 saat
 
 **Gezilecek yerler**
-- **Rozafa Kalesi** — ~1 saat · ~€4 (400 ALL), teyit edin · İşkodra'nın üstünde, üç nehrin (Buna, Drin, Kir) ve gölün birleştiği noktaya bakar. Duvara örülen kadın efsanesiyle ünlü.
+- **Rozafa Kalesi** — ~1 saat · ~€5–6 (~500–700 ALL, teyit edin) · İşkodra'nın üstünde, üç nehrin (Buna, Drin, Kir) ve gölün birleştiği noktaya bakar. Duvara örülen kadın efsanesiyle ünlü.
 
 **Fotoğraf** — 🌅 Sabah ışığında surlardan üç-nehir ve göl manzarası; turun en geniş panoramalarından.
 
@@ -145,7 +145,7 @@ Günün akışı: **08:30–09:30** Rozafa Kalesi · **10:15** Muriqan–Sukobin
 **Gezilecek yerler**
 - **Kotor eski şehir** — ~1 saat · ücretsiz · labirent sokaklar, meydanlar, Deniz Müzesi.
 - **Aziz Tryphon Katedrali (Sv. Tripun)** — ~20 dk · küçük ücret · 1166, iki kuleli Romanesk.
-- **Kale merdivenleri (San Giovanni surları)** — ~1,5 saat gidiş-dönüş · yaz gündüz ~€8, teyit edin (akşam geç saat gişe kapanınca ücretsiz olabilir) · **1350 basamak**, tepede körfez manzarası. Akşamüstü serinde çıkın, bol su alın.
+- **Kale merdivenleri (San Giovanni surları)** — ~1,5 saat gidiş-dönüş · yaz gündüz ~€15, teyit edin (kaynaklar €8–15 arası; akşam geç saat gişe kapanınca ücretsiz olabilir) · **1350 basamak**, tepede körfez manzarası. Akşamüstü serinde çıkın, bol su alın.
 
 **Yeme-içme** — Eski şehir meydanlarında Karadağ mutfağı; körfez midyesi (buzara), taze balık, njeguški pršut (füme et). Muo/Dobrota tarafında fiyatlar daha uygun.
 
@@ -182,7 +182,7 @@ Sitnica rotası körfezin kuzey kıyısından geçtiği için Perast **yol üst�
 ## ⚠️ 8 Ağustos Cumartesi — Trebinje → Dubrovnik → Mostar
 **~200 km · ~4 saat sürüş · Günün tamamı dolu**
 
-Günün akışı: **07:00** Trebinje çıkış → Brgat–Ivanica *(07:00'de açılır, sadece binek araç)* · **07:45** Dubrovnik · **08:00–12:00** gezi · **12:00** çıkış → Ivanica → Trebinje → Bileća · **15:00** Mostar, yerleşme · **16:00–17:30** Blagaj · akşam Mostar.
+Günün akışı: **07:00** Trebinje çıkış → Brgat–Ivanica *(24 saat açık)* · **07:45** Dubrovnik · **08:00–12:00** gezi · **12:00** çıkış → Ivanica → Trebinje → Bileća · **15:00** Mostar, yerleşme · **16:00–17:30** Blagaj · akşam Mostar.
 
 > 💡 Bagajları Trebinje'de otelde bıraktırın (sabah çıkış işlemini yapın), Dubrovnik'e boş araçla gidin — dönüşte zaten Trebinje'den geçiyorsunuz.
 > 🛣️ Alternatif dönüş: Dubrovnik → Neum → Metković → Mostar sahil yolu ~1 saat kısa, ama üç sınır geçişi var.
@@ -190,7 +190,7 @@ Günün akışı: **07:00** Trebinje çıkış → Brgat–Ivanica *(07:00'de a�
 ### Dubrovnik (Dubrovnik) — ~4 saat, sabah
 
 **Gezilecek yerler**
-- **Sur yürüyüşü (Gradske zidine)** — ~1,5–2 saat · ~€35, teyit edin · 2 km şehir surları; **ilk iş bunu yapın** (gölge yok, Ağustos'ta çok sıcak; kruvaziyer kalabalığı 10:00'da başlar). Yaz ~08:00–19:30.
+- **Sur yürüyüşü (Gradske zidine)** — ~1,5–2 saat · ~€40 (Mart–Ekim yetişkin), teyit edin · 2 km şehir surları; **ilk iş bunu yapın** (gölge yok, Ağustos'ta çok sıcak; kruvaziyer kalabalığı 10:00'da başlar). Yaz ~08:00–19:30.
 - **Stradun (Placa)** — ~30 dk · ücretsiz · ana mermer cadde.
 - **Onofrio Çeşmesi & Fransisken Manastırı** — ~20 dk · manastır eczanesi küçük ücret.
 - **Rektörlük Sarayı** — ~30 dk · küçük ücret · Gotik-Rönesans.
@@ -205,7 +205,7 @@ Günün akışı: **07:00** Trebinje çıkış → Brgat–Ivanica *(07:00'de a�
 ### Blagaj (Blagaj) — ~1,5 saat
 
 **Gezilecek yerler**
-- **Blagaj Tekkesi (Blagaj Tekija)** — ~1 saat · ~€3 (6 KM), teyit edin · Buna Nehri'nin kaynağında, dik kayalığın dibinde 16. yy derviş tekkesi; bölgenin en etkileyici yerlerinden. İçeri girişte omuz/diz kapatma.
+- **Blagaj Tekkesi (Blagaj Tekija)** — ~1 saat · ~€5 (10 KM), teyit edin · Buna Nehri'nin kaynağında, dik kayalığın dibinde 16. yy derviş tekkesi; bölgenin en etkileyici yerlerinden. İçeri girişte omuz/diz kapatma.
 
 **Yeme-içme** — Kaynak suyunun çıktığı mağara önünde çay/kahve; kıyı restoranlarında nehir alabalığı (pastrmka).
 
@@ -329,7 +329,7 @@ Günün akışı: **06:30** Sofya çıkış · **08:00** Plovdiv (isteğe bağl�
 ### Plovdiv (Filibe) — isteğe bağlı ~1 saat
 
 **Gezilecek yerler**
-- **Roma Tiyatrosu (Antik Tiyatro)** — ~30 dk · ~€3, teyit edin · 2. yy, hâlâ etkinliklerde kullanılan Roma tiyatrosu; şehir manzarası.
+- **Roma Tiyatrosu (Antik Tiyatro)** — ~30 dk · ~€4, teyit edin · 2. yy, hâlâ etkinliklerde kullanılan Roma tiyatrosu; şehir manzarası.
 - **Eski Şehir (Stari Grad) konakları** — ~30 dk · dıştan ücretsiz · renkli Bulgar Rönesansı konakları, arnavut kaldırımı.
 - **Kapana sanat mahallesi** — ~20 dk · ücretsiz · butik kafe/atölye sokakları.
 

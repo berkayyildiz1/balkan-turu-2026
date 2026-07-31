@@ -45,8 +45,8 @@ AB Giriş/Çıkış Sistemi **10 Nisan 2026'da** tüm Schengen ülkelerinde tam 
 | 5 Ağu | **Kafasan – Qafë Thanë** | KM → AL | 24 s | Ohri'ye yakın, genelde hızlı |
 | 6 Ağu | **Muriqan – Sukobin** | AL → ME | 24 s | Sahil rotası. Yaz sabahı erken geçin; öğleden sonra kuyruk uzuyor |
 | 7 Ağu | **Sitnica – Zupci** | ME → BiH | 24 s | 2025'ten beri ortak kapı, hızlı. Kotor → Trebinje |
-| 8 Ağu | **Ivanica – Brgat Gornji** | BiH → HR | **07:00–19:00** | ⚠️ **Sadece binek araç.** Sabah 07:00'de kapıda olun |
-| 8 Ağu | **Brgat Gornji – Ivanica** | HR → BiH | **07:00–19:00** | ⚠️ Dubrovnik dönüşü, aynı kapı |
+| 8 Ağu | **Ivanica – Brgat Gornji** | BiH → HR | 24 s | Uluslararası yolcu+yük kapısı (araç tipi kısıtı yok). Yine de sabah erken geçin — kruvaziyer kalabalığı öncesi |
+| 8 Ağu | **Brgat Gornji – Ivanica** | HR → BiH | 24 s | Dubrovnik dönüşü, aynı kapı |
 | *(A planı)* | **Debeli Brijeg – Karasovići** | ME → HR | 24 s | ⚠️ **En riskli kapı** — bu yüzden asıl plandan çıkarıldı. Aşağıya bakın |
 | 10 Ağu | **Vardište – Kotroman** | BiH → SRB | 24 s | Višegrad rotası. Alternatif: Karakaj–Mali Zvornik |
 | 11 Ağu | **Gradina – Kalotina** | SRB → BG | 24 s | EES. Girmeden **önce** e-vinyet alın |
@@ -58,12 +58,12 @@ Debeli Brijeg'de kuyruklar **Cuma ve Pazar günleri zirve yapıyor**; Temmuz-Ağ
 
 **✅ Asıl plan (eski B planı):**
 1. **7 Ağu Cuma 08:00** — Kotor'dan çıkın, körfezin kuzey kıyısından (Perast/Risan) **Sitnica – Zupci** kapısına gidin. Bu kapı 2025 baharından beri **ortak sınır kapısı** — kuyruklar belirgin şekilde kısaldı. Trebinje'ye ~11:30 varış; öğleden sonra ve akşam Trebinje.
-2. **8 Ağu Cmt 07:00** — Trebinje'den çıkın, **Brgat–Ivanica** kapısı 07:00'de açılıyor. Dubrovnik'te 07:45'te olursunuz: surlarda 08:00'de, kuyruksuz, kalabalıksız ve henüz serin.
+2. **8 Ağu Cmt 07:00** — Trebinje'den çıkın (**Brgat–Ivanica 24 saat açık**). Dubrovnik'te 07:45'te olursunuz: surlarda 08:00'de, kuyruksuz, kalabalıksız ve henüz serin.
 3. **12:00** — Dubrovnik'ten çıkın, aynı kapıdan Trebinje'ye dönün → Bileća → **Mostar ~15:00**. Öğleden sonra Blagaj.
 
 **Neden bu sıralama daha iyi:** Cuma zirvesindeki Debeli Brijeg tamamen devre dışı kalıyor; Dubrovnik surları günün en serin ve en boş saatinde geziliyor (kruvaziyer kalabalığı 10:00'da başlar); Kotor'da bir sabah daha kalındığı için Perast + Gospa od Škrpjela rota üstünde yapılabilir hale geliyor.
 
-**⚠️ Dikkat:** Brgat–Ivanica **07:00–19:00** açık ve **yalnızca binek araç** alıyor — 8 Ağustos'ta bu kapıdan iki kez geçeceksiniz. Sabah 07:00'de kapıda olun.
+**💡 Not:** Brgat–Ivanica **24 saat açık** ve uluslararası yolcu+yük kapısı (araç tipi kısıtı yok) — 8 Ağustos'ta bu kapıdan iki kez geçeceksiniz. Erken çıkmanın nedeni kapı saati değil, Dubrovnik'i kruvaziyer kalabalığı (10:00) öncesi serinde gezmek.
 
 **💡 Bagaj:** Dönüşte Trebinje'den yine geçtiğiniz için sabah otelden çıkış yapıp bagajları otelde bıraktırın, Dubrovnik'e boş araçla gidin.
 

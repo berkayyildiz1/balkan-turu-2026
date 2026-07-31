@@ -140,7 +140,7 @@ Sabah **06:00**'da `nakordoni.eu` veya `borderalarm.com`'dan Debeli Brijeg kuyru
 | 07:30 | **Debeli Brijeg sınırı** — 08:00 öncesi kuyruk belirgin şekilde kısa |
 | 09:30–10:00 | **Dubrovnik**, otoparka giriş |
 | 10:00–16:00 | Dubrovnik gezisi *(10:00-16:00 kruvaziyer kalabalığının zirvesi)* |
-| **16:30** | Çıkış → **Brgat–Ivanica** *(19:00 kapanışına bol vakit; sadece binek araç)* |
+| **16:30** | Çıkış → **Brgat–Ivanica** *(24 saat açık)* |
 | **17:30** | **Trebinje'ye varış** |
 
 Bu durumda 8 Ağustos sabahı Dubrovnik yerine Trebinje gezisi olur, Mostar'a 10:30'da çıkılır.
@@ -152,7 +152,7 @@ Bu durumda 8 Ağustos sabahı Dubrovnik yerine Trebinje gezisi olur, Mostar'a 10
 
 | Saat | |
 |---|---|
-| **07:00** | Trebinje'den çıkış — **Brgat–Ivanica** kapısı 07:00'de açılıyor *(sadece binek araç)* |
+| **07:00** | Trebinje'den çıkış — **Brgat–Ivanica** kapısı 24 saat açık *(erken çıkış kalabalık/sıcak için)* |
 | **07:45** | **Dubrovnik**, otoparka giriş |
 | **08:00–12:00** | **Dubrovnik gezisi** — surlarda 08:00'de: kuyruksuz, kalabalıksız, henüz serin |
 | 12:00 | Çıkış → Brgat–Ivanica → Trebinje → Bileća |
@@ -168,7 +168,7 @@ Bu durumda 8 Ağustos sabahı Dubrovnik yerine Trebinje gezisi olur, Mostar'a 10
 
 🛣️ **Alternatif dönüş:** Dubrovnik → Neum → Metković → Mostar sahil yolu ~1 saat kısa, ama üç sınır geçişi var (Neum koridoru) ve Cumartesi öğleden sonra kuyruk yapabiliyor. Trebinje–Bileća üzerinden dönüş tek geçişle, bilinen yoldan gider.
 
-> ⚠️ **Kritik:** Brgat–Ivanica **07:00–19:00** çalışıyor ve **yalnızca binek araç** alıyor. Sabah 07:00'de kapıda olun; kapı kapalıysa/sıra varsa gün baştan sarkar.
+> 💡 **Not:** Brgat–Ivanica **24 saat açık** ve uluslararası yolcu+yük kapısı (araç tipi kısıtı yok). Yine de erken çıkın — amaç kapı saati değil, Dubrovnik surlarını 10:00 kruvaziyer kalabalığı ve sıcak öncesi gezmek.
 
 **Blagaj'da:** Buna Nehri'nin kaynağında, kayalığın dibindeki **Blagaj Tekkesi** — bölgenin en etkileyici yerlerinden. Kaynak suyunun çıktığı mağaranın önünde çay içilir.
 
